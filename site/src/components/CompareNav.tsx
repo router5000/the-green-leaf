@@ -5,9 +5,10 @@ import { comparePath } from '@/lib/compareSlug'
 import { Suspense } from 'react'
 
 /**
- * Compare-flow navigation that never emits a crawlable `?compare=` href.
- * Crawlers see either a <button> or a plain <a href={href}>; the compare
- * state is only added on click, client-side.
+ * Compare-flow navigation that never emits a crawlable `?compare=` href
+ * or a precomputed `/strains/compare/<a>-vs-<b>` path in SSR/RSC HTML.
+ * Crawlers see either a <button> or a plain <a href={href}>; pair URLs are
+ * built on click, client-side, from the two slugs.
  */
 
 /** Link whose crawlable href is clean; on click, `?compare=` is carried over. */
@@ -42,21 +43,33 @@ export function CompareAwareLink({
   )
 }
 
-/** Button that navigates to a compare-state URL on click (no href). */
-export function CompareButton({
-  to,
-  className,
-  ariaLabel,
-  children,
-}: {
-  to: string
+type CompareButtonProps = {
   className?: string
   ariaLabel?: string
   children: React.ReactNode
-}) {
+} & (
+  | { to: string; pair?: undefined }
+  | { to?: undefined; pair: [string, string] }
+)
+
+/** Button that navigates on click (no href). Pass `pair` for a compare-page
+ *  destination so the `/strains/compare/<a>-vs-<b>` path is built in the
+ *  click handler, not serialized into RSC/HTML. */
+export function CompareButton({
+  to,
+  pair,
+  className,
+  ariaLabel,
+  children,
+}: CompareButtonProps) {
   const router = useRouter()
   return (
-    <button type="button" aria-label={ariaLabel} className={className} onClick={() => router.push(to)}>
+    <button
+      type="button"
+      aria-label={ariaLabel}
+      className={className}
+      onClick={() => router.push(pair ? comparePath(pair[0], pair[1]) : to!)}
+    >
       {children}
     </button>
   )
@@ -71,7 +84,9 @@ function StrainCompareInner({ slug }: { slug: string }) {
   const active = other && other !== slug
   return (
     <CompareButton
-      to={active && other ? comparePath(other, slug) : `/strains?compare=${slug}`}
+      {...(active && other
+        ? { pair: [other, slug] as [string, string] }
+        : { to: `/strains?compare=${slug}` })}
       className={STRAIN_COMPARE_CLASS}
     >
       {active ? `Compare with ${other} →` : 'Compare with another strain →'}
