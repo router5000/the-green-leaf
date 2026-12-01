@@ -1,7 +1,6 @@
 import Link from 'next/link'
 import { CompareButton } from '@/components/CompareNav'
 import { formatPctRange } from '@/lib/formatRange'
-import { comparePath } from '@/lib/compareSlug'
 
 type StrainCardData = {
   id: string
@@ -53,13 +52,17 @@ export default function StrainCard({ strain, terpenePercentage, compare }: Props
   // Always a clean, crawlable profile URL; compare state travels via buttons.
   const viewHref = `/strains/${strain.slug}`
 
-  // Build Compare button state (only when compare context provided)
+  // Build Compare button state (only when compare context provided).
+  // Pair destinations are passed as slugs (`pair`) so the
+  // `/strains/compare/<a>-vs-<b>` path is not serialized into RSC/HTML
+  // on /strains?compare= listing pages.
   let compareBlock: React.ReactNode = null
   if (compare) {
     let label: string
     let classes: string
-    let href: string
     let aria: string
+    let to: string | undefined
+    let pair: [string, string] | undefined
 
     const { compareSlug, basePath, preserveParams } = compare
 
@@ -68,7 +71,7 @@ export default function StrainCard({ strain, terpenePercentage, compare }: Props
       if (preserveParams.q)    params.set('q', preserveParams.q)
       if (preserveParams.type) params.set('type', preserveParams.type)
       params.set('compare', strain.slug)
-      href = `${basePath}?${params.toString()}`
+      to = `${basePath}?${params.toString()}`
       label = 'Compare'
       classes = 'bg-white border border-gray-200 text-gray-600 hover:border-leaf-300 hover:text-leaf-700'
       aria = `Compare ${strain.name} with another strain`
@@ -77,12 +80,12 @@ export default function StrainCard({ strain, terpenePercentage, compare }: Props
       if (preserveParams.q)    params.set('q', preserveParams.q)
       if (preserveParams.type) params.set('type', preserveParams.type)
       const qs = params.toString()
-      href = qs ? `${basePath}?${qs}` : basePath
+      to = qs ? `${basePath}?${qs}` : basePath
       label = '✓ Selected'
       classes = 'bg-amber-100 text-amber-800 border border-amber-300 hover:bg-amber-200'
       aria = `Cancel ${strain.name} selection`
     } else {
-      href = comparePath(compareSlug, strain.slug)
+      pair = [compareSlug, strain.slug]
       label = 'Compare with this'
       classes = 'bg-leaf-600 text-white hover:bg-leaf-700'
       aria = `Compare ${compareSlug} with ${strain.name}`
@@ -90,7 +93,7 @@ export default function StrainCard({ strain, terpenePercentage, compare }: Props
 
     compareBlock = (
       <CompareButton
-        to={href}
+        {...(pair ? { pair } : { to: to! })}
         ariaLabel={aria}
         className={`text-xs font-medium px-3 py-1.5 rounded-full transition-colors cursor-pointer ${classes}`}
       >

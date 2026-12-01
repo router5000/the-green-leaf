@@ -1,4 +1,4 @@
-import { COMPARISON_PAIRS } from '@/data/strainComparisonPairs'
+import { COMPARISON_PAIRS, SEARCH_TRAFFIC_PAIRS } from '@/data/strainComparisonPairs'
 import { isThinStrain, getRelatedStrainsMap, type CatalogStrain } from '@/lib/strainCatalog'
 import { canonicalCompareSlug } from '@/lib/compareSlug'
 
@@ -53,7 +53,7 @@ export function getPopularStrains(catalog: CatalogStrain[], limit = POPULAR_STRA
 const memo = new WeakMap<CatalogStrain[], ComparisonPair[]>()
 
 /**
- * Curated COMPARISON_PAIRS (always kept) plus auto pairs: each indexable
+ * Curated COMPARISON_PAIRS + SEARCH_TRAFFIC_PAIRS (always kept) plus auto pairs: each indexable
  * strain gets up to AUTO_PAIRS_PER_STRAIN comparisons against popular strains
  * of the SAME type (most related first), skipping variant pairs, with each
  * popular strain capped at AUTO_PAIRS_PER_POPULAR auto pairings. Strains are
@@ -76,6 +76,7 @@ export function getAllComparisonPairs(catalog: CatalogStrain[]): ComparisonPair[
   const bySlug = new Map(catalog.map((s) => [s.slug, s]))
   const known = (slug: string) => catalog.length === 0 || bySlug.has(slug)
   for (const [a, b] of COMPARISON_PAIRS) if (known(a) && known(b)) add(a, b, true)
+  for (const [a, b] of SEARCH_TRAFFIC_PAIRS) if (known(a) && known(b)) add(a, b, true)
 
   if (catalog.length) {
     const popular = getPopularStrains(catalog).filter((s) => !isThinStrain(s))

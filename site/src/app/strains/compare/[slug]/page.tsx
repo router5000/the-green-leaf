@@ -6,6 +6,9 @@ import type { Metadata } from 'next'
 import { formatPctRange } from '@/lib/formatRange'
 import { hideUnsourced, SOURCES_EMBED } from '@/lib/sourcedFields'
 import { parseCompareSlug, canonicalizeCompareSlug } from '@/lib/compareSlug'
+import { getStrainCatalogSafe, isThinStrain } from '@/lib/strainCatalog'
+import { getAllComparisonPairs } from '@/lib/strainComparisons'
+import { shouldIndexCompareSlug } from '@/lib/compareIndex'
 
 export const dynamic = 'force-dynamic'
 
@@ -117,6 +120,15 @@ export async function generateMetadata({
   const title = `${a.name} vs ${b.name} — Cannabis Strain Comparison | The Strain Report`
   const description = `Side-by-side comparison of ${a.name} and ${b.name}: THC%, CBD%, effects, terpenes, growing info, and more.`
   const url = `${baseUrl}/strains/compare/${canonical ?? slug}`
+
+  // Temporary gate: index only allowlisted, non-thin pairs. A pair becomes
+  // indexable automatically once a thin strain is fleshed out and/or the
+  // pair is added to the allowlist. Pages stay 200 for visitors.
+  const catalog = await getStrainCatalogSafe()
+  const allowed = getAllComparisonPairs(catalog).map((p) => p.slug)
+  const thin = catalog.filter(isThinStrain).map((s) => s.slug)
+  const indexable = shouldIndexCompareSlug(canonical ?? slug, allowed, thin)
+
   return {
     title,
     description,
@@ -129,6 +141,7 @@ export async function generateMetadata({
     },
     twitter: { card: 'summary_large_image', title, description },
     alternates: { canonical: url },
+    robots: { index: indexable, follow: true },
   }
 }
 
