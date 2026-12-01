@@ -59,6 +59,9 @@ const nextConfig = {
       // Typo/nickname 404 that still ranks for "thunder clap strain".
       // Confirmed live: /strains/alaskan-thunder-fuck is 200; /strains/thunder-clap is 404.
       { source: '/strains/thunder-clap', destination: '/strains/alaskan-thunder-fuck', statusCode: 301 },
+      // GSC 404 (first detected Nov 27): /about linked here, but no /disclaimer page exists.
+      // Terms already includes a Disclaimers and Limitations section; confirmed live 200.
+      { source: '/disclaimer', destination: '/terms-of-service', statusCode: 301 },
     ]
   },
   images: {

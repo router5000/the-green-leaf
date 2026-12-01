@@ -165,7 +165,7 @@ export default function AboutPage() {
               Cannabis laws vary by state and jurisdiction. Content on The Strain Report is for
               educational purposes only and should not be considered legal or medical advice.
               Always check your local laws before purchasing, possessing, or cultivating cannabis.
-              See our full <Link href="/disclaimer" className="text-leaf-600 hover:text-leaf-800">legal disclaimer</Link> for details.
+              See our full <Link href="/terms-of-service" className="text-leaf-600 hover:text-leaf-800">legal disclaimer</Link> for details.
             </p>
 
             <h2>Affiliate Disclosure</h2>
