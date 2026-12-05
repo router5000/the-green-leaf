@@ -243,9 +243,37 @@ def type_correction(stored: str | None, draft: dict, sources: list[dict]) -> tup
     return not reasons, reasons
 
 
-def run_from_file(path: str, apply: bool) -> int:
+def fetch_cited_bundle(draft: dict) -> dict:
+    """Research-style bundle of the pages a hand-made draft cites, fetched now, so
+    validate() can match each claim against the page it names."""
+    from research import fetch_source
+    urls = list(dict.fromkeys(c["url"] for c in draft.get("claims", []) if c.get("url")))
+    return {"sources": [{"url": u, "text": fetch_source(u, "strain").text} for u in urls]}
+
+
+def strict_reasons(name: str, current: dict | None, draft: dict, stored: str | None, *,
+                   bundle_fn=fetch_cited_bundle, validator=None) -> list[str]:
+    """The research path's gates, for hand-made drafts: every sentence passes
+    validate_facts (citations, medical, THC, award and source-support checks incl.
+    the independent model check), the prose agrees with the stored/corrected type,
+    and the page reaches the thin threshold."""
+    reasons = []
+    validator = validator or (lambda art, b: validate(art, b).errors)
+    for e in validator(as_article(name, draft), bundle_fn(draft)):
+        reasons.append(f"[{e['rule']}] {e['detail']}")
+    expected = (draft.get("strain_type") if draft.get("strain_type_correction") else None) or (stored or "").lower() or None
+    said = stated_types(" ".join(str(draft.get(k) or "") for k in ("short_description", "description")))
+    if said and expected and said != {expected}:
+        reasons.append(f"{TYPE_CONFLICT}: text says {'/'.join(sorted(said))} but type is '{expected}'")
+    pc = projected(current or {"name": name}, draft)
+    if pc < THIN_THRESHOLD:
+        reasons.append(f"{INSUFFICIENT}: projected {pc} words < {THIN_THRESHOLD}")
+    return reasons
+
+
+def run_from_file(path: str, apply: bool, strict: bool = False) -> int:
     entries = load_draft_file(path)
-    report = {"kind": "strain_enrichment_from_file", "file": str(path), "apply": apply,
+    report = {"kind": "strain_enrichment_from_file", "file": str(path), "apply": apply, "strict": strict,
               "run_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
               "applied": [], "passed_dry_run": [], "blocked": []}
     for e in entries:
@@ -258,6 +286,9 @@ def run_from_file(path: str, apply: bool) -> int:
         reasons += corr_reasons
         if corr:
             draft["strain_type_correction"] = True
+        if strict and not reasons:
+            name = (current or {}).get("name") or e.get("name") or slug.replace("-", " ").title()
+            reasons += strict_reasons(name, current, draft, stored)
         if apply and not current:
             reasons.append("strain not found in Supabase")
         if reasons:
@@ -659,13 +690,16 @@ def main(argv=None) -> int:
     ap.add_argument("--correct-types", action="store_true",
                     help="research mode: when stored type disagrees with >=2 sourced domains and the prose, "
                          "correct it (recorded in strain_sources) instead of blocking")
+    ap.add_argument("--strict", action="store_true",
+                    help="with --from-file: also run validate_facts on every sentence (incl. the model "
+                         "support check), the type-consistency check and the 300-word threshold")
     a = ap.parse_args(argv)
 
     if a.apply and not all(sb_conf()):
         print("❌ --apply needs SUPABASE_URL and SUPABASE_SECRET_KEY")
         return 2
     if a.from_file:
-        return run_from_file(a.from_file, a.apply)
+        return run_from_file(a.from_file, a.apply, a.strict)
     state = load_state()
     batch = [{"slug": s} for s in a.slug] if a.slug else next_batch(a.count, state)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
