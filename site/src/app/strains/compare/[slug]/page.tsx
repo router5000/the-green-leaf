@@ -9,6 +9,7 @@ import { parseCompareSlug, canonicalizeCompareSlug } from '@/lib/compareSlug'
 import { getStrainCatalogSafe, isThinStrain } from '@/lib/strainCatalog'
 import { getAllComparisonPairs } from '@/lib/strainComparisons'
 import { shouldIndexCompareSlug } from '@/lib/compareIndex'
+import { buildCompareTitle, buildCompareDescription } from '@/lib/compareSeoText'
 
 export const dynamic = 'force-dynamic'
 
@@ -51,6 +52,7 @@ type Strain = {
   yield_outdoor: string | null
   effects: Effect[]
   terpenes: Terpene[]
+  genetics?: { parent_strain_name: string; parent_type: string | null }[] | null
 }
 
 // ── Helpers ────────────────────────────────────────────────────────────────
@@ -86,7 +88,7 @@ async function fetchPair(slugA: string, slugB: string): Promise<[Strain, Strain]
   try {
     const { data } = await getSupabase()
       .from('strains')
-      .select('id, name, slug, strain_type, thc_min, thc_max, cbd_min, cbd_max, description, short_description, flavors, difficulty, flowering_time_days, yield_indoor, yield_outdoor, effects(*), terpenes(*), ' + SOURCES_EMBED)
+      .select('id, name, slug, strain_type, thc_min, thc_max, cbd_min, cbd_max, description, short_description, flavors, difficulty, flowering_time_days, yield_indoor, yield_outdoor, effects(*), terpenes(*), genetics(parent_strain_name, parent_type), ' + SOURCES_EMBED)
       .in('slug', [slugA, slugB])
       .eq('published', true)
     if (!data || data.length !== 2) return null
@@ -117,8 +119,10 @@ export async function generateMetadata({
   const fetched = await fetchPair(pair[0], pair[1])
   if (!fetched) return {}
   const [a, b] = fetched
-  const title = `${a.name} vs ${b.name} — Cannabis Strain Comparison | The Strain Report`
-  const description = `Side-by-side comparison of ${a.name} and ${b.name}: THC%, CBD%, effects, terpenes, growing info, and more.`
+  // Facts come straight from the two strain rows (type, THC range, two-parent
+  // lineage, top terpene when its percentage is sourced); see compareSeoText.ts.
+  const title = buildCompareTitle(a, b)
+  const description = buildCompareDescription(a, b)
   const url = `${baseUrl}/strains/compare/${canonical ?? slug}`
 
   // Temporary gate: index only allowlisted, non-thin pairs. A pair becomes
