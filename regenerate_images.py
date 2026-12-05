@@ -34,7 +34,12 @@ IMAGE_SIZES = {
 IMAGE_MODEL = "google:4@3"
 
 # Runware API configuration
-RUNWARE_API_KEY = "aSGjkn0N1yQ019hlPP62INlzuwryN1vA"
+from dotenv import load_dotenv
+
+load_dotenv()
+RUNWARE_API_KEY = os.getenv("RUNWARE_API_KEY")
+if not RUNWARE_API_KEY:
+    raise SystemExit("RUNWARE_API_KEY is not set. Add it to .env (see .env.example).")
 RUNWARE_ENDPOINT = "https://api.runware.ai/v1"
 
 # Randomized photographic variation attributes — mirrors content_generator.py.
