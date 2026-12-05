@@ -889,20 +889,6 @@
             "intensity": 3
           }
         ],
-        "terpenes": [
-          {
-            "terpene_name": "limonene"
-          },
-          {
-            "terpene_name": "linalool"
-          },
-          {
-            "terpene_name": "myrcene"
-          },
-          {
-            "terpene_name": "caryophyllene"
-          }
-        ],
         "genetics": [
           {
             "parent_strain_name": "Paradise Punch",
