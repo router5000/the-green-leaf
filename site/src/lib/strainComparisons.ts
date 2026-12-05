@@ -76,7 +76,13 @@ export function getAllComparisonPairs(catalog: CatalogStrain[]): ComparisonPair[
   const bySlug = new Map(catalog.map((s) => [s.slug, s]))
   const known = (slug: string) => catalog.length === 0 || bySlug.has(slug)
   for (const [a, b] of COMPARISON_PAIRS) if (known(a) && known(b)) add(a, b, true)
-  for (const [a, b] of SEARCH_TRAFFIC_PAIRS) if (known(a) && known(b)) add(a, b, true)
+  // Search-earned pairs are kept only while both strains have enough content;
+  // a pair with a thin strain stays out of the sitemap and strain-page links
+  // and re-enters automatically once the strain is fleshed out.
+  const thinSlugs = new Set(catalog.filter(isThinStrain).map((s) => s.slug))
+  for (const [a, b] of SEARCH_TRAFFIC_PAIRS) {
+    if (known(a) && known(b) && !thinSlugs.has(a) && !thinSlugs.has(b)) add(a, b, true)
+  }
 
   if (catalog.length) {
     const popular = getPopularStrains(catalog).filter((s) => !isThinStrain(s))
