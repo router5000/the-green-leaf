@@ -19,6 +19,10 @@ on:
         required: false
         default: true
         type: boolean
+      strain_slugs:
+        description: 'Optional: enrich only these strains (space- or comma-separated slugs) instead of the queue. Skips the re-check and digest.'
+        required: false
+        default: ''
 
 permissions:
   contents: read
@@ -76,8 +80,18 @@ jobs:
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           APPLY: ${{ github.event_name == 'schedule' || github.event.inputs.apply_strains == 'true' }}
           COUNT: ${{ github.event.inputs.strain_count || '5' }}
+          STRAIN_SLUGS: ${{ github.event.inputs.strain_slugs }}
         run: |
           args="--count $COUNT"
+          if [ -n "$STRAIN_SLUGS" ]; then
+            args=""
+            for s in $(echo "$STRAIN_SLUGS" | tr ',' ' '); do
+              if ! echo "$s" | grep -Eq '^[a-z0-9]+(-[a-z0-9]+)*$'; then
+                echo "❌ invalid slug: $s"; exit 1
+              fi
+              args="$args --slug $s"
+            done
+          fi
           if [ "$APPLY" = "true" ] && [ -n "$SUPABASE_URL" ] && [ -n "$SUPABASE_SECRET_KEY" ]; then
             args="$args --apply"
           else
@@ -87,6 +101,7 @@ jobs:
         continue-on-error: true
 
       - name: Re-check published articles and strains
+        if: github.event.inputs.strain_slugs == '' || github.event.inputs.strain_slugs == null
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
@@ -95,6 +110,7 @@ jobs:
         continue-on-error: true
 
       - name: Weekly digest (exceptions only)
+        if: github.event.inputs.strain_slugs == '' || github.event.inputs.strain_slugs == null
         env:
           NOTIFICATION_WEBHOOK_URL: ${{ secrets.NOTIFICATION_WEBHOOK_URL }}
         run: python scripts/weekly_digest.py --days 7
