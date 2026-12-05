@@ -7,6 +7,7 @@ import { statesData, getStateBySlug } from '@/data/statesData'
 import type { StateData } from '@/data/statesData'
 import { getStateContent, STATES_LAST_REVIEWED } from '@/data/statesContent'
 import { getStateFaqs } from '@/data/statesCompare'
+import { buildStateMetaDescription } from '@/lib/stateSeoText'
 import BlinkingSquares from '@/components/ui/BlinkingSquares'
 import type { Metadata } from 'next'
 import type React from 'react'
@@ -80,19 +81,14 @@ export async function generateMetadata({
   const { slug } = await params
   const state = getStateBySlug(slug)
   if (!state) return {}
-  const statusPhrase =
-    state.legalStatus === 'recreational'
-      ? 'Adult-use recreational cannabis is legal'
-      : state.legalStatus === 'medical'
-      ? 'Medical cannabis program available'
-      : 'Cannabis remains illegal'
+  const description = buildStateMetaDescription(state, STATES_LAST_REVIEWED)
   return {
     title: `${state.name} Cannabis Laws — Possession Limits & Regulations | The Strain Report`,
-    description: `${statusPhrase} in ${state.name}. Possession limit: ${state.possessionLimit}. ${state.consumptionNote}`,
+    description,
     alternates: { canonical: `${baseUrl}/states/${slug}` },
     openGraph: {
       title: `${state.name} Cannabis Laws | The Strain Report`,
-      description: `Possession limits, home-grow rules, and dispensary info for ${state.name}.`,
+      description,
       url: `${baseUrl}/states/${slug}`,
     },
   }

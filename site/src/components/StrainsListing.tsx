@@ -4,6 +4,8 @@ import BlinkingSquares from '@/components/ui/BlinkingSquares'
 import StrainFilters from '@/components/StrainFilters'
 import StrainCard from '@/components/StrainCard'
 import { CompareAwareLink } from '@/components/CompareNav'
+import { getStrainCatalogSafe } from '@/lib/strainCatalog'
+import { matchesStrainQuery } from '@/lib/strainAliases'
 
 const PAGE_SIZE = 24
 
@@ -64,7 +66,17 @@ export default async function StrainsListing({
       .select('id, name, slug, strain_type, thc_min, thc_max, short_description, flavors', { count: 'exact' })
       .eq('published', true)
 
-    if (searchParams.q) q = q.ilike('name', `%${searchParams.q}%`)
+    if (searchParams.q) {
+      // Match the name, or any alias / spelling variant (ATF, GG #4, "ice cream bean").
+      const term = searchParams.q.replace(/[%,()*\\]/g, ' ').trim()
+      const aliasSlugs = (await getStrainCatalogSafe())
+        .filter((s) => matchesStrainQuery(searchParams.q!, s))
+        .map((s) => s.slug)
+        .slice(0, 50)
+      q = aliasSlugs.length
+        ? q.or(`name.ilike.%${term}%,slug.in.(${aliasSlugs.join(',')})`)
+        : q.ilike('name', `%${term}%`)
+    }
     if (activeType)     q = q.eq('strain_type', activeType)
 
     const { data, count } = await q
