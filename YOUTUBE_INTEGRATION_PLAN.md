@@ -4,7 +4,7 @@
 Integrate YouTube video search into the cannabiscare content engine to automatically find and embed 1-2 relevant YouTube videos in each article.
 
 **Status:** Planning Complete - Ready for Implementation
-**YouTube API Key:** AIzaSyDGZzc5E1ajHyyyKmH205p-7sx0hIC4iE4
+**YouTube API Key:** set `YOUTUBE_API_KEY` in `.env` (never commit the value)
 **Estimated Implementation Time:** 30-45 minutes
 **Additional Cost per Article:** ~$0.01-0.02 (Claude evaluation only, YouTube API is free up to 10,000 units/day)
 
@@ -37,7 +37,7 @@ Integrate YouTube video search into the cannabiscare content engine to automatic
    - Add youtube data to frontmatter
 
 2. **`.env`** (Add YouTube API key)
-   - Add: `YOUTUBE_API_KEY=AIzaSyDGZzc5E1ajHyyyKmH205p-7sx0hIC4iE4`
+   - Add: `YOUTUBE_API_KEY=your_youtube_api_key_here`
 
 3. **`site/src/app/articles/[slug]/page.tsx`** (Line ~183-253)
    - Add YouTubeEmbed component
@@ -62,7 +62,7 @@ mv "YT Transfer/youtube_search.py" ./youtube_search.py
 #### Step 1.2: Add YouTube API key to .env
 ```env
 # Add at end of .env file
-YOUTUBE_API_KEY=AIzaSyDGZzc5E1ajHyyyKmH205p-7sx0hIC4iE4
+YOUTUBE_API_KEY=your_youtube_api_key_here
 ```
 
 #### Step 1.3: Modify content_generator.py
