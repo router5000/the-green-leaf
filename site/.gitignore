@@ -1,3 +1,4 @@
 .vercel
 *.tsbuildinfo
 .tmp-tests
+.tmp-tests-compare-seo
