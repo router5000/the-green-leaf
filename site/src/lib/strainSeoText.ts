@@ -16,15 +16,25 @@ export type StrainSeoInput = {
   effects?: { effect_name: string; effect_type: string }[] | null
   terpenes?: { terpene_name: string; percentage: number | null }[] | null
   flavors?: string[] | null
+  /** Real aliases (database aka + sourced extras); the first two are mentioned in the description. */
+  aliases?: string[] | null
 }
 
 /**
  * "<Name> Strain: Effects, THC & Review (2026)", shortened for long names so
  * it stays within TITLE_MAX where possible. Always unique per strain name.
  */
-export function buildStrainTitle(name: string, year = 2026): string {
+export function buildStrainTitle(name: string, year = 2026, alias?: string | null): string {
   const n = name.trim()
+  const a = alias?.trim()
+  const withAlias = a && !n.toLowerCase().includes(a.toLowerCase()) ? `${n} (${a})` : null
   const variants = [
+    ...(withAlias
+      ? [
+          `${withAlias} Strain: Effects, THC & Review (${year})`,
+          `${withAlias} Strain: Effects & THC (${year})`,
+        ]
+      : []),
     `${n} Strain: Effects, THC & Review (${year})`,
     `${n} Strain: Effects & THC (${year})`,
     `${n} Strain Review (${year})`,
@@ -96,6 +106,8 @@ export function buildStrainDescription(d: StrainSeoInput): string {
     sentences.push(dataLead)
   }
   if (effects.length) sentences.push(`Effects: ${list(effects)}.`)
+  const aliases = (d.aliases ?? []).map((x) => x.trim()).filter((x) => x && x.length <= 30).slice(0, 2)
+  if (aliases.length) sentences.push(`Also known as ${list(aliases)}.`)
   if (terps.length) sentences.push(`Top terpenes: ${list(terps)}.`)
   if (flavors.length) sentences.push(`Tastes ${list(flavors)}.`)
   if (!lead || lead.length > DESC_MAX - 20) {

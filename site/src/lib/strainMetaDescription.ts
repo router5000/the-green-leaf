@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { getSupabase } from '@/lib/supabase'
 import { getStrainCatalogSafe, isThinStrain } from '@/lib/strainCatalog'
 import { buildStrainDescription, buildStrainTitle, DESC_MIN, DESC_MAX } from '@/lib/strainSeoText'
+import { getStrainAliases, titleAliasFor } from '@/lib/strainAliases'
 import { hideUnsourced, SOURCES_EMBED } from '@/lib/sourcedFields'
 
 const baseUrl = 'https://strainreport.com'
@@ -10,6 +11,7 @@ export type StrainSeo = { meta_title: string | null; meta_description: string | 
 
 export type StrainMetaRow = {
   name: string
+  aka?: string[] | null
   strain_type: string | null
   short_description: string | null
   thc_min?: number | null
@@ -22,8 +24,8 @@ export type StrainMetaRow = {
 }
 
 /** Unique, data-driven meta description (140–158 chars, never cut mid-word). */
-export function buildStrainMetaDescription(data: StrainMetaRow): string {
-  return buildStrainDescription(data)
+export function buildStrainMetaDescription(data: StrainMetaRow, slug = ''): string {
+  return buildStrainDescription({ ...data, aliases: getStrainAliases({ slug, name: data.name, aka: data.aka }) })
 }
 
 export function strainSeoRow(data: Pick<StrainMetaRow, 'strain_seo'>): StrainSeo | null {
@@ -35,10 +37,10 @@ export function strainSeoRow(data: Pick<StrainMetaRow, 'strain_seo'>): StrainSeo
  * A curated DB meta_description wins only when it is already DESC_MIN–DESC_MAX
  * chars and ends on a full sentence; otherwise we build one from the strain's data.
  */
-export function resolveStrainDescription(data: StrainMetaRow): string {
+export function resolveStrainDescription(data: StrainMetaRow, slug = ''): string {
   const seo = strainSeoRow(data)?.meta_description?.trim()
   if (seo && seo.length >= DESC_MIN && seo.length <= DESC_MAX && /[.!?]$/.test(seo)) return seo
-  return buildStrainMetaDescription(data)
+  return buildStrainMetaDescription(data, slug)
 }
 
 export async function generateMetadata({
@@ -51,7 +53,7 @@ export async function generateMetadata({
   try {
     const result = await getSupabase()
       .from('strains')
-      .select('name, strain_type, short_description, thc_min, thc_max, flavors, effects(effect_name, effect_type), terpenes(terpene_name, percentage), strain_seo(meta_title, meta_description), ' + SOURCES_EMBED)
+      .select('name, aka, strain_type, short_description, thc_min, thc_max, flavors, effects(effect_name, effect_type), terpenes(terpene_name, percentage), strain_seo(meta_title, meta_description), ' + SOURCES_EMBED)
       .eq('slug', slug)
       .single()
     const row = (result as unknown as { data: StrainMetaRow | null }).data
@@ -64,8 +66,8 @@ export async function generateMetadata({
 
   // Uniform, unique title format for every strain (DB meta_title is not used:
   // the old fallback "<Name> Strain | The Strain Report" was generic).
-  const title = buildStrainTitle(data.name)
-  const description = resolveStrainDescription(data)
+  const title = buildStrainTitle(data.name, undefined, titleAliasFor(slug))
+  const description = resolveStrainDescription(data, slug)
 
   // Thin-page gate: below THIN_STRAIN_WORD_THRESHOLD visible words the
   // profile stays live and linked but is kept out of the index.

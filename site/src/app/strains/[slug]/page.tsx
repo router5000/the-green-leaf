@@ -19,6 +19,7 @@ import {
 } from '@/lib/strainCatalog'
 import { getComparisonPairsForStrain, getPopularStrains } from '@/lib/strainComparisons'
 import PopularStrainsBlock from '@/components/PopularStrainsBlock'
+import { getStrainAliases, getStrainAlternateNames } from '@/lib/strainAliases'
 
 // ISR: profiles are pre-rendered from the catalog and refreshed daily.
 // Unknown/new slugs still render on demand (dynamicParams defaults to true).
@@ -164,11 +165,16 @@ export default async function StrainDetailPage({
   if (s.difficulty)                           productProps.push({ name: 'Difficulty', value: s.difficulty })
   if (s.origin_country)                       productProps.push({ name: 'Origin', value: s.origin_country })
 
+  // Visible "Also known as" list: database aka plus sourced extras (strainAliases.ts).
+  const aliases = getStrainAliases({ slug: s.slug, name: s.name, aka: s.aka })
+  const alternateNames = getStrainAlternateNames({ slug: s.slug, name: s.name, aka: s.aka })
+
   const strainSchema = {
     '@context': 'https://schema.org',
     '@type': 'Thing',
     additionalType: 'CannabisStrainProfile',
     name: s.name,
+    ...(alternateNames.length ? { alternateName: alternateNames } : {}),
     description: s.short_description ?? s.description ?? `${s.name} cannabis strain profile`,
     url: `${baseUrl}/strains/${s.slug}`,
     additionalProperty: productProps.map((p) => ({ '@type': 'PropertyValue', ...p })),
@@ -266,8 +272,8 @@ export default async function StrainDetailPage({
           </span>
         </div>
 
-        {s.aka && s.aka.length > 0 && (
-          <p className="text-sm text-gray-400 mb-4">Also known as: {s.aka.join(', ')}</p>
+        {aliases.length > 0 && (
+          <p className="text-sm text-gray-400 mb-4">Also known as: {aliases.join(', ')}</p>
         )}
 
         {/* THC / CBD pills */}

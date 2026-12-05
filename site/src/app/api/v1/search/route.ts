@@ -1,5 +1,6 @@
 import { getSortedPostsData } from '@/lib/posts'
 import { getStrainCatalogSafe } from '@/lib/strainCatalog'
+import { matchesStrainQuery } from '@/lib/strainAliases'
 import { statesData } from '@/data/statesData'
 
 export const revalidate = 3600
@@ -18,7 +19,7 @@ export async function GET(req: Request) {
   if (type === 'all' || type === 'strain') {
     const catalog = await getStrainCatalogSafe()
     out.strains = catalog
-      .filter(s => s.name.toLowerCase().includes(q) || (s.aka || []).some(a => a.toLowerCase().includes(q)))
+      .filter(s => s.name.toLowerCase().includes(q) || matchesStrainQuery(q, s))
       .slice(0, limit)
       .map(s => ({
         name: s.name, slug: s.slug, type: s.strain_type,
