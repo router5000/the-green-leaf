@@ -64,3 +64,44 @@ def test_source_rows_mapping():
                                                          "fetched_at": "2026-11-02"}])
     assert rows[0]["source_url"] == L and rows[0]["source_name"] == "Leafly" and rows[0]["slug"] == "x"
     assert rows[0]["retrieved_at"] == "2026-11-02"
+
+
+# ── --strict: hand-made drafts get the research path's gates ────────────────
+
+def _long_draft(text_type="hybrid"):
+    desc = " ".join(["Word"] * 300)
+    return {"short_description": f"X is a {text_type}.", "description": desc,
+            "claims": [{"sentence": f"X is a {text_type}.", "url": L}]}
+
+
+def test_strict_passes_clean_long_draft():
+    r = es.strict_reasons("X", None, _long_draft(), "hybrid",
+                          bundle_fn=lambda d: {"sources": []}, validator=lambda a, b: [])
+    assert r == []
+
+
+def test_strict_blocks_validator_errors_short_pages_and_type_conflicts():
+    errs = [{"rule": "unsupported", "detail": "no source snippet"}]
+    r = es.strict_reasons("X", None, _long_draft(), "hybrid",
+                          bundle_fn=lambda d: {"sources": []}, validator=lambda a, b: errs)
+    assert any("[unsupported]" in x for x in r)
+    short = {"short_description": "X.", "description": "Short.", "claims": []}
+    r = es.strict_reasons("X", None, short, "hybrid", bundle_fn=lambda d: {"sources": []},
+                          validator=lambda a, b: [])
+    assert any(x.startswith(es.INSUFFICIENT) for x in r)
+    r = es.strict_reasons("X", None, _long_draft("sativa"), "indica",
+                          bundle_fn=lambda d: {"sources": []}, validator=lambda a, b: [])
+    assert any(x.startswith(es.TYPE_CONFLICT) for x in r)
+
+
+def test_from_file_strict_flag_runs_gates(tmp_path, monkeypatch):
+    monkeypatch.setattr(es, "REPORT_DIR", tmp_path)
+    monkeypatch.setattr(es, "sb_conf", lambda: (None, None))
+    seen = []
+    monkeypatch.setattr(es, "strict_reasons", lambda *a, **k: seen.append(a[0]) or ["[x] blocked"])
+    f = tmp_path / "d.json"
+    f.write_text(json.dumps([{"slug": "good", "draft": {"flavors": ["grape"]},
+                              "sources": [{"field": "flavors", "url": L}]}]))
+    assert es.main(["--from-file", str(f), "--strict"]) == 1
+    assert seen == ["Good"]
+    assert es.main(["--from-file", str(f)]) == 0   # not strict: unchanged behaviour

@@ -1,0 +1,243 @@
+{
+  "drafts": [
+    {
+      "slug": "whitethorn-rose",
+      "stored_strain_type": "hybrid",
+      "draft": {
+        "short_description": "Whitethorn Rose is a hybrid from California's Huckleberry Hill Farms, crossing Paradise Punch and Lemon OG. It is known for its dramatic purple color, and can smell like earthy, lavender, and cream.",
+        "description": "Whitethorn Rose is a hybrid strain bred by Huckleberry Hill Farms in California. It is a cross of Paradise Punch and Lemon OG, where Paradise Punch is itself a cross of Blackberry Kush and Lavender Berry, and Lemon OG is a cross of OG #18 and Las Vegas Lemon Skunk. Sources disagree on the exact strain type. Whitethorn Rose has a dramatic purple color and produces dense, oversized, rose-shaped emerald-green buds with vivid purple undertones, thick red-orange hairs, and a coating of tiny purple-tinted white crystal trichomes. The aroma can smell earthy, lavender, and creamy, with a heavy citrus and lemony musk when the bud is broken apart; aromas turn spicier the more you smoke. The flavor is described as sweet, fruity, citrus, berry, and hashy, with a sweet yet sour lemony citrus candy taste accented by a touch of fresh earthiness. Users report feeling happy, uplifted, relaxed, creative, and focused. AllBud describes effects as instant, filling users with a boosted sense of energy and motivation, with focus and creativity. AllBud lists its aroma as citrus, herbal, lemon, pungent, skunky, sour, and spicy. AllBud says the high is eye-opening, with instant effects that get your mind moving as soon as you exhale. The Highest Critic notes that Huckleberry Hill Farms is run by second generation farmers in the Emerald Triangle, in Humboldt. The Highest Critic credits Huckleberry Hill Farms as both the original breeder and the grower.",
+        "flavors": [
+          "sweet",
+          "citrus",
+          "berry",
+          "earthy",
+          "lemon",
+          "candy",
+          "sour",
+          "fruity",
+          "hashy",
+          "lavender",
+          "rose"
+        ],
+        "aromas": [
+          "earthy",
+          "lavender",
+          "citrus",
+          "lemon",
+          "sour",
+          "spicy",
+          "creamy"
+        ],
+        "colors": [
+          "purple",
+          "green"
+        ],
+        "origin_country": "United States",
+        "effects": [
+          {
+            "effect_name": "happy",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "uplifted",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "relaxed",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "creative",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "focused",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "euphoric",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "energetic",
+            "effect_type": "positive",
+            "intensity": 3
+          }
+        ],
+        "genetics": [
+          {
+            "parent_strain_name": "Paradise Punch",
+            "parent_type": "mother"
+          },
+          {
+            "parent_strain_name": "Lemon OG",
+            "parent_type": "father"
+          }
+        ],
+        "claims": [
+          {
+            "sentence": "Whitethorn Rose is a hybrid from California's Huckleberry Hill Farms, crossing Paradise Punch and Lemon OG.",
+            "url": "https://www.leafly.com/strains/whitethorn-rose"
+          },
+          {
+            "sentence": "It is known for its dramatic purple color, and can smell like earthy, lavender, and cream.",
+            "url": "https://www.leafly.com/strains/whitethorn-rose"
+          },
+          {
+            "sentence": "Whitethorn Rose is a hybrid strain bred by Huckleberry Hill Farms in California.",
+            "url": "https://www.fatnugsmag.com/a-ganjier-review-of-whitethorn-rose-grown-by-huckleberry-hill-farms/"
+          },
+          {
+            "sentence": "It is a cross of Paradise Punch and Lemon OG, where Paradise Punch is itself a cross of Blackberry Kush and Lavender Berry, and Lemon OG is a cross of OG #18 and Las Vegas Lemon Skunk.",
+            "url": "https://www.leafly.com/strains/whitethorn-rose"
+          },
+          {
+            "sentence": "Sources disagree on the exact strain type.",
+            "url": "https://www.leafly.com/strains/whitethorn-rose"
+          },
+          {
+            "sentence": "Whitethorn Rose has a dramatic purple color and produces dense, oversized, rose-shaped emerald-green buds with vivid purple undertones, thick red-orange hairs, and a coating of tiny purple-tinted white crystal trichomes.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose"
+          },
+          {
+            "sentence": "The aroma can smell earthy, lavender, and creamy, with a heavy citrus and lemony musk when the bud is broken apart; aromas turn spicier the more you smoke.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose"
+          },
+          {
+            "sentence": "The flavor is described as sweet, fruity, citrus, berry, and hashy, with a sweet yet sour lemony citrus candy taste accented by a touch of fresh earthiness.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose"
+          },
+          {
+            "sentence": "Users report feeling happy, uplifted, relaxed, creative, and focused.",
+            "url": "https://www.leafly.com/strains/whitethorn-rose"
+          },
+          {
+            "sentence": "AllBud describes effects as instant, filling users with a boosted sense of energy and motivation, with focus and creativity.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose"
+          },
+          {
+            "sentence": "AllBud says the high is eye-opening, with instant effects that get your mind moving as soon as you exhale.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose"
+          },
+          {
+            "sentence": "The Highest Critic notes that Huckleberry Hill Farms is run by second generation farmers in the Emerald Triangle, in Humboldt.",
+            "url": "https://thehighestcritic.com/reviews/strain-review-whitethorn-rose-by-huckleberry-hill-farms/"
+          },
+          {
+            "sentence": "The Highest Critic credits Huckleberry Hill Farms as both the original breeder and the grower.",
+            "url": "https://thehighestcritic.com/reviews/strain-review-whitethorn-rose-by-huckleberry-hill-farms/"
+          },
+          {
+            "sentence": "AllBud lists its aroma as citrus, herbal, lemon, pungent, skunky, sour, and spicy.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "field": "genetics",
+          "url": "https://www.leafly.com/strains/whitethorn-rose",
+          "quote": "The Whitethorn Rose cannabis strain is an award-winning cross of Paradise Punch and Lemon OG."
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose",
+          "quote": "created through crossing the delicious Paradise Punch X Lemon OG strains"
+        },
+        {
+          "field": "origin_country",
+          "url": "https://www.leafly.com/strains/whitethorn-rose",
+          "quote": "Whitethorn Rose comes from California's Huckleberry Hill Farms."
+        },
+        {
+          "field": "origin_country",
+          "url": "https://www.fatnugsmag.com/a-ganjier-review-of-whitethorn-rose-grown-by-huckleberry-hill-farms/",
+          "quote": "Huckleberry Hill Farms, known for producing some of the finest craft cannabis California has to offer"
+        },
+        {
+          "field": "colors",
+          "url": "https://www.leafly.com/strains/whitethorn-rose",
+          "quote": "Whitethorn Rose has a dramatic purple color"
+        },
+        {
+          "field": "colors",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose",
+          "quote": "beautiful dense oversized rose-shaped emerald-green nugs with vivid purple undertones, thick red-orange hairs"
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.leafly.com/strains/whitethorn-rose",
+          "quote": "The Whitethorn Rose strain can taste sweet, fruity, citrus, berry, and hashy."
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose",
+          "quote": "The flavor is of sweet yet sour lemony citrus candy accented by a touch of fresh earthiness."
+        },
+        {
+          "field": "flavors",
+          "url": "https://thehighestcritic.com/reviews/strain-review-whitethorn-rose-by-huckleberry-hill-farms/",
+          "quote": "flavors of a clean and organic earth that mixes with a hint of lavender and finishes of with a smooth creamy berry, once I cracked the nug open a heavy citrus washes over me"
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.leafly.com/strains/whitethorn-rose",
+          "quote": "can smell like earthy, lavender and cream"
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose",
+          "quote": "aromas of sweet yet sour lemony citrus and pungent earthiness are released, intensifying with spiciness the more that you toke"
+        },
+        {
+          "field": "effects",
+          "url": "https://www.leafly.com/strains/whitethorn-rose",
+          "quote": "Reported effects of Whitethorn Rose: Happy, Euphoric, Uplifted, Relaxed, Creative, Focused."
+        },
+        {
+          "field": "effects",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose",
+          "quote": "The Whitethorn Rose strain has the following reputed effects: Creative, Euphoria, Happy, Motivation, Uplifting."
+        },
+        {
+          "field": "description",
+          "url": "https://www.leafly.com/strains/whitethorn-rose"
+        },
+        {
+          "field": "short_description",
+          "url": "https://www.leafly.com/strains/whitethorn-rose"
+        },
+        {
+          "field": "description",
+          "url": "https://www.fatnugsmag.com/a-ganjier-review-of-whitethorn-rose-grown-by-huckleberry-hill-farms/"
+        },
+        {
+          "field": "short_description",
+          "url": "https://www.fatnugsmag.com/a-ganjier-review-of-whitethorn-rose-grown-by-huckleberry-hill-farms/"
+        },
+        {
+          "field": "description",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose"
+        },
+        {
+          "field": "short_description",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose"
+        },
+        {
+          "field": "description",
+          "url": "https://thehighestcritic.com/reviews/strain-review-whitethorn-rose-by-huckleberry-hill-farms/"
+        },
+        {
+          "field": "short_description",
+          "url": "https://thehighestcritic.com/reviews/strain-review-whitethorn-rose-by-huckleberry-hill-farms/"
+        }
+      ]
+    }
+  ]
+}
