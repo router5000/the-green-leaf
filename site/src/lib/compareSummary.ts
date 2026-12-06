@@ -58,14 +58,26 @@ export function parentNames(s: SummaryStrain): string[] {
   return (s.genetics ?? []).map((g) => g.parent_strain_name?.trim()).filter(Boolean) as string[]
 }
 
+/** Effect names arrive in several forms ("Relaxation"/"Relaxed", "Sedation"/"Sleepy",
+ *  "Euphoria"/"Euphoric"); map them to one key so synonyms aren't shown as differences. */
+const EFFECT_ALIAS: Record<string, string> = {
+  relaxation: 'relaxed', relaxing: 'relaxed', relax: 'relaxed', calm: 'relaxed', calming: 'relaxed',
+  sedation: 'sleepy', sedated: 'sleepy', sedating: 'sleepy', sedative: 'sleepy', drowsy: 'sleepy', sleep: 'sleepy',
+  euphoria: 'euphoric', happiness: 'happy',
+  energy: 'energetic', energizing: 'energetic', energized: 'energetic',
+  creativity: 'creative', focus: 'focused', hunger: 'hungry',
+  uplift: 'uplifted', uplifting: 'uplifted', arousal: 'aroused', talkativeness: 'talkative', giggles: 'giggly',
+}
+export const effectKey = (s: string) => EFFECT_ALIAS[norm(s)] ?? norm(s)
+
 /** Split two lists into shared / only-A / only-B (case-insensitive, A's casing kept). */
-export function overlap(a: string[], b: string[]) {
-  const bSet = new Set(b.map(norm))
-  const aSet = new Set(a.map(norm))
+export function overlap(a: string[], b: string[], key: (s: string) => string = norm) {
+  const bSet = new Set(b.map(key))
+  const aSet = new Set(a.map(key))
   return {
-    shared: a.filter((x) => bSet.has(norm(x))),
-    onlyA: a.filter((x) => !bSet.has(norm(x))),
-    onlyB: b.filter((x) => !aSet.has(norm(x))),
+    shared: a.filter((x) => bSet.has(key(x))),
+    onlyA: a.filter((x) => !bSet.has(key(x))),
+    onlyB: b.filter((x) => !aSet.has(key(x))),
   }
 }
 
@@ -120,7 +132,7 @@ export function keyDifferences(a: SummaryStrain, b: SummaryStrain): string[] {
     out.push(`${cbdW === 'a' ? a.name : b.name} lists more CBD (${cbdW === 'a' ? cbdA : cbdB} vs ${cbdW === 'a' ? cbdB : cbdA}).`)
   }
 
-  const eff = overlap(positiveEffects(a), positiveEffects(b))
+  const eff = overlap(positiveEffects(a), positiveEffects(b), effectKey)
   if (eff.shared.length || eff.onlyA.length || eff.onlyB.length) {
     const parts: string[] = []
     if (eff.shared.length) parts.push(`Both list ${joinList(lc(eff.shared))} among reported effects`)

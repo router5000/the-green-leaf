@@ -88,3 +88,10 @@ test('FAQ answers', () => {
   assert.equal(diff.a, 'Acapulco Gold is a sativa strain with reported effects like euphoric and happy, while Afghani is an indica strain with reported effects like relaxed and sleepy.')
   assert.match(sleep.a, /^Afghani's reported effects include more relaxing or sleepy ones/)
 })
+
+test('effect synonyms count as shared, not as differences', () => {
+  const x = { name: 'X', slug: 'x', effects: [eff('Relaxation'), eff('Sedation'), eff('Euphoria')] }
+  const y = { name: 'Y', slug: 'y', effects: [eff('Sleepy'), eff('Relaxed'), eff('Euphoric')] }
+  const line = keyDifferences(x, y).find((l) => l.includes('reported effects'))
+  assert.equal(line, 'Both list relaxation, sedation and euphoria among reported effects.')
+})
