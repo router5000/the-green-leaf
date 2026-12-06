@@ -258,6 +258,10 @@ def strict_reasons(name: str, current: dict | None, draft: dict, stored: str | N
     the independent model check), the prose agrees with the stored/corrected type,
     and the page reaches the thin threshold."""
     reasons = []
+    if set(draft) <= {"strain_type", "strain_type_correction"}:
+        # Type-only correction: no prose to validate or count; type_correction()
+        # already required strain_type sources on 2+ domains.
+        return reasons
     validator = validator or (lambda art, b: validate(art, b).errors)
     for e in validator(as_article(name, draft), bundle_fn(draft)):
         reasons.append(f"[{e['rule']}] {e['detail']}")
