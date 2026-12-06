@@ -2,3 +2,4 @@
 *.tsbuildinfo
 .tmp-tests
 .tmp-tests-compare-seo
+.tmp-tests-compare-summary
