@@ -123,10 +123,10 @@ export function keyDifferences(a: SummaryStrain, b: SummaryStrain): string[] {
   const eff = overlap(positiveEffects(a), positiveEffects(b))
   if (eff.shared.length || eff.onlyA.length || eff.onlyB.length) {
     const parts: string[] = []
-    if (eff.shared.length) parts.push(`Both are reported as ${joinList(lc(eff.shared))}`)
+    if (eff.shared.length) parts.push(`Both list ${joinList(lc(eff.shared))} among reported effects`)
     const leans: string[] = []
-    if (eff.onlyA.length) leans.push(`${a.name} leans ${joinList(lc(eff.onlyA.slice(0, 2)))}`)
-    if (eff.onlyB.length) leans.push(`${b.name} leans ${joinList(lc(eff.onlyB.slice(0, 2)))}`)
+    if (eff.onlyA.length) leans.push(`${a.name} leans toward ${joinList(lc(eff.onlyA.slice(0, 2)))}`)
+    if (eff.onlyB.length) leans.push(`${b.name} leans toward ${joinList(lc(eff.onlyB.slice(0, 2)))}`)
     if (leans.length) parts.push(leans.join(', while '))
     if (parts.length) out.push(`${parts.join('; ')}.`)
   }
@@ -166,7 +166,7 @@ export function compareFaq(a: SummaryStrain, b: SummaryStrain): FaqItem[] {
   const desc = (s: SummaryStrain) => {
     const t = typeOf(s)
     const e = positiveEffects(s, 2)
-    return `${s.name} is ${t ? `${article(t)} ${t}` : 'a'} strain${e.length ? ` reported as ${joinList(lc(e))}` : ''}`
+    return `${s.name} is ${t ? `${article(t)} ${t}` : 'a'} strain${e.length ? ` with reported effects like ${joinList(lc(e))}` : ''}`
   }
   const difference = `${desc(a)}, while ${desc(b)}.`
 
