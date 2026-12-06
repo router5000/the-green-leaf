@@ -14,6 +14,17 @@ python scripts/enrich_strains.py --from-file drafts.json --apply  # write passin
 ```
 
 `--apply` needs `SUPABASE_URL` and `SUPABASE_SECRET_KEY`. `--from-file` exits 1 if any entry was rejected.
+
+Add `--strict` to `--from-file` to give hand-made drafts the same gates as research mode: every
+sentence goes through `validate_facts.py` (citations, medical, THC, awards, source support incl. the
+independent model check, against the cited pages fetched at run time), the prose must agree with the
+stored type, and the projected page must reach 300 words. Use `"claims": [{"sentence", "url"}]` to tie
+each sentence to its page.
+
+From GitHub (Actions → Content Maintenance → Run workflow), no local secrets needed:
+- `strain_slugs`: research and enrich only these slugs instead of the weekly queue.
+- `drafts_file`: a committed `data/strain_drafts/<name>.json`, run with `--from-file --strict`.
+- `apply_strains`: off for a dry run. Targeted runs skip the re-check and the digest.
 Reports go to `.logs/run_reports/`.
 
 ## `--from-file` draft JSON schema

@@ -1,0 +1,1062 @@
+{
+  "drafts": [
+    {
+      "slug": "headbanger",
+      "stored_strain_type": "hybrid",
+      "draft": {
+        "short_description": "Headbanger is a strain bred by Karma Genetics from a cross of Sour Diesel and Biker Kush, known for its dense, conic buds, sour aroma, and head-focused effects. It won the 2013 Cannabis Cup.",
+        "description": "Headbanger is a strain bred by Karma Genetics. Leafly describes it as a sativa-dominant hybrid and the winner of the 2013 Amsterdam Cannabis Cup. Headbanger inherits a dense, conic bud structure from its Kush forefathers, as well as the sour aroma and head-focused effects of its Sour Diesel mother plant. One user review describes the buds as extremely good looking, large and dense, equally covered in purple and green hues. Another source describes small to medium-sized flowers that cluster together in dense, popcorn-like formations, featuring thick, solid buds with bright lime green coloration and rust-colored pistils, all dusted with milky-white trichomes. Sources also note citrus flavors. Users report euphoric, uplifted, and creative effects. One source describes the experience as starting very cerebral, with the chill setting in about 30 minutes into the high. Leafly lists a reported 22% THC. Allbud lists a reported 25–28% THC. The dominant terpenes are myrcene, limonene, and caryophyllene. Headbanger won the 2013 Cannabis Cup. Leafly reports a 10 to 12 week flowering period that requires patience but promises high yields. AllBud lists its aroma as diesel, earthy, herbal, orange, skunky, and sweet. AllBud lists its taste as berry, citrus, diesel, skunky, sweet, and woody. AllBud notes that the buds are incredibly dense and borrow extensively from its Kush heritage. AllBud says it primarily offers a cerebral high that can make it easier to focus on the task at hand. Cannapedia lists a flavor profile of citrus, diesel, earthy, lemon, mango, pine, and sour. Cannapedia lists up to 28% THC and calls it potent and best for experienced users.",
+        "aka": [
+          "Headbanger Kush"
+        ],
+        "flavors": [
+          "diesel",
+          "citrus",
+          "chemical",
+          "skunk"
+        ],
+        "aromas": [
+          "diesel",
+          "sour",
+          "skunk"
+        ],
+        "colors": [
+          "purple",
+          "green"
+        ],
+        "effects": [
+          {
+            "effect_name": "euphoric",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "uplifted",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "creative",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "focused",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "energetic",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "happy",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "dry mouth",
+            "effect_type": "negative",
+            "intensity": 3
+          },
+          {
+            "effect_name": "dry eyes",
+            "effect_type": "negative",
+            "intensity": 3
+          },
+          {
+            "effect_name": "paranoia",
+            "effect_type": "negative",
+            "intensity": 3
+          },
+          {
+            "effect_name": "anxiety",
+            "effect_type": "negative",
+            "intensity": 3
+          },
+          {
+            "effect_name": "talkative",
+            "effect_type": "positive",
+            "intensity": 3
+          }
+        ],
+        "terpenes": [
+          {
+            "terpene_name": "myrcene"
+          },
+          {
+            "terpene_name": "limonene"
+          },
+          {
+            "terpene_name": "caryophyllene"
+          },
+          {
+            "terpene_name": "linalool"
+          },
+          {
+            "terpene_name": "pinene"
+          },
+          {
+            "terpene_name": "humulene"
+          }
+        ],
+        "genetics": [
+          {
+            "parent_strain_name": "Sour Diesel",
+            "parent_type": "mother"
+          },
+          {
+            "parent_strain_name": "Biker Kush",
+            "parent_type": "father"
+          }
+        ],
+        "claims": [
+          {
+            "sentence": "Headbanger is a strain bred by Karma Genetics from a cross of Sour Diesel and Biker Kush, known for its dense, conic buds, sour aroma, and head-focused effects.",
+            "url": "https://www.leafly.com/strains/headbanger"
+          },
+          {
+            "sentence": "It won the 2013 Cannabis Cup.",
+            "url": "https://www.leafly.com/strains/headbanger"
+          },
+          {
+            "sentence": "Headbanger is a strain bred by Karma Genetics.",
+            "url": "https://www.leafly.com/strains/headbanger"
+          },
+          {
+            "sentence": "Leafly describes it as a sativa-dominant hybrid and the winner of the 2013 Amsterdam Cannabis Cup.",
+            "url": "https://www.leafly.com/strains/headbanger"
+          },
+          {
+            "sentence": "Headbanger inherits a dense, conic bud structure from its Kush forefathers, as well as the sour aroma and head-focused effects of its Sour Diesel mother plant.",
+            "url": "https://www.leafly.com/strains/headbanger"
+          },
+          {
+            "sentence": "One user review describes the buds as extremely good looking, large and dense, equally covered in purple and green hues.",
+            "url": "https://www.leafly.com/strains/headbanger"
+          },
+          {
+            "sentence": "Another source describes small to medium-sized flowers that cluster together in dense, popcorn-like formations, featuring thick, solid buds with bright lime green coloration and rust-colored pistils, all dusted with milky-white trichomes.",
+            "url": "https://cannapedia.ai/strain/headbanger/"
+          },
+          {
+            "sentence": "Sources also note citrus flavors.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/headbanger"
+          },
+          {
+            "sentence": "Users report euphoric, uplifted, and creative effects.",
+            "url": "https://www.leafly.com/strains/headbanger"
+          },
+          {
+            "sentence": "One source describes the experience as starting very cerebral, with the chill setting in about 30 minutes into the high.",
+            "url": "https://www.leafly.com/strains/headbanger"
+          },
+          {
+            "sentence": "Leafly lists a reported 22% THC.",
+            "url": "https://www.leafly.com/strains/headbanger"
+          },
+          {
+            "sentence": "Allbud lists a reported 25–28% THC.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/headbanger"
+          },
+          {
+            "sentence": "The dominant terpenes are myrcene, limonene, and caryophyllene.",
+            "url": "https://www.leafly.com/strains/headbanger"
+          },
+          {
+            "sentence": "Headbanger won the 2013 Cannabis Cup.",
+            "url": "https://www.leafly.com/strains/headbanger"
+          },
+          {
+            "sentence": "Leafly reports a 10 to 12 week flowering period that requires patience but promises high yields.",
+            "url": "https://www.leafly.com/strains/headbanger"
+          },
+          {
+            "sentence": "AllBud lists its aroma as diesel, earthy, herbal, orange, skunky, and sweet.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/headbanger"
+          },
+          {
+            "sentence": "AllBud lists its taste as berry, citrus, diesel, skunky, sweet, and woody.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/headbanger"
+          },
+          {
+            "sentence": "AllBud notes that the buds are incredibly dense and borrow extensively from its Kush heritage.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/headbanger"
+          },
+          {
+            "sentence": "AllBud says it primarily offers a cerebral high that can make it easier to focus on the task at hand.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/headbanger"
+          },
+          {
+            "sentence": "Cannapedia lists a flavor profile of citrus, diesel, earthy, lemon, mango, pine, and sour.",
+            "url": "https://cannapedia.ai/strain/headbanger/"
+          },
+          {
+            "sentence": "Cannapedia lists up to 28% THC and calls it potent and best for experienced users.",
+            "url": "https://cannapedia.ai/strain/headbanger/"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "field": "aka",
+          "url": "https://www.leafly.com/strains/headbanger",
+          "quote": "Headbanger, also known as \"Headbanger Kush,\" is a sativa-dominant hybrid marijuana strain"
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.leafly.com/strains/headbanger",
+          "quote": "Flavors of Headbanger: Chemical, Skunk, Diesel."
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/headbanger",
+          "quote": "The Headbanger strain tastes like Berry, Citrus, Diesel, Skunky, Sweet, Woody."
+        },
+        {
+          "field": "flavors",
+          "url": "https://cannapedia.ai/strain/headbanger/",
+          "quote": "Headbanger features a flavor profile of citrus, diesel, earthy, lemon, mango, pine, sour."
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/headbanger",
+          "quote": "The Headbanger strain smells Diesel, Earthy, Herbal, Orange, Skunky, Sweet."
+        },
+        {
+          "field": "colors",
+          "url": "https://www.leafly.com/strains/headbanger",
+          "quote": "Extremely good looking large and dense buds equally covered in purple and green hues."
+        },
+        {
+          "field": "effects",
+          "url": "https://www.leafly.com/strains/headbanger",
+          "quote": "Reported effects of Headbanger: Focused, Euphoric, Uplifted, Creative, Energetic, Talkative."
+        },
+        {
+          "field": "effects",
+          "url": "https://cannapedia.ai/strain/headbanger/",
+          "quote": "Headbanger is a hybrid strain that primarily produces euphoric effects at 85% intensity, followed by uplifted."
+        },
+        {
+          "field": "effects",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/headbanger",
+          "quote": "The Headbanger strain has the following reputed effects: Creative, Euphoria, Focus, Happy, Uplifting."
+        },
+        {
+          "field": "effects",
+          "url": "https://cannapedia.ai/strain/headbanger/",
+          "quote": "Some users report dry mouth, dry eyes, paranoia, anxiety"
+        },
+        {
+          "field": "terpenes",
+          "url": "https://www.leafly.com/strains/headbanger",
+          "quote": "Top terpenes of Headbanger: Caryophyllene, Limonene, Linalool, Pinene, Humulene, Myrcene."
+        },
+        {
+          "field": "terpenes",
+          "url": "https://cannapedia.ai/strain/headbanger/",
+          "quote": "The dominant terpenes include Myrcene and Limonene."
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.leafly.com/strains/headbanger",
+          "quote": "Headbanger is made from a cross between Sour Diesel and Biker Kush."
+        },
+        {
+          "field": "genetics",
+          "url": "https://cannapedia.ai/strain/headbanger/",
+          "quote": "This strain is made from a cross between Sour Diesel and Biker Kush, combining the dense, conic bud structure from its Kush forefathers with the sour aroma and head-focused effects of its Sour Diesel mother plant."
+        },
+        {
+          "field": "description",
+          "url": "https://www.leafly.com/strains/headbanger"
+        },
+        {
+          "field": "short_description",
+          "url": "https://www.leafly.com/strains/headbanger"
+        },
+        {
+          "field": "description",
+          "url": "https://cannapedia.ai/strain/headbanger/"
+        },
+        {
+          "field": "short_description",
+          "url": "https://cannapedia.ai/strain/headbanger/"
+        },
+        {
+          "field": "description",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/headbanger"
+        },
+        {
+          "field": "short_description",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/headbanger"
+        }
+      ]
+    },
+    {
+      "slug": "cadillac-rainbow",
+      "stored_strain_type": "indica",
+      "draft": {
+        "short_description": "Cadillac Rainbow is a strain bred by 3rd Coast Genetics, delivering a gassy, fruity profile with diesel, citrus, sweet, cherry, and lemon notes.",
+        "description": "KindGreenBuds says it was developed by 3rd Coast Genetics, the Michigan breeding operation founded by MaxYields, through a pairing of Runtz and Pure Michigan. Leafly lists a reported 32.54% THC for this strain. JointCommerce menus list a reported 26–28% THC, with a median of 28% across multiple labels. Sweet citrus and cherry appear first, but diesel, damp earth, and a deep savory quality build underneath — sometimes producing impressions of onion, garlic, or rich cooked food. The California listing described it as super sweet, gassy, and lemony with flavors of passion fruit, honey, and cotton candy. Visually, Leafly user reviews describe beautiful coloration including hues of purple, orange, and green. The Ohio dispensary page similarly describes deep purple and lush green hues, accented by orange hairs and a heavy coat of frosty trichomes. Users report feeling relaxed, euphoric, happy, giggly, sleepy, and hungry. The JointCommerce guide describes a steadily elevating mood and a tingling euphoric sensation, with physical relaxation becoming more prominent as the session progresses. Leafly reviewers often caution that it is a potent strain, best suited for experienced smokers. JointCommerce notes that menus in California, Ohio and Illinois describe a sweet, gassy flower with cherry, citrus and candy notes and a savory funk underneath. JointCommerce adds that it is grown by several brands, so the plural and singular names both show up on labels. KindGreenBuds lists an indoor flowering time of 8 to 9 weeks and an outdoor harvest in mid to late September. KindGreenBuds notes that beautifully dark flowers can arrive coated in silver-white resin.",
+        "aka": [
+          "Cadillac Rainbows",
+          "Cadillac Rainbowz"
+        ],
+        "flavors": [
+          "diesel",
+          "citrus",
+          "ammonia",
+          "earthy",
+          "sweet"
+        ],
+        "aromas": [
+          "diesel",
+          "lemon",
+          "cherry",
+          "pungent",
+          "ammonia",
+          "earthy",
+          "savory"
+        ],
+        "colors": [
+          "purple",
+          "orange",
+          "green"
+        ],
+        "origin_country": "United States",
+        "effects": [
+          {
+            "effect_name": "relaxed",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "euphoric",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "happy",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "giggly",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "sleepy",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "hungry",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "dry mouth",
+            "effect_type": "negative",
+            "intensity": 3
+          },
+          {
+            "effect_name": "dizziness",
+            "effect_type": "negative",
+            "intensity": 3
+          }
+        ],
+        "terpenes": [
+          {
+            "terpene_name": "myrcene"
+          },
+          {
+            "terpene_name": "caryophyllene"
+          },
+          {
+            "terpene_name": "limonene"
+          }
+        ],
+        "genetics": [
+          {
+            "parent_strain_name": "Pure Michigan",
+            "parent_type": "mother"
+          },
+          {
+            "parent_strain_name": "Runtz",
+            "parent_type": "father"
+          }
+        ],
+        "claims": [
+          {
+            "sentence": "Cadillac Rainbow is a strain bred by 3rd Coast Genetics, delivering a gassy, fruity profile with diesel, citrus, sweet, cherry, and lemon notes.",
+            "url": "https://www.leafly.com/strains/cadillac-rainbow"
+          },
+          {
+            "sentence": "KindGreenBuds says it was developed by 3rd Coast Genetics, the Michigan breeding operation founded by MaxYields, through a pairing of Runtz and Pure Michigan.",
+            "url": "https://kindgreenbuds.com/marijuana-strains/cadillac-rainbow/"
+          },
+          {
+            "sentence": "Leafly lists a reported 32.54% THC for this strain.",
+            "url": "https://www.leafly.com/strains/cadillac-rainbow"
+          },
+          {
+            "sentence": "JointCommerce menus list a reported 26–28% THC, with a median of 28% across multiple labels.",
+            "url": "https://www.jointcommerce.com/blog/cadillac-rainbow-strain-allbud-a-comprehensive-strain-guide"
+          },
+          {
+            "sentence": "Sweet citrus and cherry appear first, but diesel, damp earth, and a deep savory quality build underneath — sometimes producing impressions of onion, garlic, or rich cooked food.",
+            "url": "https://kindgreenbuds.com/marijuana-strains/cadillac-rainbow/"
+          },
+          {
+            "sentence": "The California listing described it as super sweet, gassy, and lemony with flavors of passion fruit, honey, and cotton candy.",
+            "url": "https://www.jointcommerce.com/blog/cadillac-rainbow-strain-allbud-a-comprehensive-strain-guide"
+          },
+          {
+            "sentence": "Visually, Leafly user reviews describe beautiful coloration including hues of purple, orange, and green.",
+            "url": "https://www.leafly.com/strains/cadillac-rainbow"
+          },
+          {
+            "sentence": "The Ohio dispensary page similarly describes deep purple and lush green hues, accented by orange hairs and a heavy coat of frosty trichomes.",
+            "url": "https://www.jointcommerce.com/blog/cadillac-rainbow-strain-allbud-a-comprehensive-strain-guide"
+          },
+          {
+            "sentence": "Users report feeling relaxed, euphoric, happy, giggly, sleepy, and hungry.",
+            "url": "https://www.leafly.com/strains/cadillac-rainbow"
+          },
+          {
+            "sentence": "The JointCommerce guide describes a steadily elevating mood and a tingling euphoric sensation, with physical relaxation becoming more prominent as the session progresses.",
+            "url": "https://www.jointcommerce.com/blog/cadillac-rainbow-strain-allbud-a-comprehensive-strain-guide"
+          },
+          {
+            "sentence": "Leafly reviewers often caution that it is a potent strain, best suited for experienced smokers.",
+            "url": "https://www.leafly.com/strains/cadillac-rainbow"
+          },
+          {
+            "sentence": "JointCommerce notes that menus in California, Ohio and Illinois describe a sweet, gassy flower with cherry, citrus and candy notes and a savory funk underneath.",
+            "url": "https://www.jointcommerce.com/blog/cadillac-rainbow-strain-allbud-a-comprehensive-strain-guide"
+          },
+          {
+            "sentence": "JointCommerce adds that it is grown by several brands, so the plural and singular names both show up on labels.",
+            "url": "https://www.jointcommerce.com/blog/cadillac-rainbow-strain-allbud-a-comprehensive-strain-guide"
+          },
+          {
+            "sentence": "KindGreenBuds lists an indoor flowering time of 8 to 9 weeks and an outdoor harvest in mid to late September.",
+            "url": "https://kindgreenbuds.com/marijuana-strains/cadillac-rainbow/"
+          },
+          {
+            "sentence": "KindGreenBuds notes that beautifully dark flowers can arrive coated in silver-white resin.",
+            "url": "https://kindgreenbuds.com/marijuana-strains/cadillac-rainbow/"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "field": "aka",
+          "url": "https://www.leafly.com/strains/cadillac-rainbow",
+          "quote": "Cadillac Rainbows (aka Cadillac Rainbow, Cadillac Rainbowz)."
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.leafly.com/strains/cadillac-rainbow",
+          "quote": "Flavors of Cadillac Rainbows: Ammonia, Diesel, Earthy."
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.leafly.com/strains/cadillac-rainbow",
+          "quote": "Cadillac Rainbow features flavors like diesel, citrus, and sweet."
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.leafly.com/strains/cadillac-rainbow",
+          "quote": "This strain is a gassy and fruity hybrid that has a lemon and diesel flavor with hints of cherry and mint."
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.jointcommerce.com/blog/cadillac-rainbow-strain-allbud-a-comprehensive-strain-guide",
+          "quote": "notes of pungent diesel, sweet citrus, and fruity cherry with subtle hints of mint and earthy herbs."
+        },
+        {
+          "field": "aromas",
+          "url": "https://kindgreenbuds.com/marijuana-strains/cadillac-rainbow/",
+          "quote": "diesel, damp earth, pepper, and a deep savory quality build underneath, sometimes producing impressions of onion, garlic, bouillon, or rich cooked food."
+        },
+        {
+          "field": "colors",
+          "url": "https://www.leafly.com/strains/cadillac-rainbow",
+          "quote": "many reviewers describing its beautiful coloration, including hues of purple, orange, and green."
+        },
+        {
+          "field": "effects",
+          "url": "https://www.leafly.com/strains/cadillac-rainbow",
+          "quote": "Reported effects of Cadillac Rainbows: Relaxed, Euphoric, Happy, Giggly, Sleepy, Hungry."
+        },
+        {
+          "field": "effects",
+          "url": "https://kindgreenbuds.com/marijuana-strains/cadillac-rainbow/",
+          "quote": "Dry mouth, dizziness, temporary anxiety, and impaired coordination are all possible when THC intake exceeds personal tolerance."
+        },
+        {
+          "field": "terpenes",
+          "url": "https://www.leafly.com/strains/cadillac-rainbow",
+          "quote": "it may contain some myrcene or linalool based on its aroma and effects."
+        },
+        {
+          "field": "terpenes",
+          "url": "https://www.jointcommerce.com/blog/cadillac-rainbow-strain-allbud-a-comprehensive-strain-guide",
+          "quote": "the California listing names β-caryophyllene, β-myrcene and D-limonene as the leads."
+        },
+        {
+          "field": "terpenes",
+          "url": "https://kindgreenbuds.com/marijuana-strains/cadillac-rainbow/",
+          "quote": "Terpene Profile: Beta-caryophyllene, limonene, myrcene"
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.leafly.com/strains/cadillac-rainbow",
+          "quote": "Cadillac Rainbows is a hybrid weed strain made from a genetic cross between Pure Michigan x Runtz."
+        },
+        {
+          "field": "origin_country",
+          "url": "https://www.leafly.com/strains/cadillac-rainbow",
+          "quote": "Bred by 3rd Coast Genetics"
+        },
+        {
+          "field": "origin_country",
+          "url": "https://kindgreenbuds.com/marijuana-strains/cadillac-rainbow/",
+          "quote": "Cadillac Rainbow was developed by 3rd Coast Genetics, the Michigan breeding operation founded by MaxYields"
+        },
+        {
+          "field": "description",
+          "url": "https://www.leafly.com/strains/cadillac-rainbow"
+        },
+        {
+          "field": "short_description",
+          "url": "https://www.leafly.com/strains/cadillac-rainbow"
+        },
+        {
+          "field": "description",
+          "url": "https://kindgreenbuds.com/marijuana-strains/cadillac-rainbow/"
+        },
+        {
+          "field": "short_description",
+          "url": "https://kindgreenbuds.com/marijuana-strains/cadillac-rainbow/"
+        },
+        {
+          "field": "description",
+          "url": "https://www.jointcommerce.com/blog/cadillac-rainbow-strain-allbud-a-comprehensive-strain-guide"
+        },
+        {
+          "field": "short_description",
+          "url": "https://www.jointcommerce.com/blog/cadillac-rainbow-strain-allbud-a-comprehensive-strain-guide"
+        }
+      ]
+    },
+    {
+      "slug": "hash-burger",
+      "stored_strain_type": "hybrid",
+      "draft": {
+        "short_description": "Hash Burger is Leafly Strain of the Year 2025, a cross of Han Solo Hash Plant and Double Burger. Leafly lists a reported 30% THC.",
+        "description": "Hash Burger is a cannabis strain created from a cross of Han Solo Hash Plant and Double Burger. Leafly describes it as a slightly indica-dominant hybrid. Leafly lists a reported 30% THC. Hash Burger was named Leafly Strain of the Year 2025. Leafly notes it won silver at the 2024 CA State Fair Cannabis Awards for its high THCa content. KindGreenBuds describes its smell as unusually aggressive, with onion, ammonia, black pepper, skunk, diesel, and an almost hash-like richness. Flavors follow the same direction, with ammonia, pepper, and cheese noted on Leafly, and spicy, lemon, and pine noted on AllBud. The three dominant terpenes confirmed across multiple sources are myrcene, caryophyllene, and limonene. Myrcene underpins the earthy and musky base, caryophyllene reinforces pepper and spice, and limonene contributes a citrus sharpness. KindGreenBuds says a wave of euphoria may arrive before the heavier physical effects. Users report feeling sleepy, relaxed, euphoric, tingly, happy, and hungry. KindGreenBuds notes the cerebral component feels hazy and immersive, with body weight building steadily and movement becoming increasingly optional at larger amounts. Sources consistently position Hash Burger as an evening strain. AllBud describes a sweet yet super spicy lemony hash taste accented by a touch of woody pine and fresh flowers. AllBud says the high works through the brain first before taking on the rest of the body. KindGreenBuds lists a flowering time of 9 weeks indoors, with an outdoor harvest in early to mid-October. KindGreenBuds says abundant resin helped it gain a strong reputation among solventless hash makers as well as flower consumers.",
+        "aka": [
+          "Hashburger"
+        ],
+        "flavors": [
+          "ammonia",
+          "pepper",
+          "cheese",
+          "lemon",
+          "pine",
+          "spicy"
+        ],
+        "aromas": [
+          "pungent",
+          "earthy",
+          "funk",
+          "onion",
+          "spicy"
+        ],
+        "origin_country": "United States",
+        "effects": [
+          {
+            "effect_name": "Sleepy",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Relaxed",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Euphoric",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Tingly",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Happy",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Hungry",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Dry Mouth",
+            "effect_type": "negative",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Paranoia",
+            "effect_type": "negative",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Headache",
+            "effect_type": "negative",
+            "intensity": 3
+          }
+        ],
+        "terpenes": [
+          {
+            "terpene_name": "Myrcene"
+          },
+          {
+            "terpene_name": "Caryophyllene"
+          },
+          {
+            "terpene_name": "Limonene"
+          }
+        ],
+        "genetics": [
+          {
+            "parent_strain_name": "Han Solo Hash Plant",
+            "parent_type": "mother"
+          },
+          {
+            "parent_strain_name": "Double Burger",
+            "parent_type": "father"
+          }
+        ],
+        "claims": [
+          {
+            "sentence": "Hash Burger is Leafly Strain of the Year 2025, a cross of Han Solo Hash Plant and Double Burger.",
+            "url": "https://www.leafly.com/strains/hash-burger"
+          },
+          {
+            "sentence": "Leafly lists a reported 30% THC.",
+            "url": "https://www.leafly.com/strains/hash-burger"
+          },
+          {
+            "sentence": "Hash Burger is a cannabis strain created from a cross of Han Solo Hash Plant and Double Burger.",
+            "url": "https://www.leafly.com/strains/hash-burger"
+          },
+          {
+            "sentence": "Leafly describes it as a slightly indica-dominant hybrid.",
+            "url": "https://www.leafly.com/strains/hash-burger"
+          },
+          {
+            "sentence": "Leafly lists a reported 30% THC.",
+            "url": "https://www.leafly.com/strains/hash-burger"
+          },
+          {
+            "sentence": "Hash Burger was named Leafly Strain of the Year 2025.",
+            "url": "https://www.leafly.com/strains/hash-burger"
+          },
+          {
+            "sentence": "Leafly notes it won silver at the 2024 CA State Fair Cannabis Awards for its high THCa content.",
+            "url": "https://www.leafly.com/strains/hash-burger"
+          },
+          {
+            "sentence": "KindGreenBuds describes its smell as unusually aggressive, with onion, ammonia, black pepper, skunk, diesel, and an almost hash-like richness.",
+            "url": "https://kindgreenbuds.com/marijuana-strains/hash-burger/"
+          },
+          {
+            "sentence": "Flavors follow the same direction, with ammonia, pepper, and cheese noted on Leafly, and spicy, lemon, and pine noted on AllBud.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/hash-burger"
+          },
+          {
+            "sentence": "The three dominant terpenes confirmed across multiple sources are myrcene, caryophyllene, and limonene.",
+            "url": "https://www.leafly.com/strains/hash-burger"
+          },
+          {
+            "sentence": "Myrcene underpins the earthy and musky base, caryophyllene reinforces pepper and spice, and limonene contributes a citrus sharpness.",
+            "url": "https://kindgreenbuds.com/marijuana-strains/hash-burger/"
+          },
+          {
+            "sentence": "KindGreenBuds says a wave of euphoria may arrive before the heavier physical effects.",
+            "url": "https://kindgreenbuds.com/marijuana-strains/hash-burger/"
+          },
+          {
+            "sentence": "Users report feeling sleepy, relaxed, euphoric, tingly, happy, and hungry.",
+            "url": "https://www.leafly.com/strains/hash-burger"
+          },
+          {
+            "sentence": "KindGreenBuds notes the cerebral component feels hazy and immersive, with body weight building steadily and movement becoming increasingly optional at larger amounts.",
+            "url": "https://kindgreenbuds.com/marijuana-strains/hash-burger/"
+          },
+          {
+            "sentence": "Sources consistently position Hash Burger as an evening strain.",
+            "url": "https://www.leafly.com/strains/hash-burger"
+          },
+          {
+            "sentence": "AllBud describes a sweet yet super spicy lemony hash taste accented by a touch of woody pine and fresh flowers.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/hash-burger"
+          },
+          {
+            "sentence": "AllBud says the high works through the brain first before taking on the rest of the body.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/hash-burger"
+          },
+          {
+            "sentence": "KindGreenBuds lists a flowering time of 9 weeks indoors, with an outdoor harvest in early to mid-October.",
+            "url": "https://kindgreenbuds.com/marijuana-strains/hash-burger/"
+          },
+          {
+            "sentence": "KindGreenBuds says abundant resin helped it gain a strong reputation among solventless hash makers as well as flower consumers.",
+            "url": "https://kindgreenbuds.com/marijuana-strains/hash-burger/"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "field": "aka",
+          "url": "https://www.leafly.com/strains/hash-burger",
+          "quote": "Hash Burger (aka Hashburger)."
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.leafly.com/strains/hash-burger",
+          "quote": "Flavors of Hash Burger: Ammonia, Pepper, Cheese."
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/hash-burger",
+          "quote": "What does Hash Burger taste like? The Hash Burger strain tastes like Citrus, Lemon, Peppery, Pine, Sour, Woody."
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.leafly.com/strains/hash-burger",
+          "quote": "This culminates in an earthy, ammonia, umami, onion, and funk flavor blend."
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/hash-burger",
+          "quote": "What does Hash Burger smell like? The Hash Burger strain smells Earthy, Herbal, Lemon, Peppery, Pine, Spicy, Woody."
+        },
+        {
+          "field": "effects",
+          "url": "https://www.leafly.com/strains/hash-burger",
+          "quote": "Reported effects of Hash Burger: Sleepy, Relaxed, Euphoric, Tingly, Happy, Hungry."
+        },
+        {
+          "field": "effects",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/hash-burger",
+          "quote": "The Hash Burger strain has the following reputed effects: Euphoria, Happy, Hungry, Relaxing, Sleepy, Uplifting."
+        },
+        {
+          "field": "effects",
+          "url": "https://kindgreenbuds.com/marijuana-strains/hash-burger/",
+          "quote": "Dry mouth, headache, and temporary paranoia appear among reported adverse effects, making slow dosing particularly sensible for anyone without substantial THC tolerance."
+        },
+        {
+          "field": "terpenes",
+          "url": "https://www.leafly.com/strains/hash-burger",
+          "quote": "Top terpenes of Hash Burger: Myrcene, Caryophyllene, Limonene."
+        },
+        {
+          "field": "terpenes",
+          "url": "https://kindgreenbuds.com/marijuana-strains/hash-burger/",
+          "quote": "Terpene Profile: Myrcene, Caryophyllene, Limonene"
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.leafly.com/strains/hash-burger",
+          "quote": "Hash Burger parents: Double Burger x Han Solo Hash Plant."
+        },
+        {
+          "field": "genetics",
+          "url": "https://kindgreenbuds.com/marijuana-strains/hash-burger/",
+          "quote": "Genetics: Han Solo Hash Plant × Double Burger"
+        },
+        {
+          "field": "origin_country",
+          "url": "https://www.leafly.com/strains/hash-burger",
+          "quote": "Hash Burger was bred by California Seed Bank's Respect and Mrs. Respect, while in a now-defunct partnership with Skunk House Genetics' Skunk Master Flex."
+        },
+        {
+          "field": "description",
+          "url": "https://www.leafly.com/strains/hash-burger"
+        },
+        {
+          "field": "short_description",
+          "url": "https://www.leafly.com/strains/hash-burger"
+        },
+        {
+          "field": "description",
+          "url": "https://kindgreenbuds.com/marijuana-strains/hash-burger/"
+        },
+        {
+          "field": "short_description",
+          "url": "https://kindgreenbuds.com/marijuana-strains/hash-burger/"
+        },
+        {
+          "field": "description",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/hash-burger"
+        },
+        {
+          "field": "short_description",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/hash-burger"
+        }
+      ]
+    },
+    {
+      "slug": "whitethorn-rose",
+      "stored_strain_type": "hybrid",
+      "draft": {
+        "short_description": "Whitethorn Rose is a hybrid from California's Huckleberry Hill Farms, crossing Paradise Punch and Lemon OG. It is known for its dramatic purple color, and can smell like earthy, lavender, and cream.",
+        "description": "Whitethorn Rose is a hybrid strain bred by Huckleberry Hill Farms in California. It is a cross of Paradise Punch and Lemon OG, where Paradise Punch is itself a cross of Blackberry Kush and Lavender Berry, and Lemon OG is a cross of OG #18 and Las Vegas Lemon Skunk. Sources disagree on the exact strain type. Whitethorn Rose has a dramatic purple color and produces dense, oversized, rose-shaped emerald-green buds with vivid purple undertones, thick red-orange hairs, and a coating of tiny purple-tinted white crystal trichomes. The aroma can smell earthy, lavender, and creamy, with a heavy citrus and lemony musk when the bud is broken apart; aromas turn spicier the more you smoke. The flavor is described as sweet, fruity, citrus, berry, and hashy, with a sweet yet sour lemony citrus candy taste accented by a touch of fresh earthiness. Users report feeling happy, uplifted, relaxed, creative, and focused. AllBud describes effects as instant, filling users with a boosted sense of energy and motivation, with focus and creativity. Leafly says the strain has won an Emerald Cup in the ice water hash category, and second place in rosin. AllBud says the high is eye-opening, with instant effects that get your mind moving as soon as you exhale. The Highest Critic notes that Huckleberry Hill Farms is run by second generation farmers in the Emerald Triangle, in Humboldt. The Highest Critic credits Huckleberry Hill Farms as both the original breeder and the grower.",
+        "flavors": [
+          "sweet",
+          "citrus",
+          "berry",
+          "earthy",
+          "lemon",
+          "candy",
+          "sour",
+          "fruity",
+          "hashy",
+          "lavender",
+          "rose"
+        ],
+        "aromas": [
+          "earthy",
+          "lavender",
+          "citrus",
+          "lemon",
+          "sour",
+          "spicy",
+          "creamy"
+        ],
+        "colors": [
+          "purple",
+          "green"
+        ],
+        "origin_country": "United States",
+        "effects": [
+          {
+            "effect_name": "happy",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "uplifted",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "relaxed",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "creative",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "focused",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "euphoric",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "energetic",
+            "effect_type": "positive",
+            "intensity": 3
+          }
+        ],
+        "genetics": [
+          {
+            "parent_strain_name": "Paradise Punch",
+            "parent_type": "mother"
+          },
+          {
+            "parent_strain_name": "Lemon OG",
+            "parent_type": "father"
+          }
+        ],
+        "claims": [
+          {
+            "sentence": "Whitethorn Rose is a hybrid from California's Huckleberry Hill Farms, crossing Paradise Punch and Lemon OG.",
+            "url": "https://www.leafly.com/strains/whitethorn-rose"
+          },
+          {
+            "sentence": "It is known for its dramatic purple color, and can smell like earthy, lavender, and cream.",
+            "url": "https://www.leafly.com/strains/whitethorn-rose"
+          },
+          {
+            "sentence": "Whitethorn Rose is a hybrid strain bred by Huckleberry Hill Farms in California.",
+            "url": "https://www.fatnugsmag.com/a-ganjier-review-of-whitethorn-rose-grown-by-huckleberry-hill-farms/"
+          },
+          {
+            "sentence": "It is a cross of Paradise Punch and Lemon OG, where Paradise Punch is itself a cross of Blackberry Kush and Lavender Berry, and Lemon OG is a cross of OG #18 and Las Vegas Lemon Skunk.",
+            "url": "https://www.leafly.com/strains/whitethorn-rose"
+          },
+          {
+            "sentence": "Sources disagree on the exact strain type.",
+            "url": "https://www.leafly.com/strains/whitethorn-rose"
+          },
+          {
+            "sentence": "Whitethorn Rose has a dramatic purple color and produces dense, oversized, rose-shaped emerald-green buds with vivid purple undertones, thick red-orange hairs, and a coating of tiny purple-tinted white crystal trichomes.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose"
+          },
+          {
+            "sentence": "The aroma can smell earthy, lavender, and creamy, with a heavy citrus and lemony musk when the bud is broken apart; aromas turn spicier the more you smoke.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose"
+          },
+          {
+            "sentence": "The flavor is described as sweet, fruity, citrus, berry, and hashy, with a sweet yet sour lemony citrus candy taste accented by a touch of fresh earthiness.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose"
+          },
+          {
+            "sentence": "Users report feeling happy, uplifted, relaxed, creative, and focused.",
+            "url": "https://www.leafly.com/strains/whitethorn-rose"
+          },
+          {
+            "sentence": "AllBud describes effects as instant, filling users with a boosted sense of energy and motivation, with focus and creativity.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose"
+          },
+          {
+            "sentence": "Leafly says the strain has won an Emerald Cup in the ice water hash category, and second place in rosin.",
+            "url": "https://www.leafly.com/strains/whitethorn-rose"
+          },
+          {
+            "sentence": "AllBud says the high is eye-opening, with instant effects that get your mind moving as soon as you exhale.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose"
+          },
+          {
+            "sentence": "The Highest Critic notes that Huckleberry Hill Farms is run by second generation farmers in the Emerald Triangle, in Humboldt.",
+            "url": "https://thehighestcritic.com/reviews/strain-review-whitethorn-rose-by-huckleberry-hill-farms/"
+          },
+          {
+            "sentence": "The Highest Critic credits Huckleberry Hill Farms as both the original breeder and the grower.",
+            "url": "https://thehighestcritic.com/reviews/strain-review-whitethorn-rose-by-huckleberry-hill-farms/"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "field": "genetics",
+          "url": "https://www.leafly.com/strains/whitethorn-rose",
+          "quote": "The Whitethorn Rose cannabis strain is an award-winning cross of Paradise Punch and Lemon OG."
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose",
+          "quote": "created through crossing the delicious Paradise Punch X Lemon OG strains"
+        },
+        {
+          "field": "origin_country",
+          "url": "https://www.leafly.com/strains/whitethorn-rose",
+          "quote": "Whitethorn Rose comes from California's Huckleberry Hill Farms."
+        },
+        {
+          "field": "origin_country",
+          "url": "https://www.fatnugsmag.com/a-ganjier-review-of-whitethorn-rose-grown-by-huckleberry-hill-farms/",
+          "quote": "Huckleberry Hill Farms, known for producing some of the finest craft cannabis California has to offer"
+        },
+        {
+          "field": "colors",
+          "url": "https://www.leafly.com/strains/whitethorn-rose",
+          "quote": "Whitethorn Rose has a dramatic purple color"
+        },
+        {
+          "field": "colors",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose",
+          "quote": "beautiful dense oversized rose-shaped emerald-green nugs with vivid purple undertones, thick red-orange hairs"
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.leafly.com/strains/whitethorn-rose",
+          "quote": "The Whitethorn Rose strain can taste sweet, fruity, citrus, berry, and hashy."
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose",
+          "quote": "The flavor is of sweet yet sour lemony citrus candy accented by a touch of fresh earthiness."
+        },
+        {
+          "field": "flavors",
+          "url": "https://thehighestcritic.com/reviews/strain-review-whitethorn-rose-by-huckleberry-hill-farms/",
+          "quote": "flavors of a clean and organic earth that mixes with a hint of lavender and finishes of with a smooth creamy berry, once I cracked the nug open a heavy citrus washes over me"
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.leafly.com/strains/whitethorn-rose",
+          "quote": "can smell like earthy, lavender and cream"
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose",
+          "quote": "aromas of sweet yet sour lemony citrus and pungent earthiness are released, intensifying with spiciness the more that you toke"
+        },
+        {
+          "field": "effects",
+          "url": "https://www.leafly.com/strains/whitethorn-rose",
+          "quote": "Reported effects of Whitethorn Rose: Happy, Euphoric, Uplifted, Relaxed, Creative, Focused."
+        },
+        {
+          "field": "effects",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose",
+          "quote": "The Whitethorn Rose strain has the following reputed effects: Creative, Euphoria, Happy, Motivation, Uplifting."
+        },
+        {
+          "field": "description",
+          "url": "https://www.leafly.com/strains/whitethorn-rose"
+        },
+        {
+          "field": "short_description",
+          "url": "https://www.leafly.com/strains/whitethorn-rose"
+        },
+        {
+          "field": "description",
+          "url": "https://www.fatnugsmag.com/a-ganjier-review-of-whitethorn-rose-grown-by-huckleberry-hill-farms/"
+        },
+        {
+          "field": "short_description",
+          "url": "https://www.fatnugsmag.com/a-ganjier-review-of-whitethorn-rose-grown-by-huckleberry-hill-farms/"
+        },
+        {
+          "field": "description",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose"
+        },
+        {
+          "field": "short_description",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/whitethorn-rose"
+        },
+        {
+          "field": "description",
+          "url": "https://thehighestcritic.com/reviews/strain-review-whitethorn-rose-by-huckleberry-hill-farms/"
+        },
+        {
+          "field": "short_description",
+          "url": "https://thehighestcritic.com/reviews/strain-review-whitethorn-rose-by-huckleberry-hill-farms/"
+        }
+      ]
+    }
+  ]
+}

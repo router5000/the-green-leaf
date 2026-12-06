@@ -1,0 +1,522 @@
+{
+  "drafts": [
+    {
+      "slug": "apple-tartz",
+      "stored_strain_type": "hybrid",
+      "draft": {
+        "short_description": "A hybrid bred by Clearwater Genetics from a cross of Apple Fritter and Runtz, Apple Tartz delivers a tart sour apple and creamy berry gas flavor with euphoric, relaxing effects. Leafly named it Strain of Summer 2022.",
+        "description": "Apple Tartz is a hybrid cannabis strain that crosses Apple Fritter and Runtz, bred by Clearwater Genetics. Apple Tartz tastes like tart sour apple and creamy berry gas, according to Leafly. Some detect similarities to cookie dough or Apple Jacks cereal, and note a hint of cinnamon spice. Weedmaps describes the flavor profile as spicy apple-cinnamon, which may have you craving freshly baked pastries. Allbud describes the taste as a super sweet and tangy apple pastry flavor with a lightly spicy woody exhale. The aroma is described by Allbud as a tangy Granny Smith apple overtone accented by sweet fruity citrus and flowery woodiness. Weedmaps notes the flower's nugs tend to be a rich woodsy green and more dense than average. Allbud describes dense, small triangle-shaped bright neon green nugs with forest green leaves, thin orange hairs, and tiny, golden-white crystal trichomes. Leafly lists a reported 26% THC. Reported effects include feeling tingly, relaxed, euphoric, uplifted, happy, and giggly, according to Leafly. Allbud users report a near-instant sense of energy, creativity, motivation, and sociability, accompanied by a light physical relaxation. Weedmaps says craft breeder Clearwater Genetics developed it in Colorado Springs, Colorado. Leafly describes its effects as relaxing but balanced, a fit for both chill evenings and morning wake and bakes. Weedmaps calls it a balanced hybrid and one of the many descendants of Runtz, the hybrid created by California's Runtz Crew.",
+        "aka": [
+          "Apple Tarts",
+          "Apple Tart"
+        ],
+        "flavors": [
+          "apple",
+          "butter",
+          "ammonia",
+          "citrus",
+          "sour",
+          "sweet",
+          "cinnamon"
+        ],
+        "aromas": [
+          "apple",
+          "earthy",
+          "flowery",
+          "fruity",
+          "spicy",
+          "woody"
+        ],
+        "colors": [
+          "neon green",
+          "forest green",
+          "orange hairs",
+          "golden-white trichomes"
+        ],
+        "effects": [
+          {
+            "effect_name": "Tingly",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Relaxed",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Euphoric",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Uplifted",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Happy",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Giggly",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Creative",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Sociable",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Body High",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Dry Eyes",
+            "effect_type": "negative",
+            "intensity": 3
+          }
+        ],
+        "terpenes": [
+          {
+            "terpene_name": "Myrcene"
+          },
+          {
+            "terpene_name": "Pinene"
+          },
+          {
+            "terpene_name": "Limonene"
+          },
+          {
+            "terpene_name": "Terpinolene"
+          },
+          {
+            "terpene_name": "Caryophyllene"
+          },
+          {
+            "terpene_name": "Humulene"
+          }
+        ],
+        "genetics": [
+          {
+            "parent_strain_name": "Apple Fritter",
+            "parent_type": "mother"
+          },
+          {
+            "parent_strain_name": "Runtz",
+            "parent_type": "father"
+          }
+        ],
+        "claims": [
+          {
+            "sentence": "A hybrid bred by Clearwater Genetics from a cross of Apple Fritter and Runtz, Apple Tartz delivers a tart sour apple and creamy berry gas flavor with euphoric, relaxing effects.",
+            "url": "https://www.leafly.com/strains/apple-tartz"
+          },
+          {
+            "sentence": "Leafly named it Strain of Summer 2022.",
+            "url": "https://www.leafly.com/strains/apple-tartz"
+          },
+          {
+            "sentence": "Apple Tartz is a hybrid cannabis strain that crosses Apple Fritter and Runtz, bred by Clearwater Genetics.",
+            "url": "https://www.leafly.com/strains/apple-tartz"
+          },
+          {
+            "sentence": "Apple Tartz tastes like tart sour apple and creamy berry gas, according to Leafly.",
+            "url": "https://www.leafly.com/strains/apple-tartz"
+          },
+          {
+            "sentence": "Some detect similarities to cookie dough or Apple Jacks cereal, and note a hint of cinnamon spice.",
+            "url": "https://www.leafly.com/strains/apple-tartz"
+          },
+          {
+            "sentence": "Weedmaps describes the flavor profile as spicy apple-cinnamon, which may have you craving freshly baked pastries.",
+            "url": "https://weedmaps.com/strains/apple-tartz"
+          },
+          {
+            "sentence": "Allbud describes the taste as a super sweet and tangy apple pastry flavor with a lightly spicy woody exhale.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/apple-tartz"
+          },
+          {
+            "sentence": "The aroma is described by Allbud as a tangy Granny Smith apple overtone accented by sweet fruity citrus and flowery woodiness.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/apple-tartz"
+          },
+          {
+            "sentence": "Weedmaps notes the flower's nugs tend to be a rich woodsy green and more dense than average.",
+            "url": "https://weedmaps.com/strains/apple-tartz"
+          },
+          {
+            "sentence": "Allbud describes dense, small triangle-shaped bright neon green nugs with forest green leaves, thin orange hairs, and tiny, golden-white crystal trichomes.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/apple-tartz"
+          },
+          {
+            "sentence": "Leafly lists a reported 26% THC.",
+            "url": "https://www.leafly.com/strains/apple-tartz"
+          },
+          {
+            "sentence": "Reported effects include feeling tingly, relaxed, euphoric, uplifted, happy, and giggly, according to Leafly.",
+            "url": "https://www.leafly.com/strains/apple-tartz"
+          },
+          {
+            "sentence": "Allbud users report a near-instant sense of energy, creativity, motivation, and sociability, accompanied by a light physical relaxation.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/apple-tartz"
+          },
+          {
+            "sentence": "Weedmaps says craft breeder Clearwater Genetics developed it in Colorado Springs, Colorado.",
+            "url": "https://weedmaps.com/strains/apple-tartz"
+          },
+          {
+            "sentence": "Leafly describes its effects as relaxing but balanced, a fit for both chill evenings and morning wake and bakes.",
+            "url": "https://www.leafly.com/strains/apple-tartz"
+          },
+          {
+            "sentence": "Weedmaps calls it a balanced hybrid and one of the many descendants of Runtz, the hybrid created by California's Runtz Crew.",
+            "url": "https://weedmaps.com/strains/apple-tartz"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "field": "aka",
+          "url": "https://www.leafly.com/strains/apple-tartz",
+          "quote": "Apple Tartz (aka Apple Tarts, Apple Tart, Apple Tarts)."
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.leafly.com/strains/apple-tartz",
+          "quote": "Flavors of Apple Tartz: Apple, Ammonia, Butter."
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/apple-tartz",
+          "quote": "The Apple Tartz strain tastes like Apple, Citrus, Fruity, Sour, Sweet."
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/apple-tartz",
+          "quote": "The Apple Tartz strain smells Apple, Earthy, Flowery, Fruity, Spicy, Woody."
+        },
+        {
+          "field": "colors",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/apple-tartz",
+          "quote": "dense and small triangle-shaped bright neon green nugs with forest green leaves, thin orange hairs and tiny, golden-white crystal trichomes."
+        },
+        {
+          "field": "colors",
+          "url": "https://weedmaps.com/strains/apple-tartz",
+          "quote": "The flower's nugs tend to be a rich woodsy green and more dense than average."
+        },
+        {
+          "field": "effects",
+          "url": "https://www.leafly.com/strains/apple-tartz",
+          "quote": "Reported effects of Apple Tartz: Tingly, Relaxed, Euphoric, Uplifted, Happy, Giggly."
+        },
+        {
+          "field": "effects",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/apple-tartz",
+          "quote": "The Apple Tartz strain has the following reputed effects: Body High, Creative, Euphoria, Sociable, Uplifting."
+        },
+        {
+          "field": "terpenes",
+          "url": "https://www.leafly.com/strains/apple-tartz",
+          "quote": "Top terpenes of Apple Tartz: Myrcene, Pinene, Limonene, Terpinolene, Caryophyllene, Humulene."
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.leafly.com/strains/apple-tartz",
+          "quote": "Apple Tartz parents: Runtz x Apple Fritter."
+        },
+        {
+          "field": "genetics",
+          "url": "https://weedmaps.com/strains/apple-tartz",
+          "quote": "Apple Tartz, a cross between Runtz and Apple Fritter, developed by craft breeder Clearwater Genetics."
+        },
+        {
+          "field": "description",
+          "url": "https://www.leafly.com/strains/apple-tartz"
+        },
+        {
+          "field": "short_description",
+          "url": "https://www.leafly.com/strains/apple-tartz"
+        },
+        {
+          "field": "description",
+          "url": "https://weedmaps.com/strains/apple-tartz"
+        },
+        {
+          "field": "short_description",
+          "url": "https://weedmaps.com/strains/apple-tartz"
+        },
+        {
+          "field": "description",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/apple-tartz"
+        },
+        {
+          "field": "short_description",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/apple-tartz"
+        }
+      ]
+    },
+    {
+      "slug": "lime-skunk",
+      "stored_strain_type": "sativa",
+      "draft": {
+        "short_description": "Lime Skunk is a sativa bred by Exotic Genetix from Lemon Skunk and Green Ribbon BX, known for a fresh lime aroma and energetic, talkative effects. Leafly lists a reported 21% THC.",
+        "description": "Lime Skunk, not to be confused with Lime Green Skunk, is the odoriferous offspring of DNA Genetics' Lemon Skunk and Exotic Genetix' Green Ribbon BX, and the latest offering from Cresco Labs. Leafly lists it as a sativa from Exotic Genetix with an unparalleled aroma of fresh limes. Its terpene profile is dominated by high concentrations of limonene and pinene, lending its racy yet clear-headed buzz to consumers looking to enjoy a flavorful connoisseur-grade strain while maintaining a high level of productivity. The Lime Skunk high is described as vibrant, with an energizing overtone. Users report feeling lifted with a clear-headed cerebral buzz filled with focused energy and creativity. A sociable sense accompanies this happy state, getting users chatting with everyone around them with ease. Reported effects include feeling energetic, focused, uplifted, creative, talkative, and happy. A relaxing and spacey comedown is reported to follow. According to Allbud, Lime Skunk features beautiful long and narrow pepper-shaped lime green nugs with minty green undertones, vivid orange hairs, and a frosty, thick coating of tiny golden-amber crystal trichomes. As each sticky nugget is pulled apart, aromas of sour and citrusy lemon-lime are released, accented by a punch of skunky herbs and earthiness. The flavor delivers a one-two punch of super tangy lemon-lime accented by a touch of earthy spiciness. Leafly lists a reported 21% THC. Leafly lists its top terpenes as terpinolene, pinene, caryophyllene, myrcene, limonene, and humulene.",
+        "flavors": [
+          "lime",
+          "citrus",
+          "skunk",
+          "lemon",
+          "sour",
+          "spicy"
+        ],
+        "aromas": [
+          "lime",
+          "citrus",
+          "lemon",
+          "sour",
+          "skunky",
+          "earthy",
+          "spicy"
+        ],
+        "colors": [
+          "lime green",
+          "minty green",
+          "orange",
+          "golden-amber"
+        ],
+        "effects": [
+          {
+            "effect_name": "energetic",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "focused",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "uplifted",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "creative",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "talkative",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "happy",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "euphoria",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "motivation",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "tingly",
+            "effect_type": "positive",
+            "intensity": 3
+          }
+        ],
+        "terpenes": [
+          {
+            "terpene_name": "limonene"
+          },
+          {
+            "terpene_name": "pinene"
+          },
+          {
+            "terpene_name": "terpinolene"
+          },
+          {
+            "terpene_name": "caryophyllene"
+          },
+          {
+            "terpene_name": "myrcene"
+          },
+          {
+            "terpene_name": "humulene"
+          }
+        ],
+        "genetics": [
+          {
+            "parent_strain_name": "Lemon Skunk",
+            "parent_type": "mother"
+          },
+          {
+            "parent_strain_name": "Green Ribbon BX",
+            "parent_type": "father"
+          }
+        ],
+        "claims": [
+          {
+            "sentence": "Lime Skunk is a sativa bred by Exotic Genetix from Lemon Skunk and Green Ribbon BX, known for a fresh lime aroma and energetic, talkative effects.",
+            "url": "https://www.leafly.com/strains/lime-skunk"
+          },
+          {
+            "sentence": "Leafly lists a reported 21% THC.",
+            "url": "https://www.leafly.com/strains/lime-skunk"
+          },
+          {
+            "sentence": "Lime Skunk, not to be confused with Lime Green Skunk, is the odoriferous offspring of DNA Genetics' Lemon Skunk and Exotic Genetix' Green Ribbon BX, and the latest offering from Cresco Labs.",
+            "url": "https://www.leafly.com/strains/lime-skunk"
+          },
+          {
+            "sentence": "Leafly lists it as a sativa from Exotic Genetix with an unparalleled aroma of fresh limes.",
+            "url": "https://www.leafly.com/strains/lime-skunk"
+          },
+          {
+            "sentence": "Its terpene profile is dominated by high concentrations of limonene and pinene, lending its racy yet clear-headed buzz to consumers looking to enjoy a flavorful connoisseur-grade strain while maintaining a high level of productivity.",
+            "url": "https://seedfinder.eu/en/strain-info/lime-skunk/exotic-genetix"
+          },
+          {
+            "sentence": "The Lime Skunk high is described as vibrant, with an energizing overtone.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/lime-skunk"
+          },
+          {
+            "sentence": "Users report feeling lifted with a clear-headed cerebral buzz filled with focused energy and creativity.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/lime-skunk"
+          },
+          {
+            "sentence": "A sociable sense accompanies this happy state, getting users chatting with everyone around them with ease.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/lime-skunk"
+          },
+          {
+            "sentence": "Reported effects include feeling energetic, focused, uplifted, creative, talkative, and happy.",
+            "url": "https://www.leafly.com/strains/lime-skunk"
+          },
+          {
+            "sentence": "A relaxing and spacey comedown is reported to follow.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/lime-skunk"
+          },
+          {
+            "sentence": "According to Allbud, Lime Skunk features beautiful long and narrow pepper-shaped lime green nugs with minty green undertones, vivid orange hairs, and a frosty, thick coating of tiny golden-amber crystal trichomes.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/lime-skunk"
+          },
+          {
+            "sentence": "As each sticky nugget is pulled apart, aromas of sour and citrusy lemon-lime are released, accented by a punch of skunky herbs and earthiness.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/lime-skunk"
+          },
+          {
+            "sentence": "The flavor delivers a one-two punch of super tangy lemon-lime accented by a touch of earthy spiciness.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/lime-skunk"
+          },
+          {
+            "sentence": "Leafly lists a reported 21% THC.",
+            "url": "https://seedfinder.eu/en/strain-info/lime-skunk/bulk-seed-bank"
+          },
+          {
+            "sentence": "Leafly lists its top terpenes as terpinolene, pinene, caryophyllene, myrcene, limonene, and humulene.",
+            "url": "https://www.leafly.com/strains/lime-skunk"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "field": "flavors",
+          "url": "https://www.leafly.com/strains/lime-skunk",
+          "quote": "Flavors of Lime Skunk: Lime, Skunk, Citrus."
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/lime-skunk",
+          "quote": "The Lime Skunk strain tastes like Citrus, Lemon, Lime, Sour, Spicy."
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/lime-skunk",
+          "quote": "The Lime Skunk strain smells Citrus, Earthy, Lemon, Lime, Skunky, Sour, Spicy."
+        },
+        {
+          "field": "colors",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/lime-skunk",
+          "quote": "beautiful long and narrow pepper-shaped lime green nugs with minty green undertones, vivid orange hairs and a frosty, thick coating of tiny golden-amber crystal trichomes."
+        },
+        {
+          "field": "effects",
+          "url": "https://www.leafly.com/strains/lime-skunk",
+          "quote": "Reported effects of Lime Skunk: Energetic, Focused, Uplifted, Creative, Talkative, Happy."
+        },
+        {
+          "field": "effects",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/lime-skunk",
+          "quote": "The Lime Skunk strain has the following reputed effects: Creative, Euphoria, Focus, Motivation, Tingly, Uplifting."
+        },
+        {
+          "field": "terpenes",
+          "url": "https://www.leafly.com/strains/lime-skunk",
+          "quote": "Top terpenes of Lime Skunk: Terpinolene, Pinene, Caryophyllene, Myrcene, Limonene, Humulene."
+        },
+        {
+          "field": "terpenes",
+          "url": "https://seedfinder.eu/en/strain-info/lime-skunk/exotic-genetix",
+          "quote": "Its terpene profile is dominated by high concentrations of limonene and pinene."
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.leafly.com/strains/lime-skunk",
+          "quote": "Lime Skunk parents: Lemon Skunk x Green Ribbon."
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/lime-skunk",
+          "quote": "created through crossing the classic Lemon Skunk X Green Ribbon BX strains."
+        },
+        {
+          "field": "description",
+          "url": "https://www.leafly.com/strains/lime-skunk"
+        },
+        {
+          "field": "short_description",
+          "url": "https://www.leafly.com/strains/lime-skunk"
+        },
+        {
+          "field": "description",
+          "url": "https://seedfinder.eu/en/strain-info/lime-skunk/exotic-genetix"
+        },
+        {
+          "field": "short_description",
+          "url": "https://seedfinder.eu/en/strain-info/lime-skunk/exotic-genetix"
+        },
+        {
+          "field": "description",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/lime-skunk"
+        },
+        {
+          "field": "short_description",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/lime-skunk"
+        },
+        {
+          "field": "description",
+          "url": "https://seedfinder.eu/en/strain-info/lime-skunk/bulk-seed-bank"
+        },
+        {
+          "field": "short_description",
+          "url": "https://seedfinder.eu/en/strain-info/lime-skunk/bulk-seed-bank"
+        }
+      ]
+    }
+  ]
+}
