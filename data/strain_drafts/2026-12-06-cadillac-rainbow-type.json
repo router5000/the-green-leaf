@@ -1,0 +1,17 @@
+{
+  "drafts": [
+    {
+      "slug": "cadillac-rainbow",
+      "stored_strain_type": "indica",
+      "draft": {"strain_type": "hybrid"},
+      "sources": [
+        {"field": "strain_type", "url": "https://www.leafly.com/strains/cadillac-rainbow",
+         "quote": "Cadillac Rainbows is a hybrid strain."},
+        {"field": "strain_type", "url": "https://www.jointcommerce.com/blog/cadillac-rainbow-strain-allbud-a-comprehensive-strain-guide",
+         "quote": "a hybrid cross of Pure Michigan and Runtz."},
+        {"field": "strain_type", "url": "https://kindgreenbuds.com/marijuana-strains/cadillac-rainbow/",
+         "quote": "Strain Type: Indica-leaning hybrid"}
+      ]
+    }
+  ]
+}

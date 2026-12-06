@@ -94,6 +94,17 @@ def test_strict_blocks_validator_errors_short_pages_and_type_conflicts():
     assert any(x.startswith(es.TYPE_CONFLICT) for x in r)
 
 
+def test_strict_allows_type_only_correction_without_prose():
+    def boom(*a, **k):
+        raise AssertionError("prose gates must not run for a type-only draft")
+    r = es.strict_reasons("X", None, {"strain_type": "hybrid", "strain_type_correction": True}, "indica",
+                          bundle_fn=boom, validator=boom)
+    assert r == []
+    # ...but type_correction() still demands 2 domains.
+    ok, why = es.type_correction("indica", {"strain_type": "hybrid"}, [{"field": "strain_type", "url": L}])
+    assert not ok and why
+
+
 def test_from_file_strict_flag_runs_gates(tmp_path, monkeypatch):
     monkeypatch.setattr(es, "REPORT_DIR", tmp_path)
     monkeypatch.setattr(es, "sb_conf", lambda: (None, None))
