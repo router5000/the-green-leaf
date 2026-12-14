@@ -18,17 +18,21 @@ export default function PopularStrainsBlock({
   headingId = 'popular-strains-heading',
   showHubLinks = true,
   className = '',
+  intro,
 }: {
   strains: CatalogStrain[]
   title?: string
   headingId?: string
   showHubLinks?: boolean
   className?: string
+  /** Optional short paragraph under the heading. */
+  intro?: string
 }) {
   if (!strains.length && !showHubLinks) return null
   return (
     <section className={`bg-white rounded-xl border border-gray-200 p-6 ${className}`} aria-labelledby={headingId}>
       <h2 id={headingId} className="font-serif text-xl text-gray-900 mb-4">{title}</h2>
+      {intro && <p className="text-sm text-gray-500 mb-4">{intro}</p>}
       {strains.length > 0 && (
         <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
           {strains.map((s) => (

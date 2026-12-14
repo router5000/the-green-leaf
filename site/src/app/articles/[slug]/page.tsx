@@ -22,7 +22,10 @@ import {
 import ShareButtons from '@/components/ShareButtons'
 import ReadingProgress from '@/components/ReadingProgress'
 import RelatedStrainCard from '@/components/RelatedStrainCard'
+import RelatedComparisons, { type RelatedComparisonItem } from '@/components/RelatedComparisons'
 import { getStrainLinkForArticle } from '@/lib/strainArticleLinks'
+import { getStrainCatalogSafe } from '@/lib/strainCatalog'
+import { getIndexableComparisonPairsForStrain, getIndexableComparisonPairsAmong } from '@/lib/strainComparisons'
 import { articleDocumentTitle } from '@/lib/articleTitle'
 import { toIso8601WithOffset } from '@/lib/isoDate'
 
@@ -176,6 +179,23 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   // Get related articles
   const relatedPosts = getRelatedPosts(slug, 3)
   const strainLink = getStrainLinkForArticle(slug)
+
+  // Compare-page links: strain-review articles get pairs for their strain; other
+  // articles get pairs among the strains they already link to. Only allowlisted,
+  // non-thin pairs (the ones in the sitemap) are ever shown.
+  const catalog = await getStrainCatalogSafe()
+  const nameBySlug = new Map(catalog.map((s) => [s.slug, s.name]))
+  const linkedStrainSlugs = [...new Set(
+    [...(post.contentHtml || '').matchAll(/href="\/strains\/([a-z0-9-]+)"/g)].map((m) => m[1]),
+  )].filter((s) => nameBySlug.has(s))
+  const comparisonPairs = strainLink
+    ? getIndexableComparisonPairsForStrain(strainLink.strainSlug, catalog)
+    : getIndexableComparisonPairsAmong(linkedStrainSlugs, catalog)
+  const comparisonItems: RelatedComparisonItem[] = comparisonPairs.flatMap((p) => {
+    const a = nameBySlug.get(p.a)
+    const b = nameBySlug.get(p.b)
+    return a && b ? [{ href: '/strains/compare/' + p.slug, label: a + ' vs ' + b }] : []
+  })
 
   // Enhanced JSON-LD structured data for AI crawlers
   const baseUrl = 'https://strainreport.com'
@@ -429,6 +449,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
 
             {/* Strain profile + terpene hubs (SEO cross-links) */}
             {strainLink && <RelatedStrainCard link={strainLink} />}
+            <RelatedComparisons
+              items={comparisonItems}
+              title={strainLink ? 'Compare ' + strainLink.strainName + ' with other strains' : 'Compare strains mentioned here'}
+            />
           </div>
 
           {/* Printable Checklist - for step-by-step articles */}

@@ -463,13 +463,69 @@ AMBIGUOUS_STRAIN_NAMES = {
 }
 
 
-def load_strain_index(path: Path = STRAIN_INDEX_PATH) -> List[Dict]:
-    """Strains from the committed cache (see refresh_strain_index.py)."""
+def load_strain_index(path: Path = STRAIN_INDEX_PATH, include_thin: bool = False) -> List[Dict]:
+    """Strains from the committed cache (see refresh_strain_index.py).
+
+    Thin strains (flagged "thin": true in the cache) are noindexed on the site, so by
+    default they are left out: articles must not get new links to noindex pages. Pass
+    include_thin=True for the full list. A cache without thin flags (site-scrape
+    fallback) is treated as having no thin strains.
+    """
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return []
-    return [s for s in data.get("strains", []) if s.get("name") and s.get("slug")]
+    return [
+        s for s in data.get("strains", [])
+        if s.get("name") and s.get("slug") and (include_thin or not s.get("thin"))
+    ]
+
+
+def load_thin_strain_slugs(path: Path = STRAIN_INDEX_PATH) -> set:
+    """Slugs of thin (noindex) strains according to the cache."""
+    return {s["slug"] for s in load_strain_index(path, include_thin=True) if s.get("thin")}
+
+
+# [text](/strains/slug) or [text](https://strainreport.com/strains/slug), optional #fragment / ?query
+_STRAIN_LINK_RE = re.compile(
+    r"\[(?P<text>[^\]]+)\]\((?:https?://(?:www\.)?strainreport\.com)?/strains/(?P<slug>[a-z0-9-]+)(?:[#?][^)\s]*)?\)"
+)
+_FENCE = chr(96) * 3
+
+
+def remove_noindex_strain_links(body: str, thin_slugs: Optional[set] = None) -> Tuple[str, List[Dict]]:
+    """Unlink markdown links that point at thin (noindex) strain pages, keeping the anchor text.
+
+    Fenced code blocks are left alone. Returns (new_body, removed) where each removed
+    item has slug and anchor_text.
+    """
+    thin_slugs = load_thin_strain_slugs() if thin_slugs is None else thin_slugs
+    if not thin_slugs:
+        return body, []
+    removed: List[Dict] = []
+    code = [(m.start(), m.end()) for m in re.finditer(_FENCE + r".*?" + _FENCE, body, re.DOTALL)]
+
+    def repl(m):
+        if m.group("slug") not in thin_slugs or any(s <= m.start() < e for s, e in code):
+            return m.group(0)
+        removed.append({"slug": m.group("slug"), "anchor_text": m.group("text")})
+        return m.group("text")
+
+    return _STRAIN_LINK_RE.sub(repl, body), removed
+
+
+def process_all_articles_unlink_noindex(dry_run: bool = False) -> Dict:
+    thin = load_thin_strain_slugs()
+    per = []
+    for path in sorted(POSTS_DIR.glob("*.md")):
+        content = path.read_text(encoding="utf-8")
+        fm, body = _split_frontmatter(content)
+        new_body, removed = remove_noindex_strain_links(body, thin)
+        if removed:
+            per.append((path.stem, removed))
+            if not dry_run:
+                path.write_text(fm + new_body, encoding="utf-8")
+    return {"total_links_removed": sum(len(r) for _, r in per), "articles": per}
 
 
 def _protected_spans(body: str) -> List[Tuple[int, int]]:
@@ -580,7 +636,10 @@ def add_internal_links_to_new_article(content: str, slug: str) -> Tuple[str, Lis
     modified_body, strain_links = add_strain_links(modified_body, max_links=5)
     inserted = inserted + strain_links
 
-    if not inserted:
+    # Never ship links to thin (noindex) strain pages, e.g. ones the generator wrote itself
+    modified_body, unlinked = remove_noindex_strain_links(modified_body)
+
+    if not inserted and not unlinked:
         return content, []
 
     return frontmatter_text + modified_body, inserted
@@ -594,8 +653,17 @@ if __name__ == "__main__":
     parser.add_argument("--max-links", type=int, default=5, help="Maximum links per article (default: 5)")
     parser.add_argument("--article", type=str, help="Process single article by slug or path")
     parser.add_argument("--strains", action="store_true", help="Only add /strains/<slug> links (all posts, or --article)")
+    parser.add_argument("--unlink-noindex-strains", action="store_true",
+                        help="Remove existing links to thin (noindex) strain pages from all posts (keeps the text)")
 
     args = parser.parse_args()
+
+    if args.unlink_noindex_strains:
+        summary = process_all_articles_unlink_noindex(args.dry_run)
+        for slug, removed in summary["articles"]:
+            print(f"{slug}: -{len(removed)} → " + ", ".join(r["slug"] for r in removed))
+        print(f"Links to noindex strains removed: {summary['total_links_removed']}" + (" (dry run)" if args.dry_run else ""))
+        raise SystemExit(0)
 
     if args.strains:
         if args.article:

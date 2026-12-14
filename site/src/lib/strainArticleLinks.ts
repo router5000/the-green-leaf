@@ -23,7 +23,7 @@ const EXPLICIT_ARTICLE_STRAIN: Record<
     terpeneSlugs: ['caryophyllene', 'limonene'],
   },
   'gorilla-glue-4-strain-review': {
-    strainSlug: 'gorilla-glue-4',
+    strainSlug: 'gorilla-glue',
     strainName: 'Gorilla Glue #4',
     terpeneSlugs: ['caryophyllene', 'myrcene'],
   },

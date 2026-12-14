@@ -9,6 +9,9 @@ import { getStateContent, STATES_LAST_REVIEWED } from '@/data/statesContent'
 import { getStateFaqs } from '@/data/statesCompare'
 import { buildStateMetaDescription, buildStateTitle } from '@/lib/stateSeoText'
 import BlinkingSquares from '@/components/ui/BlinkingSquares'
+import PopularStrainsBlock from '@/components/PopularStrainsBlock'
+import { getStrainCatalogSafe, isThinStrain } from '@/lib/strainCatalog'
+import { getPopularStrains } from '@/lib/strainComparisons'
 import type { Metadata } from 'next'
 import type React from 'react'
 
@@ -111,6 +114,11 @@ export default async function StateDetailPage({
     '@type': 'FAQPage',
     mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   }
+
+  // Popular, indexable (non-thin) strains for the "Explore strains" block below.
+  const popularStrains = getPopularStrains(await getStrainCatalogSafe())
+    .filter((s) => !isThinStrain(s))
+    .slice(0, 6)
 
   const heroPath = path.join(process.cwd(), 'public', 'images', 'states', `${slug}-hero.jpg`)
   const hasHeroImage = fs.existsSync(heroPath)
@@ -355,6 +363,17 @@ export default async function StateDetailPage({
                   Visit Official Site →
                 </a>
               </div>
+
+              {/* ── Explore strains (kept separate from the legal content) ── */}
+              {popularStrains.length > 0 && (
+                <PopularStrainsBlock
+                  strains={popularStrains}
+                  title="Explore strains"
+                  headingId="state-explore-strains"
+                  intro="General strain guides from The Strain Report. They are not a statement of what is legal or sold in any particular state."
+                  className="shadow-sm"
+                />
+              )}
 
               {/* ── More States ───────────────────────────────────────── */}
               <div className="pt-4">

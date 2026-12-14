@@ -26,9 +26,18 @@ test('pairs are valid, canonical (alphabetical), unique and not self-pairs', () 
   }
 })
 
-test('every pair earned traffic (clicks, or impressions at the recorded threshold)', () => {
+test('every Search Console pair earned traffic (clicks, or impressions at the recorded threshold)', () => {
   const { minImpressions } = data.criteria
-  for (const p of data.pairs) {
+  for (const p of data.pairs.filter((x) => !x.manual)) {
     assert.ok(p.clicks >= 1 || p.impressions >= minImpressions, `${p.a}-vs-${p.b}`)
+  }
+})
+
+test('hand-added pairs are flagged manual, say why, and are not mistaken for Search Console stats', () => {
+  const manual = data.pairs.filter((p) => p.manual)
+  assert.ok(manual.length > 0)
+  for (const p of manual) {
+    assert.equal(p.manual, true)
+    assert.ok(typeof p.reason === 'string' && p.reason.length > 0, p.a + '/' + p.b)
   }
 })

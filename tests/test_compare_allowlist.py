@@ -77,3 +77,20 @@ def test_csv_export_and_main_roundtrip(tmp_path):
     api_json.write_text(json.dumps({"rows": [row("a-vs-b", clicks=1, impressions=5)]}))
     assert bca.main(["--input", str(api_json), "--end", "2026-12-11", "--out", str(out)]) == 0
     assert len(json.loads(out.read_text())["pairs"]) == 2
+
+
+def test_merge_keeps_manual_pairs_even_when_pruning():
+    manual = {"a": "afghan-kush", "b": "hindu-kush", "manual": True, "reason": "demand review", "asOf": "2026-12-14"}
+    gsc = {"a": "acapulco-gold", "b": "blue-dream", "clicks": 1, "impressions": 46, "position": 6.2, "asOf": "2026-12-04"}
+    out = bca.merge([manual, gsc], {}, "2026-12-11", prune=True)
+    assert [(p["a"], p["b"]) for p in out] == [("afghan-kush", "hindu-kush")]   # GSC pair pruned, manual kept
+    out = bca.merge([manual, gsc], {}, "2026-12-11", prune=False)
+    assert len(out) == 2
+
+
+def test_merge_keeps_the_manual_flag_when_search_console_later_selects_the_pair():
+    manual = {"a": "afghan-kush", "b": "hindu-kush", "manual": True, "reason": "demand review", "asOf": "2026-12-14"}
+    chosen = {"afghan-kush-vs-hindu-kush": {"clicks": 2, "impressions": 40, "position": 5.0}}
+    (row,) = bca.merge([manual], chosen, "2026-12-20", prune=True)
+    assert row["manual"] is True and row["reason"] == "demand review"
+    assert row["clicks"] == 2 and row["asOf"] == "2026-12-20"

@@ -11,6 +11,7 @@ import { getAllComparisonPairs, getComparisonPairsForStrain } from '@/lib/strain
 import { shouldIndexCompareSlug } from '@/lib/compareIndex'
 import { buildCompareTitle, buildCompareDescription } from '@/lib/compareSeoText'
 import { keyDifferences, compareFaq, parentNames, higher } from '@/lib/compareSummary'
+import { findArticlesForStrain } from '@/lib/strainArticleLinks'
 
 export const dynamic = 'force-dynamic'
 
@@ -233,8 +234,8 @@ export default async function CompareStrainsPage({
 
         {/* Strain cards */}
         <div className="grid md:grid-cols-2 gap-4 mb-6">
-          <StrainCard s={a} strongerThc={higher(a.thc_max, b.thc_max) === 'a'} />
-          <StrainCard s={b} strongerThc={higher(a.thc_max, b.thc_max) === 'b'} />
+          <StrainCard s={a} strongerThc={higher(a.thc_max, b.thc_max) === 'a'} article={findArticlesForStrain(a.slug)[0]} />
+          <StrainCard s={b} strongerThc={higher(a.thc_max, b.thc_max) === 'b'} article={findArticlesForStrain(b.slug)[0]} />
         </div>
 
         {/* Key differences */}
@@ -318,7 +319,7 @@ export default async function CompareStrainsPage({
 
 // ── Strain card ────────────────────────────────────────────────────────────
 
-function StrainCard({ s, strongerThc }: { s: Strain; strongerThc: boolean }) {
+function StrainCard({ s, strongerThc, article }: { s: Strain; strongerThc: boolean; article?: { slug: string; title: string } }) {
   const thc = formatPctRange(s.thc_min, s.thc_max)
   const parents = parentNames(s)
   const blurb = s.short_description ?? null
@@ -344,6 +345,11 @@ function StrainCard({ s, strongerThc }: { s: Strain; strongerThc: boolean }) {
       <Link href={`/strains/${s.slug}`} className="mt-auto text-sm text-leaf-700 hover:text-leaf-800">
         Full {s.name} profile →
       </Link>
+      {article && (
+        <Link href={`/articles/${article.slug}`} className="mt-2 text-sm text-leaf-700 hover:text-leaf-800 line-clamp-2">
+          Read: {article.title} →
+        </Link>
+      )}
     </div>
   )
 }

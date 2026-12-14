@@ -3,1363 +3,1703 @@
  "strains": [
   {
    "name": "Acapulco Gold",
-   "slug": "acapulco-gold"
+   "slug": "acapulco-gold",
+   "thin": false
   },
   {
    "name": "ACDC",
-   "slug": "acdc"
+   "slug": "acdc",
+   "thin": false
   },
   {
    "name": "Aceh",
-   "slug": "aceh"
+   "slug": "aceh",
+   "thin": false
   },
   {
    "name": "Afghan Kush",
-   "slug": "afghan-kush"
+   "slug": "afghan-kush",
+   "thin": false
   },
   {
    "name": "Afghani",
-   "slug": "afghani"
+   "slug": "afghani",
+   "thin": false
   },
   {
    "name": "AK-47",
-   "slug": "ak-47"
+   "slug": "ak-47",
+   "thin": false
   },
   {
    "name": "Alaskan Thunder Fuck",
-   "slug": "alaskan-thunder-fuck"
+   "slug": "alaskan-thunder-fuck",
+   "thin": false
   },
   {
    "name": "Alien OG",
-   "slug": "alien-og"
+   "slug": "alien-og",
+   "thin": false
   },
   {
    "name": "Amnesia Haze",
-   "slug": "amnesia-haze"
+   "slug": "amnesia-haze",
+   "thin": false
   },
   {
    "name": "Amnesia Haze Auto",
-   "slug": "amnesia-haze-auto"
+   "slug": "amnesia-haze-auto",
+   "thin": false
   },
   {
    "name": "Animal Cocktail",
-   "slug": "animal-cocktail"
+   "slug": "animal-cocktail",
+   "thin": true
   },
   {
    "name": "Animal Cookies",
-   "slug": "animal-cookies"
+   "slug": "animal-cookies",
+   "thin": false
   },
   {
    "name": "Animal Face",
-   "slug": "animal-face"
+   "slug": "animal-face",
+   "thin": false
   },
   {
    "name": "Animal Mints",
-   "slug": "animal-mints"
+   "slug": "animal-mints",
+   "thin": false
   },
   {
    "name": "Apple Fritter",
-   "slug": "apple-fritter"
+   "slug": "apple-fritter",
+   "thin": false
   },
   {
    "name": "Apple Tartz",
-   "slug": "apple-tartz"
+   "slug": "apple-tartz",
+   "thin": false
   },
   {
    "name": "Apples and Bananas",
-   "slug": "apples-and-bananas"
+   "slug": "apples-and-bananas",
+   "thin": false
   },
   {
    "name": "Argyle",
-   "slug": "argyle"
+   "slug": "argyle",
+   "thin": false
   },
   {
    "name": "Badazz Cookies",
-   "slug": "badazz-cookies"
+   "slug": "badazz-cookies",
+   "thin": true
   },
   {
    "name": "Banana Cream Cake",
-   "slug": "banana-cream-cake"
+   "slug": "banana-cream-cake",
+   "thin": false
   },
   {
    "name": "Banana Kush",
-   "slug": "banana-kush"
+   "slug": "banana-kush",
+   "thin": false
   },
   {
    "name": "Birthday Cake",
-   "slug": "birthday-cake"
+   "slug": "birthday-cake",
+   "thin": false
   },
   {
    "name": "Biscotti",
-   "slug": "biscotti"
+   "slug": "biscotti",
+   "thin": false
   },
   {
    "name": "Black Maple",
-   "slug": "black-maple"
+   "slug": "black-maple",
+   "thin": false
   },
   {
    "name": "Black Truffle",
-   "slug": "black-truffle"
+   "slug": "black-truffle",
+   "thin": false
   },
   {
    "name": "Black Zoap",
-   "slug": "black-zoap"
+   "slug": "black-zoap",
+   "thin": true
   },
   {
    "name": "Blackberry Kush",
-   "slug": "blackberry-kush"
+   "slug": "blackberry-kush",
+   "thin": false
   },
   {
    "name": "Blockberry",
-   "slug": "blockberry"
+   "slug": "blockberry",
+   "thin": false
   },
   {
    "name": "Blue Cheese",
-   "slug": "blue-cheese"
+   "slug": "blue-cheese",
+   "thin": false
   },
   {
    "name": "Blue Dream",
-   "slug": "blue-dream"
+   "slug": "blue-dream",
+   "thin": false
   },
   {
    "name": "Blue Dream Auto",
-   "slug": "blue-dream-auto"
+   "slug": "blue-dream-auto",
+   "thin": false
   },
   {
    "name": "Blue Gushers",
-   "slug": "blue-gushers"
+   "slug": "blue-gushers",
+   "thin": false
   },
   {
    "name": "Blue Nerds",
-   "slug": "blue-nerds"
+   "slug": "blue-nerds",
+   "thin": false
   },
   {
    "name": "Blueberry",
-   "slug": "blueberry"
+   "slug": "blueberry",
+   "thin": false
   },
   {
    "name": "Blueberry Auto",
-   "slug": "blueberry-auto"
+   "slug": "blueberry-auto",
+   "thin": false
   },
   {
    "name": "Blueberry Caviar",
-   "slug": "blueberry-caviar"
+   "slug": "blueberry-caviar",
+   "thin": true
   },
   {
    "name": "Blueberry Muffins",
-   "slug": "blueberry-muffins"
+   "slug": "blueberry-muffins",
+   "thin": false
   },
   {
    "name": "Bruce Banner",
-   "slug": "bruce-banner"
+   "slug": "bruce-banner",
+   "thin": false
   },
   {
    "name": "Bubba Kush",
-   "slug": "bubba-kush"
+   "slug": "bubba-kush",
+   "thin": false
   },
   {
    "name": "Cadillac Rainbow",
-   "slug": "cadillac-rainbow"
+   "slug": "cadillac-rainbow",
+   "thin": false
   },
   {
    "name": "Cake Mix",
-   "slug": "cake-mix"
+   "slug": "cake-mix",
+   "thin": true
   },
   {
    "name": "Cake Pop",
-   "slug": "cake-pop"
+   "slug": "cake-pop",
+   "thin": true
   },
   {
    "name": "Candy Fumez",
-   "slug": "candy-fumez"
+   "slug": "candy-fumez",
+   "thin": false
   },
   {
    "name": "Candy Rain",
-   "slug": "candy-rain"
+   "slug": "candy-rain",
+   "thin": false
   },
   {
    "name": "Candyland",
-   "slug": "candyland"
+   "slug": "candyland",
+   "thin": false
   },
   {
    "name": "Canna-Tsu",
-   "slug": "canna-tsu"
+   "slug": "canna-tsu",
+   "thin": false
   },
   {
    "name": "Cannatonic",
-   "slug": "cannatonic"
+   "slug": "cannatonic",
+   "thin": false
   },
   {
    "name": "Cap Junky",
-   "slug": "cap-junky"
+   "slug": "cap-junky",
+   "thin": false
   },
   {
    "name": "Carbon Candy",
-   "slug": "carbon-candy"
+   "slug": "carbon-candy",
+   "thin": false
   },
   {
    "name": "Carbon Fiber",
-   "slug": "carbon-fiber"
+   "slug": "carbon-fiber",
+   "thin": true
   },
   {
    "name": "Carnival",
-   "slug": "carnival"
+   "slug": "carnival",
+   "thin": false
   },
   {
    "name": "Casey Jones",
-   "slug": "casey-jones"
+   "slug": "casey-jones",
+   "thin": false
   },
   {
    "name": "CBD Critical Mass",
-   "slug": "cbd-critical-mass"
+   "slug": "cbd-critical-mass",
+   "thin": false
   },
   {
    "name": "CBD Mango Haze",
-   "slug": "cbd-mango-haze"
+   "slug": "cbd-mango-haze",
+   "thin": false
   },
   {
    "name": "CBD Shark",
-   "slug": "cbd-shark"
+   "slug": "cbd-shark",
+   "thin": false
   },
   {
    "name": "Cereal Milk",
-   "slug": "cereal-milk"
+   "slug": "cereal-milk",
+   "thin": false
   },
   {
    "name": "Charlotte's Web",
-   "slug": "charlottes-web"
+   "slug": "charlottes-web",
+   "thin": false
   },
   {
    "name": "Cheese",
-   "slug": "cheese"
+   "slug": "cheese",
+   "thin": false
   },
   {
    "name": "Cheetah Piss",
-   "slug": "cheetah-piss"
+   "slug": "cheetah-piss",
+   "thin": false
   },
   {
    "name": "Cheeze Wiz",
-   "slug": "cheeze-wiz"
+   "slug": "cheeze-wiz",
+   "thin": true
   },
   {
    "name": "Chemdawg",
-   "slug": "chemdawg"
+   "slug": "chemdawg",
+   "thin": false
   },
   {
    "name": "Cherry Gelato",
-   "slug": "cherry-gelato"
+   "slug": "cherry-gelato",
+   "thin": false
   },
   {
    "name": "Cherry Limeade",
-   "slug": "cherry-limeade"
+   "slug": "cherry-limeade",
+   "thin": false
   },
   {
    "name": "Cherry Pie",
-   "slug": "cherry-pie"
+   "slug": "cherry-pie",
+   "thin": false
   },
   {
    "name": "Cherry Popperz",
-   "slug": "cherry-popperz"
+   "slug": "cherry-popperz",
+   "thin": true
   },
   {
    "name": "Chitral",
-   "slug": "chitral"
+   "slug": "chitral",
+   "thin": false
   },
   {
    "name": "Chocolatina",
-   "slug": "chocolatina"
+   "slug": "chocolatina",
+   "thin": true
   },
   {
    "name": "Chocolope",
-   "slug": "chocolope"
+   "slug": "chocolope",
+   "thin": false
   },
   {
    "name": "Chrome Dome",
-   "slug": "chrome-dome"
+   "slug": "chrome-dome",
+   "thin": true
   },
   {
    "name": "Chronic",
-   "slug": "chronic"
+   "slug": "chronic",
+   "thin": false
   },
   {
    "name": "Cinderella 99",
-   "slug": "cinderella-99"
+   "slug": "cinderella-99",
+   "thin": false
   },
   {
    "name": "Citrique",
-   "slug": "citrique"
+   "slug": "citrique",
+   "thin": false
   },
   {
    "name": "Clementine",
-   "slug": "clementine"
+   "slug": "clementine",
+   "thin": false
   },
   {
    "name": "Colombian Gold",
-   "slug": "colombian-gold"
+   "slug": "colombian-gold",
+   "thin": false
   },
   {
    "name": "Congolese",
-   "slug": "congolese"
+   "slug": "congolese",
+   "thin": false
   },
   {
    "name": "Cookies and Cream",
-   "slug": "cookies-and-cream"
+   "slug": "cookies-and-cream",
+   "thin": false
   },
   {
    "name": "Cotton Candy Lobster",
-   "slug": "cotton-candy-lobster"
+   "slug": "cotton-candy-lobster",
+   "thin": true
   },
   {
    "name": "Cream Caramel Auto",
-   "slug": "cream-caramel-auto"
+   "slug": "cream-caramel-auto",
+   "thin": false
   },
   {
    "name": "Critical Auto",
-   "slug": "critical-auto"
+   "slug": "critical-auto",
+   "thin": false
   },
   {
    "name": "Critical Kush",
-   "slug": "critical-kush"
+   "slug": "critical-kush",
+   "thin": false
   },
   {
    "name": "Critical Mass",
-   "slug": "critical-mass"
+   "slug": "critical-mass",
+   "thin": false
   },
   {
    "name": "Crunch Berries",
-   "slug": "crunch-berries"
+   "slug": "crunch-berries",
+   "thin": true
   },
   {
    "name": "Dance World",
-   "slug": "dance-world"
+   "slug": "dance-world",
+   "thin": false
   },
   {
    "name": "Dante's Inferno",
-   "slug": "dantes-inferno"
+   "slug": "dantes-inferno",
+   "thin": true
   },
   {
    "name": "Death Star",
-   "slug": "death-star"
+   "slug": "death-star",
+   "thin": false
   },
   {
    "name": "Devil Driver",
-   "slug": "devil-driver"
+   "slug": "devil-driver",
+   "thin": true
   },
   {
    "name": "Disco",
-   "slug": "disco"
+   "slug": "disco",
+   "thin": true
   },
   {
    "name": "Do-Si-Dos",
-   "slug": "do-si-dos"
+   "slug": "do-si-dos",
+   "thin": false
   },
   {
    "name": "Donny Burger",
-   "slug": "donny-burger"
+   "slug": "donny-burger",
+   "thin": true
   },
   {
    "name": "Durban Cookies",
-   "slug": "durban-cookies"
+   "slug": "durban-cookies",
+   "thin": true
   },
   {
    "name": "Durban Poison",
-   "slug": "durban-poison"
+   "slug": "durban-poison",
+   "thin": false
   },
   {
    "name": "Dutch Treat",
-   "slug": "dutch-treat"
+   "slug": "dutch-treat",
+   "thin": true
   },
   {
    "name": "E85",
-   "slug": "e85"
+   "slug": "e85",
+   "thin": true
   },
   {
    "name": "Easy Bud",
-   "slug": "easy-bud"
+   "slug": "easy-bud",
+   "thin": false
   },
   {
    "name": "Electra",
-   "slug": "electra"
+   "slug": "electra",
+   "thin": false
   },
   {
    "name": "Fire OG",
-   "slug": "fire-og"
+   "slug": "fire-og",
+   "thin": false
   },
   {
    "name": "First Class Funk",
-   "slug": "first-class-funk"
+   "slug": "first-class-funk",
+   "thin": true
   },
   {
    "name": "Forbidden Fruit",
-   "slug": "forbidden-fruit"
+   "slug": "forbidden-fruit",
+   "thin": false
   },
   {
    "name": "Forbidden V",
-   "slug": "forbidden-v"
+   "slug": "forbidden-v",
+   "thin": true
   },
   {
    "name": "French Toast",
-   "slug": "french-toast"
+   "slug": "french-toast",
+   "thin": true
   },
   {
    "name": "Frosted Cherry Cookies",
-   "slug": "frosted-cherry-cookies"
+   "slug": "frosted-cherry-cookies",
+   "thin": false
   },
   {
    "name": "Gary Payton",
-   "slug": "gary-payton"
+   "slug": "gary-payton",
+   "thin": false
   },
   {
    "name": "Gas Mask",
-   "slug": "gas-mask"
+   "slug": "gas-mask",
+   "thin": false
   },
   {
    "name": "Gastro Pop",
-   "slug": "gastro-pop"
+   "slug": "gastro-pop",
+   "thin": false
   },
   {
    "name": "Gelato",
-   "slug": "gelato"
+   "slug": "gelato",
+   "thin": false
   },
   {
    "name": "Gelato 33",
-   "slug": "gelato-33"
+   "slug": "gelato-33",
+   "thin": false
   },
   {
    "name": "Gelato 41",
-   "slug": "gelato-41"
+   "slug": "gelato-41",
+   "thin": false
   },
   {
    "name": "Gelato Auto",
-   "slug": "gelato-auto"
+   "slug": "gelato-auto",
+   "thin": false
   },
   {
    "name": "Gelato Cake",
-   "slug": "gelato-cake"
+   "slug": "gelato-cake",
+   "thin": false
   },
   {
    "name": "Gello Shotz",
-   "slug": "gello-shotz"
+   "slug": "gello-shotz",
+   "thin": true
   },
   {
    "name": "Gelonade",
-   "slug": "gelonade"
+   "slug": "gelonade",
+   "thin": false
   },
   {
    "name": "Georgia Pie",
-   "slug": "georgia-pie"
+   "slug": "georgia-pie",
+   "thin": false
   },
   {
    "name": "Ghost Train Haze",
-   "slug": "ghost-train-haze"
+   "slug": "ghost-train-haze",
+   "thin": false
   },
   {
    "name": "Girl Scout Cookies",
-   "slug": "girl-scout-cookies"
+   "slug": "girl-scout-cookies",
+   "thin": false
   },
   {
    "name": "Girl Scout Cookies Auto",
-   "slug": "girl-scout-cookies-auto"
+   "slug": "girl-scout-cookies-auto",
+   "thin": false
   },
   {
    "name": "Glitter Bomb",
-   "slug": "glitter-bomb"
+   "slug": "glitter-bomb",
+   "thin": false
   },
   {
    "name": "GMO Cookies",
-   "slug": "gmo-cookies"
+   "slug": "gmo-cookies",
+   "thin": false
   },
   {
    "name": "Golden Goat",
-   "slug": "golden-goat"
+   "slug": "golden-goat",
+   "thin": false
   },
   {
    "name": "Gorilla Glue",
-   "slug": "gorilla-glue"
+   "slug": "gorilla-glue",
+   "thin": false
   },
   {
    "name": "Gorilla Glue Auto",
-   "slug": "gorilla-glue-auto"
+   "slug": "gorilla-glue-auto",
+   "thin": false
   },
   {
    "name": "Granddaddy Purple",
-   "slug": "granddaddy-purple"
+   "slug": "granddaddy-purple",
+   "thin": false
   },
   {
    "name": "Grape Ape",
-   "slug": "grape-ape"
+   "slug": "grape-ape",
+   "thin": false
   },
   {
    "name": "Grape Cake",
-   "slug": "grape-cake"
+   "slug": "grape-cake",
+   "thin": true
   },
   {
    "name": "Grape Gas",
-   "slug": "grape-gas"
+   "slug": "grape-gas",
+   "thin": false
   },
   {
    "name": "Grape Jelly",
-   "slug": "grape-jelly"
+   "slug": "grape-jelly",
+   "thin": true
   },
   {
    "name": "Grape Pie",
-   "slug": "grape-pie"
+   "slug": "grape-pie",
+   "thin": false
   },
   {
    "name": "Grape Runtz",
-   "slug": "grape-runtz"
+   "slug": "grape-runtz",
+   "thin": false
   },
   {
    "name": "Grapefruit",
-   "slug": "grapefruit"
+   "slug": "grapefruit",
+   "thin": false
   },
   {
    "name": "Grease Monkey",
-   "slug": "grease-monkey"
+   "slug": "grease-monkey",
+   "thin": false
   },
   {
    "name": "Green Crack",
-   "slug": "green-crack"
+   "slug": "green-crack",
+   "thin": false
   },
   {
    "name": "Guava Cake",
-   "slug": "guava-cake"
+   "slug": "guava-cake",
+   "thin": false
   },
   {
    "name": "Guava Kush",
-   "slug": "guava-kush"
+   "slug": "guava-kush",
+   "thin": true
   },
   {
    "name": "Gumbo",
-   "slug": "gumbo"
+   "slug": "gumbo",
+   "thin": true
   },
   {
    "name": "Gush Mints",
-   "slug": "gush-mints"
+   "slug": "gush-mints",
+   "thin": false
   },
   {
    "name": "Gushers",
-   "slug": "gushers"
+   "slug": "gushers",
+   "thin": false
   },
   {
    "name": "Harle-Tsu",
-   "slug": "harle-tsu"
+   "slug": "harle-tsu",
+   "thin": false
   },
   {
    "name": "Harlequin",
-   "slug": "harlequin"
+   "slug": "harlequin",
+   "thin": false
   },
   {
    "name": "Hash Burger",
-   "slug": "hash-burger"
+   "slug": "hash-burger",
+   "thin": false
   },
   {
    "name": "Haze",
-   "slug": "haze"
+   "slug": "haze",
+   "thin": false
   },
   {
    "name": "Headband",
-   "slug": "headband"
+   "slug": "headband",
+   "thin": false
   },
   {
    "name": "Headbanger",
-   "slug": "headbanger"
+   "slug": "headbanger",
+   "thin": false
   },
   {
    "name": "Hindu Kush",
-   "slug": "hindu-kush"
+   "slug": "hindu-kush",
+   "thin": false
   },
   {
    "name": "Honey Bun",
-   "slug": "honey-bun"
+   "slug": "honey-bun",
+   "thin": false
   },
   {
    "name": "Horchata",
-   "slug": "horchata"
+   "slug": "horchata",
+   "thin": true
   },
   {
    "name": "Hyperion F1",
-   "slug": "hyperion-f1"
+   "slug": "hyperion-f1",
+   "thin": true
   },
   {
    "name": "I-95",
-   "slug": "i-95"
+   "slug": "i-95",
+   "thin": true
   },
   {
    "name": "Ice",
-   "slug": "ice"
+   "slug": "ice",
+   "thin": false
   },
   {
    "name": "Ice Cream Beans",
-   "slug": "ice-cream-beans"
+   "slug": "ice-cream-beans",
+   "thin": false
   },
   {
    "name": "Ice Cream Cake",
-   "slug": "ice-cream-cake"
+   "slug": "ice-cream-cake",
+   "thin": false
   },
   {
    "name": "Island Sweet Skunk",
-   "slug": "island-sweet-skunk"
+   "slug": "island-sweet-skunk",
+   "thin": false
   },
   {
    "name": "J1",
-   "slug": "j1"
+   "slug": "j1",
+   "thin": false
   },
   {
    "name": "Jack Herer",
-   "slug": "jack-herer"
+   "slug": "jack-herer",
+   "thin": false
   },
   {
    "name": "Jealousy",
-   "slug": "jealousy"
+   "slug": "jealousy",
+   "thin": false
   },
   {
    "name": "Jet Fuel",
-   "slug": "jet-fuel"
+   "slug": "jet-fuel",
+   "thin": false
   },
   {
    "name": "Jillybean",
-   "slug": "jillybean"
+   "slug": "jillybean",
+   "thin": false
   },
   {
    "name": "John Connor",
-   "slug": "john-connor"
+   "slug": "john-connor",
+   "thin": true
   },
   {
    "name": "Jungle Cake",
-   "slug": "jungle-cake"
+   "slug": "jungle-cake",
+   "thin": false
   },
   {
    "name": "Kali Mist",
-   "slug": "kali-mist"
+   "slug": "kali-mist",
+   "thin": false
   },
   {
    "name": "Kandy Kush",
-   "slug": "kandy-kush"
+   "slug": "kandy-kush",
+   "thin": false
   },
   {
    "name": "Kerala",
-   "slug": "kerala"
+   "slug": "kerala",
+   "thin": false
   },
   {
    "name": "Key Lime Pie",
-   "slug": "key-lime-pie"
+   "slug": "key-lime-pie",
+   "thin": false
   },
   {
    "name": "Khalifa Kush",
-   "slug": "khalifa-kush"
+   "slug": "khalifa-kush",
+   "thin": false
   },
   {
    "name": "Khalifa Mints",
-   "slug": "khalifa-mints"
+   "slug": "khalifa-mints",
+   "thin": false
   },
   {
    "name": "Kilimanjaro",
-   "slug": "kilimanjaro"
+   "slug": "kilimanjaro",
+   "thin": false
   },
   {
    "name": "Kombucha",
-   "slug": "kombucha"
+   "slug": "kombucha",
+   "thin": true
   },
   {
    "name": "Kosher Kush",
-   "slug": "kosher-kush"
+   "slug": "kosher-kush",
+   "thin": false
   },
   {
    "name": "Kush Mints",
-   "slug": "kush-mints"
+   "slug": "kush-mints",
+   "thin": false
   },
   {
    "name": "LA Confidential",
-   "slug": "la-confidential"
+   "slug": "la-confidential",
+   "thin": false
   },
   {
    "name": "LA Kush Cake",
-   "slug": "la-kush-cake"
+   "slug": "la-kush-cake",
+   "thin": false
   },
   {
    "name": "Lamb's Bread",
-   "slug": "lambs-bread"
+   "slug": "lambs-bread",
+   "thin": false
   },
   {
    "name": "Larry OG",
-   "slug": "larry-og"
+   "slug": "larry-og",
+   "thin": false
   },
   {
    "name": "Lava Cake",
-   "slug": "lava-cake"
+   "slug": "lava-cake",
+   "thin": false
   },
   {
    "name": "Lemon Cherry Gelato",
-   "slug": "lemon-cherry-gelato"
+   "slug": "lemon-cherry-gelato",
+   "thin": false
   },
   {
    "name": "Lemon Gushers",
-   "slug": "lemon-gushers"
+   "slug": "lemon-gushers",
+   "thin": true
   },
   {
    "name": "Lemon Haze",
-   "slug": "lemon-haze"
+   "slug": "lemon-haze",
+   "thin": false
   },
   {
    "name": "Lemon OG",
-   "slug": "lemon-og"
+   "slug": "lemon-og",
+   "thin": false
   },
   {
    "name": "Lemon Skunk",
-   "slug": "lemon-skunk"
+   "slug": "lemon-skunk",
+   "thin": false
   },
   {
    "name": "Lemon Tree",
-   "slug": "lemon-tree"
+   "slug": "lemon-tree",
+   "thin": false
   },
   {
    "name": "Lime Skunk",
-   "slug": "lime-skunk"
+   "slug": "lime-skunk",
+   "thin": false
   },
   {
    "name": "London Pound Cake",
-   "slug": "london-pound-cake"
+   "slug": "london-pound-cake",
+   "thin": false
   },
   {
    "name": "Mac 1",
-   "slug": "mac-1"
+   "slug": "mac-1",
+   "thin": false
   },
   {
    "name": "Malawi Gold",
-   "slug": "malawi-gold"
+   "slug": "malawi-gold",
+   "thin": false
   },
   {
    "name": "Mandarin Cookies",
-   "slug": "mandarin-cookies"
+   "slug": "mandarin-cookies",
+   "thin": false
   },
   {
    "name": "Mango Fruz",
-   "slug": "mango-fruz"
+   "slug": "mango-fruz",
+   "thin": true
   },
   {
    "name": "Mango Kush",
-   "slug": "mango-kush"
+   "slug": "mango-kush",
+   "thin": false
   },
   {
    "name": "Master Kush",
-   "slug": "master-kush"
+   "slug": "master-kush",
+   "thin": false
   },
   {
    "name": "Maui Wowie",
-   "slug": "maui-wowie"
+   "slug": "maui-wowie",
+   "thin": false
   },
   {
    "name": "Mazar I Sharif",
-   "slug": "mazar-i-sharif"
+   "slug": "mazar-i-sharif",
+   "thin": false
   },
   {
    "name": "Member Berry",
-   "slug": "member-berry"
+   "slug": "member-berry",
+   "thin": false
   },
   {
    "name": "Mendo Breath",
-   "slug": "mendo-breath"
+   "slug": "mendo-breath",
+   "thin": false
   },
   {
    "name": "Menthol",
-   "slug": "menthol"
+   "slug": "menthol",
+   "thin": true
   },
   {
    "name": "Mexican Sativa",
-   "slug": "mexican-sativa"
+   "slug": "mexican-sativa",
+   "thin": false
   },
   {
    "name": "Mimosa",
-   "slug": "mimosa"
+   "slug": "mimosa",
+   "thin": false
   },
   {
    "name": "MK Ultra",
-   "slug": "mk-ultra"
+   "slug": "mk-ultra",
+   "thin": false
   },
   {
    "name": "Moby Dick",
-   "slug": "moby-dick"
+   "slug": "moby-dick",
+   "thin": false
   },
   {
    "name": "Mochi",
-   "slug": "mochi"
+   "slug": "mochi",
+   "thin": true
   },
   {
    "name": "Modified Grapes",
-   "slug": "modified-grapes"
+   "slug": "modified-grapes",
+   "thin": false
   },
   {
    "name": "Moroccan Peaches",
-   "slug": "moroccan-peaches"
+   "slug": "moroccan-peaches",
+   "thin": true
   },
   {
    "name": "Motorbreath",
-   "slug": "motorbreath"
+   "slug": "motorbreath",
+   "thin": false
   },
   {
    "name": "Mule Fuel",
-   "slug": "mule-fuel"
+   "slug": "mule-fuel",
+   "thin": true
   },
   {
    "name": "Nectarine Jelly",
-   "slug": "nectarine-jelly"
+   "slug": "nectarine-jelly",
+   "thin": true
   },
   {
    "name": "Nepalese",
-   "slug": "nepalese"
+   "slug": "nepalese",
+   "thin": false
   },
   {
    "name": "Neville's Haze",
-   "slug": "nevilles-haze"
+   "slug": "nevilles-haze",
+   "thin": false
   },
   {
    "name": "Northern Lights",
-   "slug": "northern-lights"
+   "slug": "northern-lights",
+   "thin": false
   },
   {
    "name": "Northern Lights Auto",
-   "slug": "northern-lights-auto"
+   "slug": "northern-lights-auto",
+   "thin": false
   },
   {
    "name": "Oaxacan Highland",
-   "slug": "oaxacan-highland"
+   "slug": "oaxacan-highland",
+   "thin": false
   },
   {
    "name": "Obama Runtz",
-   "slug": "obama-runtz"
+   "slug": "obama-runtz",
+   "thin": false
   },
   {
    "name": "OG Kush",
-   "slug": "og-kush"
+   "slug": "og-kush",
+   "thin": false
   },
   {
    "name": "OG Kush Auto",
-   "slug": "og-kush-auto"
+   "slug": "og-kush-auto",
+   "thin": false
   },
   {
    "name": "OMG",
-   "slug": "omg"
+   "slug": "omg",
+   "thin": false
   },
   {
    "name": "Omrita Rx3",
-   "slug": "omrita-rx3"
+   "slug": "omrita-rx3",
+   "thin": false
   },
   {
    "name": "Orange Creamsicle",
-   "slug": "orange-creamsicle"
+   "slug": "orange-creamsicle",
+   "thin": false
   },
   {
    "name": "Oreoz",
-   "slug": "oreoz"
+   "slug": "oreoz",
+   "thin": false
   },
   {
    "name": "Panama Red",
-   "slug": "panama-red"
+   "slug": "panama-red",
+   "thin": false
   },
   {
    "name": "Pancakes",
-   "slug": "pancakes"
+   "slug": "pancakes",
+   "thin": false
   },
   {
    "name": "Papaya",
-   "slug": "papaya"
+   "slug": "papaya",
+   "thin": false
   },
   {
    "name": "Papaya Cake",
-   "slug": "papaya-cake"
+   "slug": "papaya-cake",
+   "thin": true
   },
   {
    "name": "Papaya Frosting",
-   "slug": "papaya-frosting"
+   "slug": "papaya-frosting",
+   "thin": true
   },
   {
    "name": "Papaya Punch",
-   "slug": "papaya-punch"
+   "slug": "papaya-punch",
+   "thin": true
   },
   {
    "name": "Pave",
-   "slug": "pave"
+   "slug": "pave",
+   "thin": false
   },
   {
    "name": "Peach Ringz",
-   "slug": "peach-ringz"
+   "slug": "peach-ringz",
+   "thin": false
   },
   {
    "name": "Peaches and Cream",
-   "slug": "peaches-and-cream"
+   "slug": "peaches-and-cream",
+   "thin": false
   },
   {
    "name": "Peanut Butter Breath",
-   "slug": "peanut-butter-breath"
+   "slug": "peanut-butter-breath",
+   "thin": false
   },
   {
    "name": "Pennywise",
-   "slug": "pennywise"
+   "slug": "pennywise",
+   "thin": false
   },
   {
    "name": "Permanent Gas",
-   "slug": "permanent-gas"
+   "slug": "permanent-gas",
+   "thin": true
   },
   {
    "name": "Permanent Marker",
-   "slug": "permanent-marker"
+   "slug": "permanent-marker",
+   "thin": false
   },
   {
    "name": "Pineapple Express",
-   "slug": "pineapple-express"
+   "slug": "pineapple-express",
+   "thin": false
   },
   {
    "name": "Pineapple Express Auto",
-   "slug": "pineapple-express-auto"
+   "slug": "pineapple-express-auto",
+   "thin": false
   },
   {
    "name": "Pineapple Fruz",
-   "slug": "pineapple-fruz"
+   "slug": "pineapple-fruz",
+   "thin": true
   },
   {
    "name": "Pineapple Kush",
-   "slug": "pineapple-kush"
+   "slug": "pineapple-kush",
+   "thin": false
   },
   {
    "name": "Pineapple Mojito",
-   "slug": "pineapple-mojito"
+   "slug": "pineapple-mojito",
+   "thin": true
   },
   {
    "name": "Pink Certz",
-   "slug": "pink-certz"
+   "slug": "pink-certz",
+   "thin": true
   },
   {
    "name": "Pink Champagne",
-   "slug": "pink-champagne"
+   "slug": "pink-champagne",
+   "thin": false
   },
   {
    "name": "Pink Lemonade",
-   "slug": "pink-lemonade"
+   "slug": "pink-lemonade",
+   "thin": false
   },
   {
    "name": "Pink Panties",
-   "slug": "pink-panties"
+   "slug": "pink-panties",
+   "thin": false
   },
   {
    "name": "Pink Rozay",
-   "slug": "pink-rozay"
+   "slug": "pink-rozay",
+   "thin": false
   },
   {
    "name": "Pink Runtz",
-   "slug": "pink-runtz"
+   "slug": "pink-runtz",
+   "thin": false
   },
   {
    "name": "Platinum OG",
-   "slug": "platinum-og"
+   "slug": "platinum-og",
+   "thin": false
   },
   {
    "name": "Plum Gelato",
-   "slug": "plum-gelato"
+   "slug": "plum-gelato",
+   "thin": true
   },
   {
    "name": "Popping Candy",
-   "slug": "popping-candy"
+   "slug": "popping-candy",
+   "thin": true
   },
   {
    "name": "Pre-98 Bubba Kush",
-   "slug": "pre-98-bubba-kush"
+   "slug": "pre-98-bubba-kush",
+   "thin": false
   },
   {
    "name": "Punto Rojo",
-   "slug": "punto-rojo"
+   "slug": "punto-rojo",
+   "thin": false
   },
   {
    "name": "Pure Kush",
-   "slug": "pure-kush"
+   "slug": "pure-kush",
+   "thin": false
   },
   {
    "name": "Pure Michigan",
-   "slug": "pure-michigan"
+   "slug": "pure-michigan",
+   "thin": true
   },
   {
    "name": "Purple Gushers",
-   "slug": "purple-gushers"
+   "slug": "purple-gushers",
+   "thin": false
   },
   {
    "name": "Purple Haze",
-   "slug": "purple-haze"
+   "slug": "purple-haze",
+   "thin": false
   },
   {
    "name": "Purple Kush",
-   "slug": "purple-kush"
+   "slug": "purple-kush",
+   "thin": false
   },
   {
    "name": "Purple Kush Auto",
-   "slug": "purple-kush-auto"
+   "slug": "purple-kush-auto",
+   "thin": false
   },
   {
    "name": "Purple Punch",
-   "slug": "purple-punch"
+   "slug": "purple-punch",
+   "thin": false
   },
   {
    "name": "Purple Urkle",
-   "slug": "purple-urkle"
+   "slug": "purple-urkle",
+   "thin": false
   },
   {
    "name": "Quick One",
-   "slug": "quick-one"
+   "slug": "quick-one",
+   "thin": false
   },
   {
    "name": "Rainbow Beltz",
-   "slug": "rainbow-beltz"
+   "slug": "rainbow-beltz",
+   "thin": false
   },
   {
    "name": "Rainbow Sherbet",
-   "slug": "rainbow-sherbet"
+   "slug": "rainbow-sherbet",
+   "thin": false
   },
   {
    "name": "Red Bullz",
-   "slug": "red-bullz"
+   "slug": "red-bullz",
+   "thin": true
   },
   {
    "name": "Red Congolese",
-   "slug": "red-congolese"
+   "slug": "red-congolese",
+   "thin": false
   },
   {
    "name": "Remedy",
-   "slug": "remedy"
+   "slug": "remedy",
+   "thin": false
   },
   {
    "name": "Ringo's Gift",
-   "slug": "ringos-gift"
+   "slug": "ringos-gift",
+   "thin": false
   },
   {
    "name": "Royal Dwarf",
-   "slug": "royal-dwarf"
+   "slug": "royal-dwarf",
+   "thin": false
   },
   {
    "name": "RS11",
-   "slug": "rs11"
+   "slug": "rs11",
+   "thin": false
   },
   {
    "name": "Runtz",
-   "slug": "runtz"
+   "slug": "runtz",
+   "thin": false
   },
   {
    "name": "Runtz Auto",
-   "slug": "runtz-auto"
+   "slug": "runtz-auto",
+   "thin": false
   },
   {
    "name": "Sand Castles",
-   "slug": "sand-castles"
+   "slug": "sand-castles",
+   "thin": true
   },
   {
    "name": "SFV OG",
-   "slug": "sfv-og"
+   "slug": "sfv-og",
+   "thin": false
   },
   {
    "name": "Sin Mints",
-   "slug": "sin-mints"
+   "slug": "sin-mints",
+   "thin": false
   },
   {
    "name": "Skunk #1",
-   "slug": "skunk-1"
+   "slug": "skunk-1",
+   "thin": false
   },
   {
    "name": "Skywalker OG",
-   "slug": "skywalker-og"
+   "slug": "skywalker-og",
+   "thin": false
   },
   {
    "name": "Slurricane",
-   "slug": "slurricane"
+   "slug": "slurricane",
+   "thin": false
   },
   {
    "name": "Slurty",
-   "slug": "slurty"
+   "slug": "slurty",
+   "thin": true
   },
   {
    "name": "Snickerz",
-   "slug": "snickerz"
+   "slug": "snickerz",
+   "thin": true
   },
   {
    "name": "Snoop Dogg OG",
-   "slug": "snoop-dogg-og"
+   "slug": "snoop-dogg-og",
+   "thin": false
   },
   {
    "name": "Snowman",
-   "slug": "snowman"
+   "slug": "snowman",
+   "thin": true
   },
   {
    "name": "Sour Belts",
-   "slug": "sour-belts"
+   "slug": "sour-belts",
+   "thin": true
   },
   {
    "name": "Sour Diesel",
-   "slug": "sour-diesel"
+   "slug": "sour-diesel",
+   "thin": false
   },
   {
    "name": "Sour Poison",
-   "slug": "sour-poison"
+   "slug": "sour-poison",
+   "thin": false
   },
   {
    "name": "Sour Tsunami",
-   "slug": "sour-tsunami"
+   "slug": "sour-tsunami",
+   "thin": false
   },
   {
    "name": "Space Cake",
-   "slug": "space-cake"
+   "slug": "space-cake",
+   "thin": false
   },
   {
    "name": "Space Runtz",
-   "slug": "space-runtz"
+   "slug": "space-runtz",
+   "thin": false
   },
   {
    "name": "Stardawg",
-   "slug": "stardawg"
+   "slug": "stardawg",
+   "thin": false
   },
   {
    "name": "Stephen Hawking Kush",
-   "slug": "stephen-hawking-kush"
+   "slug": "stephen-hawking-kush",
+   "thin": false
   },
   {
    "name": "Strawberry Auto",
-   "slug": "strawberry-auto"
+   "slug": "strawberry-auto",
+   "thin": false
   },
   {
    "name": "Strawberry Banana",
-   "slug": "strawberry-banana"
+   "slug": "strawberry-banana",
+   "thin": false
   },
   {
    "name": "Strawberry Cough",
-   "slug": "strawberry-cough"
+   "slug": "strawberry-cough",
+   "thin": false
   },
   {
    "name": "Strawberry Lemonade",
-   "slug": "strawberry-lemonade"
+   "slug": "strawberry-lemonade",
+   "thin": false
   },
   {
    "name": "Strawberry OG",
-   "slug": "strawberry-og"
+   "slug": "strawberry-og",
+   "thin": false
   },
   {
    "name": "Strawberry Shortcake",
-   "slug": "strawberry-shortcake"
+   "slug": "strawberry-shortcake",
+   "thin": false
   },
   {
    "name": "Stud Muffin",
-   "slug": "stud-muffin"
+   "slug": "stud-muffin",
+   "thin": true
   },
   {
    "name": "Sub Zero",
-   "slug": "sub-zero"
+   "slug": "sub-zero",
+   "thin": true
   },
   {
    "name": "Sundae Driver",
-   "slug": "sundae-driver"
+   "slug": "sundae-driver",
+   "thin": false
   },
   {
    "name": "Sundae Float",
-   "slug": "sundae-float"
+   "slug": "sundae-float",
+   "thin": true
   },
   {
    "name": "Sunset Sherbet",
-   "slug": "sunset-sherbet"
+   "slug": "sunset-sherbet",
+   "thin": false
   },
   {
    "name": "Super Boof",
-   "slug": "super-boof"
+   "slug": "super-boof",
+   "thin": true
   },
   {
    "name": "Super Lemon Haze",
-   "slug": "super-lemon-haze"
+   "slug": "super-lemon-haze",
+   "thin": false
   },
   {
    "name": "Super Runtz",
-   "slug": "super-runtz"
+   "slug": "super-runtz",
+   "thin": false
   },
   {
    "name": "Super Silver Haze",
-   "slug": "super-silver-haze"
+   "slug": "super-silver-haze",
+   "thin": false
   },
   {
    "name": "Swazi Gold",
-   "slug": "swazi-gold"
+   "slug": "swazi-gold",
+   "thin": false
   },
   {
    "name": "Sweet and Sour Widow",
-   "slug": "sweet-and-sour-widow"
+   "slug": "sweet-and-sour-widow",
+   "thin": false
   },
   {
    "name": "Tahoe OG",
-   "slug": "tahoe-og"
+   "slug": "tahoe-og",
+   "thin": false
   },
   {
    "name": "Tangelo Biscotti",
-   "slug": "tangelo-biscotti"
+   "slug": "tangelo-biscotti",
+   "thin": true
   },
   {
    "name": "Tangie",
-   "slug": "tangie"
+   "slug": "tangie",
+   "thin": false
   },
   {
    "name": "Thai",
-   "slug": "thai"
+   "slug": "thai",
+   "thin": false
   },
   {
    "name": "Tiger's Blood",
-   "slug": "tigers-blood"
+   "slug": "tigers-blood",
+   "thin": false
   },
   {
    "name": "Titan Express",
-   "slug": "titan-express"
+   "slug": "titan-express",
+   "thin": true
   },
   {
    "name": "Toad Venom",
-   "slug": "toad-venom"
+   "slug": "toad-venom",
+   "thin": true
   },
   {
    "name": "Trainwreck",
-   "slug": "trainwreck"
+   "slug": "trainwreck",
+   "thin": false
   },
   {
    "name": "Triangle Kush",
-   "slug": "triangle-kush"
+   "slug": "triangle-kush",
+   "thin": false
   },
   {
    "name": "Trident",
-   "slug": "trident"
+   "slug": "trident",
+   "thin": false
   },
   {
    "name": "Triple Scoop",
-   "slug": "triple-scoop"
+   "slug": "triple-scoop",
+   "thin": false
   },
   {
    "name": "Trophy Wife",
-   "slug": "trophy-wife"
+   "slug": "trophy-wife",
+   "thin": false
   },
   {
    "name": "Tropical Gushers",
-   "slug": "tropical-gushers"
+   "slug": "tropical-gushers",
+   "thin": true
   },
   {
    "name": "Tropicana Cookies",
-   "slug": "tropicana-cookies"
+   "slug": "tropicana-cookies",
+   "thin": false
   },
   {
    "name": "Tropicana Punch",
-   "slug": "tropicana-punch"
+   "slug": "tropicana-punch",
+   "thin": false
   },
   {
    "name": "Valentine X",
-   "slug": "valentine-x"
+   "slug": "valentine-x",
+   "thin": false
   },
   {
    "name": "Violator Kush",
-   "slug": "violator-kush"
+   "slug": "violator-kush",
+   "thin": false
   },
   {
    "name": "Waffle Cone",
-   "slug": "waffle-cone"
+   "slug": "waffle-cone",
+   "thin": true
   },
   {
    "name": "Watermelon",
-   "slug": "watermelon"
+   "slug": "watermelon",
+   "thin": false
   },
   {
    "name": "Watermelon Runtz",
-   "slug": "watermelon-runtz"
+   "slug": "watermelon-runtz",
+   "thin": false
   },
   {
    "name": "Watermelon Zkittlez",
-   "slug": "watermelon-zkittlez"
+   "slug": "watermelon-zkittlez",
+   "thin": false
   },
   {
    "name": "Wedding Cake",
-   "slug": "wedding-cake"
+   "slug": "wedding-cake",
+   "thin": false
   },
   {
    "name": "Wedding Cake Auto",
-   "slug": "wedding-cake-auto"
+   "slug": "wedding-cake-auto",
+   "thin": false
   },
   {
    "name": "Wedding Crashers",
-   "slug": "wedding-crashers"
+   "slug": "wedding-crashers",
+   "thin": false
   },
   {
    "name": "Wedding Pie",
-   "slug": "wedding-pie"
+   "slug": "wedding-pie",
+   "thin": false
   },
   {
    "name": "White Cherries",
-   "slug": "white-cherries"
+   "slug": "white-cherries",
+   "thin": true
   },
   {
    "name": "White Cherry Gelato",
-   "slug": "white-cherry-gelato"
+   "slug": "white-cherry-gelato",
+   "thin": false
   },
   {
    "name": "White Fire OG",
-   "slug": "white-fire-og"
+   "slug": "white-fire-og",
+   "thin": false
   },
   {
    "name": "White Rhino",
-   "slug": "white-rhino"
+   "slug": "white-rhino",
+   "thin": false
   },
   {
    "name": "White Runtz",
-   "slug": "white-runtz"
+   "slug": "white-runtz",
+   "thin": false
   },
   {
    "name": "White Russian",
-   "slug": "white-russian"
+   "slug": "white-russian",
+   "thin": false
   },
   {
    "name": "White Truffle",
-   "slug": "white-truffle"
+   "slug": "white-truffle",
+   "thin": false
   },
   {
    "name": "White Widow",
-   "slug": "white-widow"
+   "slug": "white-widow",
+   "thin": false
   },
   {
    "name": "White Widow Auto",
-   "slug": "white-widow-auto"
+   "slug": "white-widow-auto",
+   "thin": false
   },
   {
    "name": "Whitethorn Rose",
-   "slug": "whitethorn-rose"
+   "slug": "whitethorn-rose",
+   "thin": false
   },
   {
    "name": "Wonka Bars",
-   "slug": "wonka-bars"
+   "slug": "wonka-bars",
+   "thin": false
   },
   {
    "name": "Yoda's Brain",
-   "slug": "yodas-brain"
+   "slug": "yodas-brain",
+   "thin": true
   },
   {
    "name": "Z Cube",
-   "slug": "z-cube"
+   "slug": "z-cube",
+   "thin": true
   },
   {
    "name": "Zkittlez",
-   "slug": "zkittlez"
+   "slug": "zkittlez",
+   "thin": false
   },
   {
    "name": "Zkittlez Auto",
-   "slug": "zkittlez-auto"
+   "slug": "zkittlez-auto",
+   "thin": false
   },
   {
    "name": "Zkittlez Cake",
-   "slug": "zkittlez-cake"
+   "slug": "zkittlez-cake",
+   "thin": false
   },
   {
    "name": "Zlush",
-   "slug": "zlush"
+   "slug": "zlush",
+   "thin": true
   },
   {
    "name": "Zoap",
-   "slug": "zoap"
+   "slug": "zoap",
+   "thin": false
   },
   {
    "name": "Zparkiez",
-   "slug": "zparkiez"
+   "slug": "zparkiez",
+   "thin": true
   }
  ]
 }
