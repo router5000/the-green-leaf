@@ -1,0 +1,2013 @@
+{
+  "drafts": [
+    {
+      "slug": "badazz-cookies",
+      "stored_strain_type": "hybrid",
+      "draft": {
+        "short_description": "Badazz Cookies is a hybrid whose breeder and exact genetics we could not confirm, and the closest documented match is Seedsman's separately sold Badazz Cookies OG.",
+        "description": "Badazz Cookies is listed here as a hybrid, but its breeder and exact genetics are not well documented, so read the details on this page as reported rather than confirmed. The name overlaps with Badazz Cookies OG, a feminized seed variety sold by Seedsman, which is a separate product listing and may or may not be the same plant. SeedFinder quotes Seedsman describing Badazz Cookies OG as a 70% indica hybrid born from a triple cross of Badazz, OG Kush and Cookies Kush. SeedFinder's genealogy page lists the probable pedigree of Badazz Cookies OG as Badazz Kush and Cookies Kush. We could not find a breeder source that names Loud Seeds or confirms a Girl Scout Cookies cross for this name, so we do not state either. SeedFinder's copy of the Seedsman description reports a THC level of 15-20% for Badazz Cookies OG, with almost non-existent CBD. Leafly's Seedsman product page lists the same variety in a high THC band of 16 to 24% with low CBD. That seed-bank description says Badazz Cookies OG produces a not-too-devastating, very relaxing effect and brings happiness and a feeling of well-being. It also describes chocolate and spicy notes with lemon and gasoline touches and an intense taste that stays in the mouth for a long while, while Leafly's product page expects minty and spicy notes. The buds are described as particularly compact and resinous, and Seedsman advises controlling humidity during flowering to prevent mold. Leafly's product page says plants finish flowering in 9 to 11 weeks, with a high indoor yield potential of 450 to 600 g/m2. Seedsman says outdoor plants can reach 3 m and yield up to 899 g per plant, with harvest in early October under ideal conditions. These are seed-bank claims for that variety rather than grower-verified results, and they may not describe the flower sold under this name. If you shop for Badazz Cookies, ask for the breeder name and the lab results for the batch, because several similarly named products exist.",
+        "flavors": [
+          "chocolate",
+          "spicy",
+          "lemon",
+          "gasoline",
+          "diesel",
+          "mint"
+        ],
+        "aromas": [
+          "minty",
+          "spicy"
+        ],
+        "effects": [
+          {
+            "effect_name": "Happy",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Relaxed",
+            "effect_type": "positive",
+            "intensity": 3
+          }
+        ],
+        "genetics": [
+          {
+            "parent_strain_name": "Badazz Kush",
+            "parent_type": "mother"
+          },
+          {
+            "parent_strain_name": "Cookies Kush",
+            "parent_type": "father"
+          }
+        ],
+        "thc_reported": [
+          15,
+          24
+        ],
+        "claims": [
+          {
+            "sentence": "SeedFinder's genealogy page lists the probable pedigree of Badazz Cookies OG as Badazz Kush and Cookies Kush.",
+            "url": "https://seedfinder.eu/en/strain-info/badazz-cookies-og/seedsman/genealogy"
+          },
+          {
+            "sentence": "We could not find a breeder source that names Loud Seeds or confirms a Girl Scout Cookies cross for this name, so we do not state either.",
+            "url": "https://seedfinder.eu/en/strain-info/badazz-cookies-og/seedsman/genealogy"
+          },
+          {
+            "sentence": "The name overlaps with Badazz Cookies OG, a feminized seed variety sold by Seedsman, which is a separate product listing and may or may not be the same plant.",
+            "url": "https://seedfinder.eu/en/strain-info/badazz-cookies-og/seedsman"
+          },
+          {
+            "sentence": "SeedFinder quotes Seedsman describing Badazz Cookies OG as a 70% indica hybrid born from a triple cross of Badazz, OG Kush and Cookies Kush.",
+            "url": "https://seedfinder.eu/en/strain-info/badazz-cookies-og/seedsman"
+          },
+          {
+            "sentence": "SeedFinder's copy of the Seedsman description reports a THC level of 15-20% for Badazz Cookies OG, with almost non-existent CBD.",
+            "url": "https://seedfinder.eu/en/strain-info/badazz-cookies-og/seedsman"
+          },
+          {
+            "sentence": "That seed-bank description says Badazz Cookies OG produces a not-too-devastating, very relaxing effect and brings happiness and a feeling of well-being.",
+            "url": "https://seedfinder.eu/en/strain-info/badazz-cookies-og/seedsman"
+          },
+          {
+            "sentence": "It also describes chocolate and spicy notes with lemon and gasoline touches and an intense taste that stays in the mouth for a long while, while Leafly's product page expects minty and spicy notes.",
+            "url": "https://seedfinder.eu/en/strain-info/badazz-cookies-og/seedsman"
+          },
+          {
+            "sentence": "The buds are described as particularly compact and resinous, and Seedsman advises controlling humidity during flowering to prevent mold.",
+            "url": "https://seedfinder.eu/en/strain-info/badazz-cookies-og/seedsman"
+          },
+          {
+            "sentence": "Seedsman says outdoor plants can reach 3 m and yield up to 899 g per plant, with harvest in early October under ideal conditions.",
+            "url": "https://seedfinder.eu/en/strain-info/badazz-cookies-og/seedsman"
+          },
+          {
+            "sentence": "These are seed-bank claims for that variety rather than grower-verified results, and they may not describe the flower sold under this name.",
+            "url": "https://seedfinder.eu/en/strain-info/badazz-cookies-og/seedsman"
+          },
+          {
+            "sentence": "Leafly's Seedsman product page lists the same variety in a high THC band of 16 to 24% with low CBD.",
+            "url": "https://www.leafly.com/brands/seedsman/products/seedsman-badazz-cookies-og-seeds"
+          },
+          {
+            "sentence": "Leafly's product page says plants finish flowering in 9 to 11 weeks, with a high indoor yield potential of 450 to 600 g/m2.",
+            "url": "https://www.leafly.com/brands/seedsman/products/seedsman-badazz-cookies-og-seeds"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "field": "description",
+          "url": "https://seedfinder.eu/en/strain-info/badazz-cookies-og/seedsman",
+          "quote": "Badazz Cookies OG is born from a real champion’s triple cross: a Badazz, an OG Kush and the famous Cookies Kush.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "description",
+          "url": "https://www.leafly.com/brands/seedsman/products/seedsman-badazz-cookies-og-seeds",
+          "quote": "Badazz Cookies OG is a feminised seed that brings together Badazz x OG Kush x Cookies Kush.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "short_description",
+          "url": "https://seedfinder.eu/en/strain-info/badazz-cookies-og/seedsman/genealogy",
+          "quote": "Badazz Cookies OG (probably) »»» Badazz Kush x Cookies Kush",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://seedfinder.eu/en/strain-info/badazz-cookies-og/seedsman/genealogy",
+          "value": "Badazz Kush x Cookies Kush",
+          "quote": "Badazz Cookies OG (probably) »»» Badazz Kush x Cookies Kush",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://seedfinder.eu/en/strain-info/badazz-cookies-og/seedsman",
+          "value": "Badazz x OG Kush x Cookies Kush",
+          "quote": "Badazz Cookies OG is born from a real champion’s triple cross: a Badazz, an OG Kush and the famous Cookies Kush.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "thc",
+          "url": "https://seedfinder.eu/en/strain-info/badazz-cookies-og/seedsman",
+          "value": "15-20",
+          "quote": "Despite the high THC level of 15-20% and almost non-existent CBD",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "thc",
+          "url": "https://www.leafly.com/brands/seedsman/products/seedsman-badazz-cookies-og-seeds",
+          "value": "16-24",
+          "quote": "It tests in the high THC band (16–24%) with low CBD (below 1%).",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "flavors",
+          "url": "https://seedfinder.eu/en/strain-info/badazz-cookies-og/seedsman",
+          "quote": "with chocolate and spicy notes and lemon and gasoline touches",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.leafly.com/brands/seedsman/products/seedsman-badazz-cookies-og-seeds",
+          "quote": "Expect minty and spicy notes.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "effects",
+          "url": "https://seedfinder.eu/en/strain-info/badazz-cookies-og/seedsman",
+          "quote": "Badazz Cookies OG produces a not-too-devastating, very relaxing effect. It brings happiness and a feeling of well-being",
+          "retrieved_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "animal-cocktail",
+      "stored_strain_type": "hybrid",
+      "draft": {
+        "short_description": "Animal Cocktail is a hybrid of Animal Face and Garlic Cocktail with a pungent chemical, garlic and skunk profile and a reported creative, uplifting high.",
+        "description": "Leafly also lists it as a hybrid and reports 21% THC for Animal Cocktail. Animal Cocktail is a hybrid cannabis strain, and AllBud describes it as an evenly balanced hybrid, 50/50, created by crossing Animal Face and Garlic Cocktail. AllBud lists a reported THC range of 21 to 23% and CBD of 1%. The grower SKöRD credits Uprising Seed Co as the breeder of Animal Cocktail. Leafly's list of hot strains also credits Uprising Seed Co. for Animal Cocktail. Kind Green Buds, a strain guide, names Uprising Seed Co. as the breeder as well and gives an estimated indoor flowering time of 8 to 10 weeks, which is a grower-guide estimate rather than breeder data. According to Kind Green Buds, the Animal Face side brings OG-style gas, pine, skunk and dense resin, while the Garlic Cocktail side adds an entirely different aromatic dimension with garlic and funk. Leafly's top flavor tags for Animal Cocktail are chemical, berry and pungent. AllBud lists its flavors as herbal, nutty, skunky, spicy and sweet, and describes a spicy and peppery flavor with a lightly sweet skunky exhale. AllBud describes the aroma as chemical, earthy, nutty, pungent, skunky and spicy, with a super pungent chemical overtone accented by sweet and sour skunk and spicy black pepper. SKöRD's garden notes describe nostril-burning gas and peanut shell notes with garlic lingering on the back end and sweet dough to balance the savory funk. Leafly's lab-sourced terpene data lists limonene as the most abundant terpene, followed by caryophyllene and myrcene. Leafly reviewers most often report creative, uplifted and energetic effects, with dry eyes as the main negative, but only 5 reviewers had rated it, so that is a small sample. AllBud describes a high that starts in the head with a creeping build and a boost of happiness and giddy creativity, followed by a lightly tingly body high. AllBud says you can stay functional and chatty, with fits of giggles along the way. AllBud describes spade-shaped, bright neon green nugs with red-orange hairs and a frosty coating of golden-white trichomes. AllBud's rating is based on 27 votes, so details for this strain come from small samples and may vary by grower and batch. Given the potency reported by both sources, newer consumers may want to start with a small amount.",
+        "flavors": [
+          "chemical",
+          "berry",
+          "pungent",
+          "herbal",
+          "nutty",
+          "skunky",
+          "spicy",
+          "sweet",
+          "garlic gas",
+          "peanut oil",
+          "sweet dough"
+        ],
+        "aromas": [
+          "chemical",
+          "earthy",
+          "nutty",
+          "pungent",
+          "skunky",
+          "spicy",
+          "black pepper",
+          "gas",
+          "garlic"
+        ],
+        "colors": [
+          "bright neon green",
+          "red-orange hairs",
+          "golden-white trichomes"
+        ],
+        "effects": [
+          {
+            "effect_name": "Creative",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Uplifted",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Energetic",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Happy",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Euphoric",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Giggly",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Tingly",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Dry Eyes",
+            "effect_type": "negative",
+            "intensity": 3
+          }
+        ],
+        "terpenes": [
+          {
+            "terpene_name": "Limonene"
+          },
+          {
+            "terpene_name": "Caryophyllene"
+          },
+          {
+            "terpene_name": "Myrcene"
+          }
+        ],
+        "genetics": [
+          {
+            "parent_strain_name": "Animal Face",
+            "parent_type": "mother"
+          },
+          {
+            "parent_strain_name": "Garlic Cocktail",
+            "parent_type": "father"
+          }
+        ],
+        "thc_reported": [
+          21,
+          23
+        ],
+        "claims": [
+          {
+            "sentence": "Leafly also lists it as a hybrid and reports 21% THC for Animal Cocktail.",
+            "url": "https://www.leafly.com/strains/animal-cocktail"
+          },
+          {
+            "sentence": "Leafly's top flavor tags for Animal Cocktail are chemical, berry and pungent.",
+            "url": "https://www.leafly.com/strains/animal-cocktail"
+          },
+          {
+            "sentence": "Leafly's lab-sourced terpene data lists limonene as the most abundant terpene, followed by caryophyllene and myrcene.",
+            "url": "https://www.leafly.com/strains/animal-cocktail"
+          },
+          {
+            "sentence": "Leafly reviewers most often report creative, uplifted and energetic effects, with dry eyes as the main negative, but only 5 reviewers had rated it, so that is a small sample.",
+            "url": "https://www.leafly.com/strains/animal-cocktail"
+          },
+          {
+            "sentence": "Animal Cocktail is a hybrid cannabis strain, and AllBud describes it as an evenly balanced hybrid, 50/50, created by crossing Animal Face and Garlic Cocktail.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/animal-cocktail"
+          },
+          {
+            "sentence": "AllBud lists a reported THC range of 21 to 23% and CBD of 1%.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/animal-cocktail"
+          },
+          {
+            "sentence": "AllBud lists its flavors as herbal, nutty, skunky, spicy and sweet, and describes a spicy and peppery flavor with a lightly sweet skunky exhale.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/animal-cocktail"
+          },
+          {
+            "sentence": "AllBud describes the aroma as chemical, earthy, nutty, pungent, skunky and spicy, with a super pungent chemical overtone accented by sweet and sour skunk and spicy black pepper.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/animal-cocktail"
+          },
+          {
+            "sentence": "AllBud describes a high that starts in the head with a creeping build and a boost of happiness and giddy creativity, followed by a lightly tingly body high.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/animal-cocktail"
+          },
+          {
+            "sentence": "AllBud says you can stay functional and chatty, with fits of giggles along the way.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/animal-cocktail"
+          },
+          {
+            "sentence": "AllBud describes spade-shaped, bright neon green nugs with red-orange hairs and a frosty coating of golden-white trichomes.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/animal-cocktail"
+          },
+          {
+            "sentence": "AllBud's rating is based on 27 votes, so details for this strain come from small samples and may vary by grower and batch.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/animal-cocktail"
+          },
+          {
+            "sentence": "The grower SKöRD credits Uprising Seed Co as the breeder of Animal Cocktail.",
+            "url": "https://iskord.com/drops/"
+          },
+          {
+            "sentence": "SKöRD's garden notes describe nostril-burning gas and peanut shell notes with garlic lingering on the back end and sweet dough to balance the savory funk.",
+            "url": "https://iskord.com/drops/"
+          },
+          {
+            "sentence": "Leafly's list of hot strains also credits Uprising Seed Co. for Animal Cocktail.",
+            "url": "https://www.leafly.com/news/strains-products/hot-weed-strains-2026"
+          },
+          {
+            "sentence": "Kind Green Buds, a strain guide, names Uprising Seed Co. as the breeder as well and gives an estimated indoor flowering time of 8 to 10 weeks, which is a grower-guide estimate rather than breeder data.",
+            "url": "https://kindgreenbuds.com/marijuana-strains/animal-cocktail/"
+          },
+          {
+            "sentence": "According to Kind Green Buds, the Animal Face side brings OG-style gas, pine, skunk and dense resin, while the Garlic Cocktail side adds an entirely different aromatic dimension with garlic and funk.",
+            "url": "https://kindgreenbuds.com/marijuana-strains/animal-cocktail/"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "field": "description",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/animal-cocktail",
+          "quote": "Animal Cocktail is an evenly balanced hybrid strain (50% indica/50% sativa) created through crossing the iconic Animal Face X Garlic Cocktail strains.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "description",
+          "url": "https://www.leafly.com/strains/animal-cocktail",
+          "quote": "Animal Cocktail is a hybrid marijuana strain.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "description",
+          "url": "https://iskord.com/drops/",
+          "quote": "Bred by Uprising Seed Co",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "description",
+          "url": "https://kindgreenbuds.com/marijuana-strains/animal-cocktail/",
+          "quote": "Breeder: Uprising Seed Co.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/animal-cocktail",
+          "value": "Animal Face x Garlic Cocktail",
+          "quote": "created through crossing the iconic Animal Face X Garlic Cocktail strains",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://iskord.com/drops/",
+          "value": "Animal Face x Garlic Cocktail",
+          "quote": "Animal Face x Garlic Cocktail\\]Bred by Uprising Seed Co",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://kindgreenbuds.com/marijuana-strains/animal-cocktail/",
+          "value": "Animal Face x Garlic Cocktail",
+          "quote": "Genetics: Animal Face × Garlic Cocktail",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "thc",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/animal-cocktail",
+          "value": "21-23",
+          "quote": "THC: 21% - 23%, CBD: 1%",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "thc",
+          "url": "https://www.leafly.com/strains/animal-cocktail",
+          "value": "21",
+          "quote": "Hybrid THC 21% CBG 1%",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.leafly.com/strains/animal-cocktail",
+          "quote": "Top flavors Chemical Berry Pungent",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/animal-cocktail",
+          "quote": "Flavors Herbal, Nutty, Skunky, Spicy, Sweet",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "flavors",
+          "url": "https://iskord.com/drops/",
+          "quote": "Flavor : Garlic Gas, Peanut Oil, Sweet Dough",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/animal-cocktail",
+          "quote": "Chemical, Earthy, Nutty, Pungent, Skunky, Spicy",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "aromas",
+          "url": "https://iskord.com/drops/",
+          "quote": "overt, nostril-burning notes of gas and peanut shells",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "colors",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/animal-cocktail",
+          "quote": "spade-shaped bright neon green nugs with red-orange hairs and a coating of frosty, golden-white crystal trichomes",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "effects",
+          "url": "https://www.leafly.com/strains/animal-cocktail",
+          "quote": "Top effects Creative Energetic Uplifted",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "effects",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/animal-cocktail",
+          "quote": "It starts in the head with a creeping build, slowly sneaking into your brain with a boost of happiness and giddy creativity.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "terpenes",
+          "url": "https://www.leafly.com/strains/animal-cocktail",
+          "quote": "The most abundant terpene in Animal Cocktail is limonene, followed by caryophyllene and myrcene.",
+          "retrieved_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "cake-mix",
+      "stored_strain_type": "hybrid",
+      "draft": {
+        "short_description": "Cake Mix is a Seed Junky Genetics hybrid of Wedding Cake and London Pound Cake with sweet nutty cake, cherry and vanilla flavors and a lifted, talkative high.",
+        "description": "Leafly says Cake Mix is a hybrid made from a genetic cross between Wedding Cake and London Poundcake, and lists 24% THC. AllBud writes the pairing as Wedding Cake X London Pound Cake and calls Cake Mix an indica-dominant hybrid, 60/40, though its first effects are energetic. Leafly credits Seed Junky Genetics as the breeder, and Colorado Harvest Company, a dispensary, adds that it was popularized by Cookies. Colorado Harvest Company lists the cross as Wedding Cake x London Pound Cake #75 and reports a THC range of 24 to 27%. AllBud lists a reported THC level of 24 to 27% and a CBD level of 1 to 2%, so reported potency is consistently high. AllBud says each toke brings flavors of sweet nutty cake accented by fruity cherries and creamy citrus, and describes the aroma as very similar, although slightly sour and flowery at times. Leafly says it features flavors like vanilla, lemon and chestnut, and its top flavor tags are butter, vanilla and pepper. Colorado Harvest Company describes a buttery vanilla scent layered with pepper, lemon zest and sweet chestnut that is slightly sour and floral on the exhale. Leafly lists caryophyllene as the dominant terpene, followed by myrcene and linalool, and Colorado Harvest Company names the same three terpenes. Leafly customers say Cake Mix makes them feel tingly, happy and talkative, and less common negatives include headache and dizziness. AllBud calls the high lifted and well suited to a wake-and-bake. AllBud describes an immediate influx of cerebral energy that leaves you creative, focused and ready to go. AllBud says a sense of euphoria carries on as you move from activity to activity. AllBud describes long, fluffy, pepper-shaped forest green nugs with thin orange hairs and a coating of golden amber crystal trichomes. Leafly puts the average price at $35-$45. Cake Mix suits people who like dessert flavors and want a social, productive start to the day. Given the potency both sources report, newer consumers may want to start with a small amount.",
+        "flavors": [
+          "berry",
+          "cherry",
+          "fruity",
+          "nutty",
+          "sweet",
+          "vanilla",
+          "butter",
+          "lemon",
+          "chestnut",
+          "pepper"
+        ],
+        "aromas": [
+          "flowery",
+          "fruity",
+          "lemon",
+          "nutty",
+          "sour",
+          "vanilla",
+          "buttery",
+          "pepper"
+        ],
+        "colors": [
+          "forest green",
+          "thin orange hairs",
+          "golden amber trichomes"
+        ],
+        "effects": [
+          {
+            "effect_name": "Tingly",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Talkative",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Happy",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Euphoric",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Focused",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Uplifted",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Creative",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Headache",
+            "effect_type": "negative",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Dizzy",
+            "effect_type": "negative",
+            "intensity": 3
+          }
+        ],
+        "terpenes": [
+          {
+            "terpene_name": "Caryophyllene"
+          },
+          {
+            "terpene_name": "Myrcene"
+          },
+          {
+            "terpene_name": "Linalool"
+          }
+        ],
+        "genetics": [
+          {
+            "parent_strain_name": "Wedding Cake",
+            "parent_type": "mother"
+          },
+          {
+            "parent_strain_name": "London Pound Cake",
+            "parent_type": "father"
+          }
+        ],
+        "thc_reported": [
+          24,
+          27
+        ],
+        "claims": [
+          {
+            "sentence": "Leafly says Cake Mix is a hybrid made from a genetic cross between Wedding Cake and London Poundcake, and lists 24% THC.",
+            "url": "https://www.leafly.com/strains/cake-mix"
+          },
+          {
+            "sentence": "Leafly credits Seed Junky Genetics as the breeder, and Colorado Harvest Company, a dispensary, adds that it was popularized by Cookies.",
+            "url": "https://www.leafly.com/strains/cake-mix"
+          },
+          {
+            "sentence": "Leafly says it features flavors like vanilla, lemon and chestnut, and its top flavor tags are butter, vanilla and pepper.",
+            "url": "https://www.leafly.com/strains/cake-mix"
+          },
+          {
+            "sentence": "Leafly lists caryophyllene as the dominant terpene, followed by myrcene and linalool, and Colorado Harvest Company names the same three terpenes.",
+            "url": "https://www.leafly.com/strains/cake-mix"
+          },
+          {
+            "sentence": "Leafly customers say Cake Mix makes them feel tingly, happy and talkative, and less common negatives include headache and dizziness.",
+            "url": "https://www.leafly.com/strains/cake-mix"
+          },
+          {
+            "sentence": "Leafly puts the average price at $35-$45.",
+            "url": "https://www.leafly.com/strains/cake-mix"
+          },
+          {
+            "sentence": "Colorado Harvest Company lists the cross as Wedding Cake x London Pound Cake #75 and reports a THC range of 24 to 27%.",
+            "url": "https://coloradoharvestcompany.com/strains/cake-mix/"
+          },
+          {
+            "sentence": "Colorado Harvest Company describes a buttery vanilla scent layered with pepper, lemon zest and sweet chestnut that is slightly sour and floral on the exhale.",
+            "url": "https://coloradoharvestcompany.com/strains/cake-mix/"
+          },
+          {
+            "sentence": "AllBud writes the pairing as Wedding Cake X London Pound Cake and calls Cake Mix an indica-dominant hybrid, 60/40, though its first effects are energetic.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/cake-mix"
+          },
+          {
+            "sentence": "AllBud lists a reported THC level of 24 to 27% and a CBD level of 1 to 2%, so reported potency is consistently high.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/cake-mix"
+          },
+          {
+            "sentence": "AllBud says each toke brings flavors of sweet nutty cake accented by fruity cherries and creamy citrus, and describes the aroma as very similar, although slightly sour and flowery at times.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/cake-mix"
+          },
+          {
+            "sentence": "AllBud calls the high lifted and well suited to a wake-and-bake.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/cake-mix"
+          },
+          {
+            "sentence": "AllBud describes an immediate influx of cerebral energy that leaves you creative, focused and ready to go.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/cake-mix"
+          },
+          {
+            "sentence": "AllBud says a sense of euphoria carries on as you move from activity to activity.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/cake-mix"
+          },
+          {
+            "sentence": "AllBud describes long, fluffy, pepper-shaped forest green nugs with thin orange hairs and a coating of golden amber crystal trichomes.",
+            "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/cake-mix"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "field": "description",
+          "url": "https://www.leafly.com/strains/cake-mix",
+          "quote": "Cake Mix is a hybrid weed strain made from a genetic cross between Wedding Cake and London Poundcake.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "description",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/cake-mix",
+          "quote": "Cake Mix is a indica dominant hybrid strain (60% indica/40% sativa) created through a potent cross of the delicious Wedding Cake X London Pound Cake strains.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "description",
+          "url": "https://coloradoharvestcompany.com/strains/cake-mix/",
+          "quote": "Bred by Seed Junky Genetics and popularized by Cookies",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.leafly.com/strains/cake-mix",
+          "value": "Wedding Cake x London Pound Cake",
+          "quote": "Cake Mix is a hybrid weed strain made from a genetic cross between Wedding Cake and London Poundcake.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/cake-mix",
+          "value": "Wedding Cake x London Pound Cake",
+          "quote": "created through a potent cross of the delicious Wedding Cake X London Pound Cake strains",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://coloradoharvestcompany.com/strains/cake-mix/",
+          "value": "Wedding Cake x London Pound Cake",
+          "quote": "Wedding Cake x London Pound Cake #75",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "thc",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/cake-mix",
+          "value": "24-27",
+          "quote": "THC: 24% - 27%, CBD: 2%",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "thc",
+          "url": "https://coloradoharvestcompany.com/strains/cake-mix/",
+          "value": "24-27",
+          "quote": "this strain inherits high THC levels (24–27%)",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "thc",
+          "url": "https://www.leafly.com/strains/cake-mix",
+          "value": "24",
+          "quote": "Cake Mix is 24% THC",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.leafly.com/strains/cake-mix",
+          "quote": "Top flavors Butter Vanilla Pepper",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/cake-mix",
+          "quote": "Flavors Berry, Cherry, Fruity, Nutty, Sweet, Vanilla",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/cake-mix",
+          "quote": "Aromas Flowery, Fruity, Lemon, Nutty, Sour, Vanilla",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "aromas",
+          "url": "https://coloradoharvestcompany.com/strains/cake-mix/",
+          "quote": "Expect a buttery vanilla scent layered with pepper, lemon zest, and sweet chestnut.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "colors",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/cake-mix",
+          "quote": "long fluffy pepper-shaped forest green nugs with thin orange hairs and a coating of golden amber crystal trichomes",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "effects",
+          "url": "https://www.leafly.com/strains/cake-mix",
+          "quote": "Leafly customers tell us Cake Mix effects include feeling tingly, happy, and talkative.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "effects",
+          "url": "https://www.allbud.com/marijuana-strains/indica-dominant-hybrid/cake-mix",
+          "quote": "Effects Euphoria, Focus, Uplifting",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "terpenes",
+          "url": "https://www.leafly.com/strains/cake-mix",
+          "quote": "The most abundant terpene in Cake Mix is caryophyllene, followed by myrcene and linalool.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "terpenes",
+          "url": "https://coloradoharvestcompany.com/strains/cake-mix/",
+          "quote": "a terpene-rich profile dominated by caryophyllene, myrcene, and linalool",
+          "retrieved_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "moroccan-peaches",
+      "stored_strain_type": "hybrid",
+      "draft": {
+        "short_description": "Moroccan Peaches is a hybrid bred by Purple City Genetics with a peach, apricot and orange profile and a reported energetic, creative and focused high.",
+        "description": "Leafly says Moroccan Peaches is a hybrid weed strain bred by Purple City Genetics from a genetic cross of Barbara Bud x Lemon Tree x Skorange, and that it won second place in the Rosin category at the 2023 Emerald Cup for its intense peach terps and uplifting effects. The sources disagree on the exact pedigree: AllBud writes it as Spanish Barbara X Lemon Tree Skorange and calls it an evenly balanced hybrid, 50/50. SeedFinder's genealogy tree lists the probable pedigree as Lemon Tree and Barbara Bud first, with Skorange added after, which is a different arrangement of the same three lines. Because listings arrange the same genetics differently, read the genetics as reported rather than confirmed. Diesel Hemp, a hemp retailer, calls Purple City Genetics an Oakland, California breeder known for solventless hash plants. AllBud lists a reported 19 to 26% average THC level for Moroccan Peaches, which this page uses as its single consistent range. Leafly lists a reported 22% THC, which falls inside that range. Diesel Hemp notes that AllBud's header shows a lower figure than its own description, which is one reason to check the lab results on the package. Leafly's top flavors are peach, apricot and chemical, and its top reported effects are focused, creative and energetic. AllBud describes a sweet and sugary peach taste accented by spicy, cinnamon coated oranges. AllBud's aroma notes are layers of woody pine and heavy pungency, and it lists earthy, orange, peppery, pine, pungent, spicy and woody aromas. AllBud says the high arrives as soon as you exhale, rushing in with a soaring energy that leaves you feeling euphoric and motivated. AllBud adds that creativity flows and sociability rises, which suits getting artistic or chatting with friends. Leafly lists the effects as mostly energizing, and its reviewers also mention dry mouth and feeling anxious as less common negatives. AllBud describes fluffy, heart-shaped forest green nugs with dark leaves, golden undertones, super thin orange hairs and a frosty coating of chunky, sparkling golden-white trichomes. Because Purple City Genetics breeds for solventless extraction, Diesel Hemp says Moroccan Peaches is often found as live rosin, badder and live resin, and our hash types article explains how solventless concentrates differ. SeedFinder estimates a flowering time of around 60 days for the Purple City Genetics variety. A Moroccan Peaches cut from Purple City Genetics is the documented one, and with a name this widely used it is worth asking for the breeder on the label.",
+        "flavors": [
+          "peach",
+          "apricot",
+          "chemical",
+          "sweet",
+          "sugary",
+          "orange",
+          "cinnamon",
+          "spicy",
+          "citrus",
+          "creamy"
+        ],
+        "aromas": [
+          "earthy",
+          "orange",
+          "peppery",
+          "pine",
+          "pungent",
+          "spicy",
+          "woody"
+        ],
+        "colors": [
+          "forest green",
+          "golden undertones",
+          "thin orange hairs",
+          "golden-white trichomes"
+        ],
+        "effects": [
+          {
+            "effect_name": "Focused",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Creative",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Energetic",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Euphoric",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Happy",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Motivated",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Sociable",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Dry Mouth",
+            "effect_type": "negative",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Anxious",
+            "effect_type": "negative",
+            "intensity": 3
+          }
+        ],
+        "genetics": [
+          {
+            "parent_strain_name": "Barbara Bud",
+            "parent_type": "mother"
+          },
+          {
+            "parent_strain_name": "Lemon Tree",
+            "parent_type": "father"
+          },
+          {
+            "parent_strain_name": "Skorange",
+            "parent_type": "father"
+          }
+        ],
+        "thc_reported": [
+          19,
+          26
+        ],
+        "claims": [
+          {
+            "sentence": "SeedFinder's genealogy tree lists the probable pedigree as Lemon Tree and Barbara Bud first, with Skorange added after, which is a different arrangement of the same three lines.",
+            "url": "https://seedfinder.eu/en/strain-info/moroccan-peaches/purple-city-genetics/genealogy"
+          },
+          {
+            "sentence": "Leafly says Moroccan Peaches is a hybrid weed strain bred by Purple City Genetics from a genetic cross of Barbara Bud x Lemon Tree x Skorange, and that it won second place in the Rosin category at the 2023 Emerald Cup for its intense peach terps and uplifting effects.",
+            "url": "https://www.leafly.com/strains/moroccan-peaches"
+          },
+          {
+            "sentence": "Leafly lists a reported 22% THC, which falls inside that range.",
+            "url": "https://www.leafly.com/strains/moroccan-peaches"
+          },
+          {
+            "sentence": "Leafly's top flavors are peach, apricot and chemical, and its top reported effects are focused, creative and energetic.",
+            "url": "https://www.leafly.com/strains/moroccan-peaches"
+          },
+          {
+            "sentence": "Leafly lists the effects as mostly energizing, and its reviewers also mention dry mouth and feeling anxious as less common negatives.",
+            "url": "https://www.leafly.com/strains/moroccan-peaches"
+          },
+          {
+            "sentence": "The sources disagree on the exact pedigree: AllBud writes it as Spanish Barbara X Lemon Tree Skorange and calls it an evenly balanced hybrid, 50/50.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/moroccan-peaches"
+          },
+          {
+            "sentence": "AllBud lists a reported 19 to 26% average THC level for Moroccan Peaches, which this page uses as its single consistent range.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/moroccan-peaches"
+          },
+          {
+            "sentence": "AllBud describes a sweet and sugary peach taste accented by spicy, cinnamon coated oranges.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/moroccan-peaches"
+          },
+          {
+            "sentence": "AllBud's aroma notes are layers of woody pine and heavy pungency, and it lists earthy, orange, peppery, pine, pungent, spicy and woody aromas.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/moroccan-peaches"
+          },
+          {
+            "sentence": "AllBud says the high arrives as soon as you exhale, rushing in with a soaring energy that leaves you feeling euphoric and motivated.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/moroccan-peaches"
+          },
+          {
+            "sentence": "AllBud adds that creativity flows and sociability rises, which suits getting artistic or chatting with friends.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/moroccan-peaches"
+          },
+          {
+            "sentence": "AllBud describes fluffy, heart-shaped forest green nugs with dark leaves, golden undertones, super thin orange hairs and a frosty coating of chunky, sparkling golden-white trichomes.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/moroccan-peaches"
+          },
+          {
+            "sentence": "SeedFinder estimates a flowering time of around 60 days for the Purple City Genetics variety.",
+            "url": "https://seedfinder.eu/en/strain-info/moroccan-peaches/purple-city-genetics"
+          },
+          {
+            "sentence": "Diesel Hemp, a hemp retailer, calls Purple City Genetics an Oakland, California breeder known for solventless hash plants.",
+            "url": "https://dieselhemp.com/blogs/encyclopedia/moroccan-peaches-strain"
+          },
+          {
+            "sentence": "Diesel Hemp notes that AllBud's header shows a lower figure than its own description, which is one reason to check the lab results on the package.",
+            "url": "https://dieselhemp.com/blogs/encyclopedia/moroccan-peaches-strain"
+          },
+          {
+            "sentence": "Because Purple City Genetics breeds for solventless extraction, Diesel Hemp says Moroccan Peaches is often found as live rosin, badder and live resin, and our hash types article explains how solventless concentrates differ.",
+            "url": "https://dieselhemp.com/blogs/encyclopedia/moroccan-peaches-strain"
+          },
+          {
+            "sentence": "A Moroccan Peaches cut from Purple City Genetics is the documented one, and with a name this widely used it is worth asking for the breeder on the label.",
+            "url": "https://dieselhemp.com/blogs/encyclopedia/moroccan-peaches-strain"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "field": "description",
+          "url": "https://www.leafly.com/strains/moroccan-peaches",
+          "quote": "Moroccan Peaches is a hybrid weed strain bred by Purple City Genetics from a genetic cross of Barbara Bud x Lemon Tree x Skorange. It won second place in the Rosin category at the 2023 Emerald Cup for its intense peach terps and uplifting effects.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "description",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/moroccan-peaches",
+          "quote": "created through crossing the delicious Spanish Barbara X Lemon Tree Skorange strains",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.leafly.com/strains/moroccan-peaches",
+          "value": "Barbara Bud x Lemon Tree x Skorange",
+          "quote": "bred by Purple City Genetics from a genetic cross of Barbara Bud x Lemon Tree x Skorange",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://seedfinder.eu/en/strain-info/moroccan-peaches/purple-city-genetics",
+          "value": "(Lemon Tree x Barbara Bud) x Skorange",
+          "quote": "Moroccan Peaches (probably) »»» (Lemon Tree x Barbara Bud) x Skorange",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/moroccan-peaches",
+          "value": "Spanish Barbara x Lemon Tree Skorange",
+          "quote": "created through crossing the delicious Spanish Barbara X Lemon Tree Skorange strains",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "thc",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/moroccan-peaches",
+          "value": "19-26",
+          "quote": "its super high 19-26% average THC level",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "thc",
+          "url": "https://www.leafly.com/strains/moroccan-peaches",
+          "value": "22",
+          "quote": "Hybrid THC 22% CBD —",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.leafly.com/strains/moroccan-peaches",
+          "quote": "Top flavors Peach Apricot Chemical",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/moroccan-peaches",
+          "quote": "Flavors Citrus, Creamy, Fruity, Orange, Peach, Spicy, Sweet, Tree Fruit",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/moroccan-peaches",
+          "quote": "Aromas Earthy, Orange, Peppery, Pine, Pungent, Spicy, Woody",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "colors",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/moroccan-peaches",
+          "quote": "This bud has fluffy, heart-shaped forest green nugs with dark leaves, golden undertones, super thin orange hairs and a frosty coating of chunky, sparkling golden-white crystal trichomes.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "effects",
+          "url": "https://www.leafly.com/strains/moroccan-peaches",
+          "quote": "Top effects Focused Creative Energetic",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "effects",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/moroccan-peaches",
+          "quote": "Effects Calming, Creative, Euphoria, Happy, Motivation, Sociable, Uplifting",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://seedfinder.eu/en/strain-info/moroccan-peaches/purple-city-genetics/genealogy",
+          "value": "(Lemon Tree x Barbara Bud) x Skorange",
+          "quote": "Moroccan Peaches (probably) »»» (Lemon Tree x Barbara Bud) x Skorange",
+          "retrieved_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "blueberry-caviar",
+      "stored_strain_type": "hybrid",
+      "draft": {
+        "short_description": "Blueberry Caviar is a hybrid from Ridgeline Farms in Humboldt County, reported to descend from Grape Gas and Lantz, with a loud, dank blueberry aroma.",
+        "description": "Blueberry Caviar is a hybrid, and Leafly lists Ridgeline Farms' Blueberry Caviar among its 12 hot strains to watch in 2025, describing it as a cross using the formula of Green Lantern x Ridgeline Runtz with Compound Genetics' Grape Gas, which is Grape Pie x Jet Fuel Gelato. Respect My Region, citing the farm's own strains page, describes Blueberry Caviar as a selected phenotype of Grape Gas x Lantz released through the Cookies Caviar Collection, and says it won Golden Bears at the California Cannabis Awards in 2025 and 2026. Leafly describes big, purple buds with a very loud, dank blueberry smell, and Ridgeline's Jason Gellman told Leafly the smell is so insane the buds almost seem fake, like a dessert. Fat Nugs Magazine's reviewer found an aroma that starts with a rich, fruity punch of blueberries and deepens into a dank, gassy note with a slight earthiness. The same reviewer describes a flavor centered on blueberry with a hint of dankness and a whisper of pine and earthiness, which was less intense than the aroma of the ground flower. Fat Nugs Magazine describes deep, multi-hued buds with pops of blue, dark purple and green, covered in a white trichome coating. That reviewer calls Blueberry Caviar a creeping strain with a high in equal parts body and mind, spacey and wandering without being sedating, and found it suited to daytime rather than the couch. Respect My Region says Weedmaps reviewers describe an uplifting, clear-headed opening followed by comfortable physical relaxation, based on a small pool of reviews. Respect My Region says Cookies listings name myrcene, caryophyllene and limonene without amounts, so they read as a general profile rather than a lab panel. Fat Nugs Magazine says Ridgeline Farms is owned by Jason Gellman and grows both sun-grown flower in the ground and flower under mixed light. Respect My Region also reports a purpler sibling selection from the same cross called Blackberry Caviar, and notes a second selection under the same name circulates in seed form, so confirm the breeder on the label. Leafly does not have a strain page for Blueberry Caviar, so there is no Leafly ratings pool or terpene panel to cite. No lab-reported THC figure for Blueberry Caviar could be verified in the sources we checked, so none is stated here, and the lab results on the package are the number that counts.",
+        "flavors": [
+          "blueberry",
+          "dank",
+          "gas",
+          "pine",
+          "earthy",
+          "sweet berry"
+        ],
+        "aromas": [
+          "blueberry",
+          "dank",
+          "gas",
+          "earthy"
+        ],
+        "colors": [
+          "purple",
+          "deep blue",
+          "dark purple",
+          "green",
+          "white trichomes"
+        ],
+        "effects": [
+          {
+            "effect_name": "Uplifted",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Relaxed",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Creative",
+            "effect_type": "positive",
+            "intensity": 3
+          }
+        ],
+        "genetics": [
+          {
+            "parent_strain_name": "Grape Gas",
+            "parent_type": "mother"
+          },
+          {
+            "parent_strain_name": "Lantz",
+            "parent_type": "father"
+          }
+        ],
+        "claims": [
+          {
+            "sentence": "Blueberry Caviar is a hybrid, and Leafly lists Ridgeline Farms' Blueberry Caviar among its 12 hot strains to watch in 2025, describing it as a cross using the formula of Green Lantern x Ridgeline Runtz with Compound Genetics' Grape Gas, which is Grape Pie x Jet Fuel Gelato.",
+            "url": "https://www.leafly.com/news/strains-products/blueberry-weed-strain-trend"
+          },
+          {
+            "sentence": "Leafly describes big, purple buds with a very loud, dank blueberry smell, and Ridgeline's Jason Gellman told Leafly the smell is so insane the buds almost seem fake, like a dessert.",
+            "url": "https://www.leafly.com/news/strains-products/blueberry-weed-strain-trend"
+          },
+          {
+            "sentence": "Respect My Region, citing the farm's own strains page, describes Blueberry Caviar as a selected phenotype of Grape Gas x Lantz released through the Cookies Caviar Collection, and says it won Golden Bears at the California Cannabis Awards in 2025 and 2026.",
+            "url": "https://respectmyregion.com/blueberry-caviar-strain/"
+          },
+          {
+            "sentence": "Respect My Region says Weedmaps reviewers describe an uplifting, clear-headed opening followed by comfortable physical relaxation, based on a small pool of reviews.",
+            "url": "https://respectmyregion.com/blueberry-caviar-strain/"
+          },
+          {
+            "sentence": "Respect My Region says Cookies listings name myrcene, caryophyllene and limonene without amounts, so they read as a general profile rather than a lab panel.",
+            "url": "https://respectmyregion.com/blueberry-caviar-strain/"
+          },
+          {
+            "sentence": "Respect My Region also reports a purpler sibling selection from the same cross called Blackberry Caviar, and notes a second selection under the same name circulates in seed form, so confirm the breeder on the label.",
+            "url": "https://respectmyregion.com/blueberry-caviar-strain/"
+          },
+          {
+            "sentence": "Leafly does not have a strain page for Blueberry Caviar, so there is no Leafly ratings pool or terpene panel to cite.",
+            "url": "https://respectmyregion.com/blueberry-caviar-strain/"
+          },
+          {
+            "sentence": "Fat Nugs Magazine's reviewer found an aroma that starts with a rich, fruity punch of blueberries and deepens into a dank, gassy note with a slight earthiness.",
+            "url": "https://www.fatnugsmag.com/strain-review-blueberry-caviar/"
+          },
+          {
+            "sentence": "The same reviewer describes a flavor centered on blueberry with a hint of dankness and a whisper of pine and earthiness, which was less intense than the aroma of the ground flower.",
+            "url": "https://www.fatnugsmag.com/strain-review-blueberry-caviar/"
+          },
+          {
+            "sentence": "Fat Nugs Magazine describes deep, multi-hued buds with pops of blue, dark purple and green, covered in a white trichome coating.",
+            "url": "https://www.fatnugsmag.com/strain-review-blueberry-caviar/"
+          },
+          {
+            "sentence": "That reviewer calls Blueberry Caviar a creeping strain with a high in equal parts body and mind, spacey and wandering without being sedating, and found it suited to daytime rather than the couch.",
+            "url": "https://www.fatnugsmag.com/strain-review-blueberry-caviar/"
+          },
+          {
+            "sentence": "Fat Nugs Magazine says Ridgeline Farms is owned by Jason Gellman and grows both sun-grown flower in the ground and flower under mixed light.",
+            "url": "https://www.fatnugsmag.com/strain-review-blueberry-caviar/"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "field": "description",
+          "url": "https://www.leafly.com/news/strains-products/blueberry-weed-strain-trend",
+          "quote": "One of our 12 hot strains to watch in 2025.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "description",
+          "url": "https://respectmyregion.com/blueberry-caviar-strain/",
+          "quote": "released through the Cookies Caviar Collection, a selected phenotype of Grape Gas x Lantz, per the farm’s own strains page",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "description",
+          "url": "https://www.fatnugsmag.com/strain-review-blueberry-caviar/",
+          "quote": "Ridgeline Farms is owned by Jason Gellman and is located in Humtold County",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.leafly.com/news/strains-products/blueberry-weed-strain-trend",
+          "value": "Grape Gas x Lantz",
+          "quote": "crossing the formula of (Green Lantern x Ridgeline Runtz) with the super popular Compound Genetics strain Grape Gas (Grape Pie x Jet Fuel Gelato)",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://respectmyregion.com/blueberry-caviar-strain/",
+          "value": "Grape Gas x Lantz",
+          "quote": "a selected phenotype of Grape Gas x Lantz",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.fatnugsmag.com/strain-review-blueberry-caviar/",
+          "quote": "The flavor centered on the blueberry notes with a hint of dankness",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.fatnugsmag.com/strain-review-blueberry-caviar/",
+          "quote": "The aroma of this strain starts with a rich, fruity punch of blueberries.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.leafly.com/news/strains-products/blueberry-weed-strain-trend",
+          "quote": "Blueberry Caviar has an abnormally loud, dank blueberry smell.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "colors",
+          "url": "https://www.fatnugsmag.com/strain-review-blueberry-caviar/",
+          "quote": "They’re deep and multi-hued, with pops of deep blue, dark purple, and rich shades of green",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "effects",
+          "url": "https://www.fatnugsmag.com/strain-review-blueberry-caviar/",
+          "quote": "It’s a high in equal parts body and mind.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "effects",
+          "url": "https://respectmyregion.com/blueberry-caviar-strain/",
+          "quote": "uplifting, clear-headed opening with room for conversation, followed by comfortable physical relaxation",
+          "retrieved_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "e85",
+      "stored_strain_type": "hybrid",
+      "draft": {
+        "short_description": "E85 is a rare, high-potency Grandiflora Genetics hybrid with sweet apricot, creamy vanilla and citrus flavors and a happy, relaxed high.",
+        "description": "Leafly says E85 is a hybrid weed strain made from a genetic cross between Wedding Cake x Project 4516, bred by Grandiflora Genetics, and lists a reported 30% THC. Native Sun Cannabis, a dispensary, also lists Grandiflora Genetics as the breeder and Wedding Cake and Project 4516 as the lineage. AllBud gives a different pedigree, Super Lemon Cherry Gelato and Runtz, and says E85 is also known as E-85, so the sources disagree and the exact cross may be unconfirmed. Leafly calls it a limited edition offering from Grandiflora Genetics, a brand that specializes in exotic and rare genetics. AllBud calls E85 an evenly balanced hybrid and lists a reported THC range of 28% - 29%. Reported potency varies by batch, so check the lab results on the package, since the Leafly and AllBud figures are not batch results. Leafly says E85 has a fruity and dessert-like aroma and taste, with flavors like sweet, fruity and citrus, and its top flavor tags are apricot, honey and citrus. AllBud describes a blend of sweet fruity apricots, creamy vanilla and sugary citrus candies, and an aroma that is a fruity bouquet of sweet apricots, citrusy lemons and sugary, creamy vanilla cookies. Native Sun Cannabis describes a pungent aroma with upfront notes of candied fruit and strong, tangy fuel overtones, plus earthy, sweet cake and dessert notes and hints of cookies and sweet, gassy fruit in the flavor. Leafly says its dominant terpene is unknown, while Native Sun Cannabis lists caryophyllene, humulene and limonene for the cut it sells. Leafly customers say its effects include happy, relaxed and euphoric, and its top reported effects are relaxed, euphoric and tingly. Leafly reviewers list dry mouth and feeling anxious or paranoid as less common negatives. AllBud says the high begins slowly, settling into the body with a subtle tingle. According to AllBud, that tingle turns buzzy and heavy and can lock you to the couch. AllBud adds that the tingle works into the mind, leaving pure heady bliss. AllBud describes dense and rounded olive green nugs with thin red-orange hairs, dark leaves and a frosty coating of tiny, amber-tinted white trichomes. Grandiflora Genetics has not published grow data that we could find, and E85 is a limited, rare cut, so growing details are not covered here. Given the potency both sources report, E85 is best saved for experienced consumers with a free evening, and the label should show which breeder's cut you are buying.",
+        "aka": [
+          "E-85"
+        ],
+        "flavors": [
+          "apricot",
+          "honey",
+          "citrus",
+          "sweet",
+          "fruity",
+          "creamy",
+          "vanilla",
+          "candied fruit",
+          "fuel",
+          "cookies"
+        ],
+        "aromas": [
+          "apricot",
+          "citrus",
+          "creamy",
+          "earthy",
+          "lemon",
+          "sour",
+          "vanilla",
+          "fuel",
+          "dessert"
+        ],
+        "colors": [
+          "olive green",
+          "red-orange hairs",
+          "amber-tinted white trichomes"
+        ],
+        "effects": [
+          {
+            "effect_name": "Relaxed",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Euphoric",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Tingly",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Happy",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Uplifted",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Body High",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Dry Mouth",
+            "effect_type": "negative",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Anxious",
+            "effect_type": "negative",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Paranoid",
+            "effect_type": "negative",
+            "intensity": 3
+          }
+        ],
+        "terpenes": [
+          {
+            "terpene_name": "Caryophyllene"
+          },
+          {
+            "terpene_name": "Humulene"
+          },
+          {
+            "terpene_name": "Limonene"
+          }
+        ],
+        "genetics": [
+          {
+            "parent_strain_name": "Wedding Cake",
+            "parent_type": "mother"
+          },
+          {
+            "parent_strain_name": "Project 4516",
+            "parent_type": "father"
+          }
+        ],
+        "thc_reported": [
+          28,
+          30
+        ],
+        "claims": [
+          {
+            "sentence": "Native Sun Cannabis, a dispensary, also lists Grandiflora Genetics as the breeder and Wedding Cake and Project 4516 as the lineage.",
+            "url": "https://www.nativesuncannabis.com/blog/our-strains/e85/"
+          },
+          {
+            "sentence": "Native Sun Cannabis describes a pungent aroma with upfront notes of candied fruit and strong, tangy fuel overtones, plus earthy, sweet cake and dessert notes and hints of cookies and sweet, gassy fruit in the flavor.",
+            "url": "https://www.nativesuncannabis.com/blog/our-strains/e85/"
+          },
+          {
+            "sentence": "Leafly says E85 is a hybrid weed strain made from a genetic cross between Wedding Cake x Project 4516, bred by Grandiflora Genetics, and lists a reported 30% THC.",
+            "url": "https://www.leafly.com/strains/e85"
+          },
+          {
+            "sentence": "Leafly calls it a limited edition offering from Grandiflora Genetics, a brand that specializes in exotic and rare genetics.",
+            "url": "https://www.leafly.com/strains/e85"
+          },
+          {
+            "sentence": "Leafly says E85 has a fruity and dessert-like aroma and taste, with flavors like sweet, fruity and citrus, and its top flavor tags are apricot, honey and citrus.",
+            "url": "https://www.leafly.com/strains/e85"
+          },
+          {
+            "sentence": "Leafly says its dominant terpene is unknown, while Native Sun Cannabis lists caryophyllene, humulene and limonene for the cut it sells.",
+            "url": "https://www.leafly.com/strains/e85"
+          },
+          {
+            "sentence": "Leafly customers say its effects include happy, relaxed and euphoric, and its top reported effects are relaxed, euphoric and tingly.",
+            "url": "https://www.leafly.com/strains/e85"
+          },
+          {
+            "sentence": "Leafly reviewers list dry mouth and feeling anxious or paranoid as less common negatives.",
+            "url": "https://www.leafly.com/strains/e85"
+          },
+          {
+            "sentence": "AllBud gives a different pedigree, Super Lemon Cherry Gelato and Runtz, and says E85 is also known as E-85, so the sources disagree and the exact cross may be unconfirmed.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/e85"
+          },
+          {
+            "sentence": "AllBud calls E85 an evenly balanced hybrid and lists a reported THC range of 28% - 29%.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/e85"
+          },
+          {
+            "sentence": "AllBud describes a blend of sweet fruity apricots, creamy vanilla and sugary citrus candies, and an aroma that is a fruity bouquet of sweet apricots, citrusy lemons and sugary, creamy vanilla cookies.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/e85"
+          },
+          {
+            "sentence": "AllBud says the high begins slowly, settling into the body with a subtle tingle.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/e85"
+          },
+          {
+            "sentence": "According to AllBud, that tingle turns buzzy and heavy and can lock you to the couch.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/e85"
+          },
+          {
+            "sentence": "AllBud adds that the tingle works into the mind, leaving pure heady bliss.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/e85"
+          },
+          {
+            "sentence": "AllBud describes dense and rounded olive green nugs with thin red-orange hairs, dark leaves and a frosty coating of tiny, amber-tinted white trichomes.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/e85"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "field": "description",
+          "url": "https://www.leafly.com/strains/e85",
+          "quote": "E85 is a hybrid weed strain made from a genetic cross between Wedding Cake x Project 4516.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "description",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/e85",
+          "quote": "created through crossing the potent Super Lemon Cherry Gelato X Runtz strains",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "description",
+          "url": "https://www.nativesuncannabis.com/blog/our-strains/e85/",
+          "quote": "E85 from Grandiflora Genetics is a hybrid cultivar made up of Wedding Cake X Project 4516",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "aka",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/e85",
+          "value": "E-85",
+          "quote": "E85, also known as “E-85,”",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.leafly.com/strains/e85",
+          "value": "Wedding Cake x Project 4516",
+          "quote": "E85 is a hybrid weed strain made from a genetic cross between Wedding Cake x Project 4516.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.nativesuncannabis.com/blog/our-strains/e85/",
+          "value": "Wedding Cake x Project 4516",
+          "quote": "Lineage: Wedding Cake X Project 4516",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "thc",
+          "url": "https://www.leafly.com/strains/e85",
+          "value": "30",
+          "quote": "E85 is 30% THC",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "thc",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/e85",
+          "value": "28-29",
+          "quote": "THC: 28% - 29%",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.leafly.com/strains/e85",
+          "quote": "Top flavors Apricot Honey Citrus",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/e85",
+          "quote": "Flavors Citrus, Creamy, Fruity, Nutty, Sour, Sweet, Vanilla",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/e85",
+          "quote": "Aromas Apricot, Citrus, Creamy, Earthy, Lemon, Sour, Vanilla",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.nativesuncannabis.com/blog/our-strains/e85/",
+          "quote": "pungent aroma with upfront notes of candied fruit and strong, tangy fuel overtones",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "colors",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/e85",
+          "quote": "dense and rounded olive green nugs with thin, red-orange hairs, dark leaves and a frosty coating of tiny, amber-tinted white crystal trichomes",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "effects",
+          "url": "https://www.leafly.com/strains/e85",
+          "quote": "Top effects Relaxed Euphoric Tingly",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "effects",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/e85",
+          "quote": "Effects Body High, Euphoria, Happy, Relaxing, Tingly, Uplifting",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "terpenes",
+          "url": "https://www.nativesuncannabis.com/blog/our-strains/e85/",
+          "quote": "Terpenes Caryophyllene Humulene Limonene",
+          "retrieved_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "z-cube",
+      "stored_strain_type": "hybrid",
+      "draft": {
+        "short_description": "Z Cube is a Dying Breed Seeds hybrid, described as Zkittlez backcrossed to Zkittlez, with a mint, butter, lemon and berry flavor and a reported calm, happy high.",
+        "description": "Z Cube, also written ZCube, is a hybrid that SeedFinder lists under the breeder Dying Breed Seeds, whose description calls it a hybrid creation of Zkittles backcrossed to Zkittles again, hence the name Z Cubed, with a flowering time of 45-53 days. SeedFinder's genealogy page lists the probable pedigree as a Zkittles and OG Eddy cross that was then backcrossed to Zkittles. Leafly describes Z Cube as a hybrid weed strain crossing Zkittlez and a type of OG Kush, and lists a reported 15% THC. AllBud calls Z Cube an evenly balanced hybrid, 50/50, that it writes is either a descendant or sister of Zkittlez crossed with OZ Kush. AllBud lists a reported THC range of 25 to 32%, so reported potency differs a lot between sources and the lab results for your batch matter more than either figure. The official Spannabis Champions Cup 2018 winners list shows a Z Cube entry from The Backyard in first place in one of its flower categories. SeedFinder also lists a first place at the 2020 Spannabis Cannabis Champions Cup for Chudda Brothers' Z Cube, and both placings are credited to the growers who entered it rather than to the breeder. The breeder description on SeedFinder lists caryophyllene, humulene, linalool, myrcene and alpha-pinene as terpenes and describes a stoney but not too couchlocky, more cerebral high with full-spectrum fruit tones, an earthy spiciness and OG diesel hues. Leafly's lab-sourced data lists caryophyllene as the most abundant terpene, followed by humulene and limonene. Leafly's top flavors are mint, butter and lemon, and its top reported effects are sleepy, happy and relaxed, with dry eyes and dry mouth among the common negatives. AllBud describes a super sweet and fruity berry flavor with hints of fresh rose and earth on the exhale, and an aroma with a sour grapefruit and spicy herbal effect. AllBud describes an uplifting start that settles into a calm, tranquil feeling from head to toe. AllBud describes dense, spade-shaped, minty green nugs with amber hairs and a coating of tiny milky white trichomes. Effects vary by cut and batch, so start with a small amount.",
+        "aka": [
+          "ZCube"
+        ],
+        "flavors": [
+          "mint",
+          "butter",
+          "lemon",
+          "berry",
+          "fruity",
+          "grape",
+          "rose",
+          "sweet",
+          "sour",
+          "earthy"
+        ],
+        "aromas": [
+          "citrus",
+          "diesel",
+          "flowery",
+          "grapefruit",
+          "herbal",
+          "spicy",
+          "sweet"
+        ],
+        "colors": [
+          "minty green",
+          "amber hairs",
+          "milky white trichomes"
+        ],
+        "effects": [
+          {
+            "effect_name": "Sleepy",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Happy",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Relaxed",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Uplifted",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Calming",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Dry Eyes",
+            "effect_type": "negative",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Dry Mouth",
+            "effect_type": "negative",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Dizzy",
+            "effect_type": "negative",
+            "intensity": 3
+          }
+        ],
+        "terpenes": [
+          {
+            "terpene_name": "Caryophyllene"
+          },
+          {
+            "terpene_name": "Humulene"
+          },
+          {
+            "terpene_name": "Limonene"
+          },
+          {
+            "terpene_name": "Linalool"
+          },
+          {
+            "terpene_name": "Myrcene"
+          },
+          {
+            "terpene_name": "Alpha-Pinene"
+          }
+        ],
+        "genetics": [
+          {
+            "parent_strain_name": "Zkittlez",
+            "parent_type": "mother"
+          },
+          {
+            "parent_strain_name": "OG Eddy",
+            "parent_type": "father"
+          }
+        ],
+        "thc_reported": [
+          15,
+          32
+        ],
+        "claims": [
+          {
+            "sentence": "The official Spannabis Champions Cup 2018 winners list shows a Z Cube entry from The Backyard in first place in one of its flower categories.",
+            "url": "https://cannabischampionscup.com/scc/winners-2018-bcn/?lang=en"
+          },
+          {
+            "sentence": "AllBud calls Z Cube an evenly balanced hybrid, 50/50, that it writes is either a descendant or sister of Zkittlez crossed with OZ Kush.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/z-cube"
+          },
+          {
+            "sentence": "AllBud lists a reported THC range of 25 to 32%, so reported potency differs a lot between sources and the lab results for your batch matter more than either figure.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/z-cube"
+          },
+          {
+            "sentence": "AllBud describes a super sweet and fruity berry flavor with hints of fresh rose and earth on the exhale, and an aroma with a sour grapefruit and spicy herbal effect.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/z-cube"
+          },
+          {
+            "sentence": "AllBud describes an uplifting start that settles into a calm, tranquil feeling from head to toe.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/z-cube"
+          },
+          {
+            "sentence": "AllBud describes dense, spade-shaped, minty green nugs with amber hairs and a coating of tiny milky white trichomes.",
+            "url": "https://www.allbud.com/marijuana-strains/hybrid/z-cube"
+          },
+          {
+            "sentence": "Leafly describes Z Cube as a hybrid weed strain crossing Zkittlez and a type of OG Kush, and lists a reported 15% THC.",
+            "url": "https://www.leafly.com/strains/z-cube"
+          },
+          {
+            "sentence": "Leafly's lab-sourced data lists caryophyllene as the most abundant terpene, followed by humulene and limonene.",
+            "url": "https://www.leafly.com/strains/z-cube"
+          },
+          {
+            "sentence": "Leafly's top flavors are mint, butter and lemon, and its top reported effects are sleepy, happy and relaxed, with dry eyes and dry mouth among the common negatives.",
+            "url": "https://www.leafly.com/strains/z-cube"
+          },
+          {
+            "sentence": "Z Cube, also written ZCube, is a hybrid that SeedFinder lists under the breeder Dying Breed Seeds, whose description calls it a hybrid creation of Zkittles backcrossed to Zkittles again, hence the name Z Cubed, with a flowering time of 45-53 days.",
+            "url": "https://seedfinder.eu/en/strain-info/z-cube/dying-breed-seeds"
+          },
+          {
+            "sentence": "SeedFinder also lists a first place at the 2020 Spannabis Cannabis Champions Cup for Chudda Brothers' Z Cube, and both placings are credited to the growers who entered it rather than to the breeder.",
+            "url": "https://seedfinder.eu/en/strain-info/z-cube/dying-breed-seeds"
+          },
+          {
+            "sentence": "The breeder description on SeedFinder lists caryophyllene, humulene, linalool, myrcene and alpha-pinene as terpenes and describes a stoney but not too couchlocky, more cerebral high with full-spectrum fruit tones, an earthy spiciness and OG diesel hues.",
+            "url": "https://seedfinder.eu/en/strain-info/z-cube/dying-breed-seeds"
+          },
+          {
+            "sentence": "SeedFinder's genealogy page lists the probable pedigree as a Zkittles and OG Eddy cross that was then backcrossed to Zkittles.",
+            "url": "https://seedfinder.eu/en/strain-info/z-cube/dying-breed-seeds/genealogy"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "field": "description",
+          "url": "https://seedfinder.eu/en/strain-info/z-cube/dying-breed-seeds",
+          "quote": "Z CUBED A hybrid creation of infamous Zkittles which been backcrossed to Zkittles again (hence, Z Cubed)",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "description",
+          "url": "https://www.leafly.com/strains/z-cube",
+          "quote": "Z Cube is a hybrid weed strain crossing Zkittlez and a type of OG Kush.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://seedfinder.eu/en/strain-info/z-cube/dying-breed-seeds/genealogy",
+          "value": "(Zkittles x OG Eddy) x Zkittles",
+          "quote": "Z Cube (probably) »»» (Zkittles x OG Eddy) x Zkittles",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.leafly.com/strains/z-cube",
+          "value": "Zkittlez x OG Kush",
+          "quote": "Z Cube is a hybrid weed strain crossing Zkittlez and a type of OG Kush.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/z-cube",
+          "value": "Zkittlez x OZ Kush",
+          "quote": "created as either a descendant or sister of the delicious Zkittlez and crossed with OZ Kush strain",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "thc",
+          "url": "https://www.leafly.com/strains/z-cube",
+          "value": "15",
+          "quote": "Hybrid THC 15% CBD 0%",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "thc",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/z-cube",
+          "value": "25-32",
+          "quote": "Add in a heavy 25-32% THC level",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.leafly.com/strains/z-cube",
+          "quote": "Top flavors Mint Butter Lemon",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/z-cube",
+          "quote": "Flavors Berry, Fruity, Grape, Rose, Sour, Sweet",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/z-cube",
+          "quote": "Aromas Citrus, Diesel, Flowery, Grapefruit, Herbal, Spicy",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "colors",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/z-cube",
+          "quote": "Z Cube buds have dense spade-shaped minty green nugs with amber hairs and a coating of tiny milky white crystal trichomes.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "effects",
+          "url": "https://www.leafly.com/strains/z-cube",
+          "quote": "Top effects Sleepy Happy Relaxed",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "effects",
+          "url": "https://www.allbud.com/marijuana-strains/hybrid/z-cube",
+          "quote": "Effects Body High, Calming, Happy, Relaxing, Uplifting",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "terpenes",
+          "url": "https://www.leafly.com/strains/z-cube",
+          "quote": "The most abundant terpene in Z Cube is caryophyllene, followed by humulene and limonene.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "terpenes",
+          "url": "https://seedfinder.eu/en/strain-info/z-cube/dying-breed-seeds",
+          "quote": "TERPENES: Caryphyllene, Humulene, Linalool, Myrcene, Alpha-Pinene",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "aka",
+          "url": "https://www.leafly.com/strains/z-cube",
+          "value": "ZCube",
+          "quote": "aka ZCube",
+          "retrieved_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "cherry-popperz",
+      "stored_strain_type": "indica",
+      "draft": {
+        "short_description": "Cherry Popperz is a sweet cherry-and-citrus hybrid with disputed genetics, and listings generally describe a sativa-dominant hybrid with an energizing, creative high.",
+        "description": "Cherry Popperz, also listed as Cherry Poppers and Cherry Popper, is a hybrid strain whose origin is disputed between sources. AllBud lists Cherry Popperz as a slightly sativa-dominant hybrid, 60/40, and credits the Super Dope, Fear of Boof and Hi Tech brands rather than naming specific strains. Leafly describes the same name as a genetic cross of Lemon Kush and Cherry Zkittlez bred by Superdope HI TECH and Fear of Boof, and reports about 20% THC. Barney's Farm lists Cherry Poppers as a cross of Lemon Kush and Cherry Z, describes a hybrid that is 60% sativa-dominant, and lists THC levels reaching 31%. Super Dope says Cherry Popperz was its first release, on December 24, 2021, cultivated by HI TECH in California and Fear of Boof in Michigan. Super Dope frames the series as an attempt to carry the torch of the popular Lemon Cherry Gelato strain with a unique twist that leans in on the cherry notes. An OG Nation dispensary review from March 2022 lists the brand as Super Dope x Fear of Boof x Hi Tech and the lineage as Lemon Cherry Gelato. Those accounts do not match each other, and the Barney's Farm seed product may be a different cut from Super Dope's retail flower, so read the genetics on this page as reported rather than confirmed. AllBud lists a reported THC range of 30 to 31% for Cherry Popperz. Reported potency differs widely between these sources, so the lab results for your batch matter more than any single figure. Leafly's top flavor tags are berry, pungent and citrus, and its top reported effects are focused, creative and energetic. AllBud describes a super sweet and sugary cherry berry flavor with hints of sour, citrusy lemons and fresh earthiness, and an aroma with a notable cherry berry overtone and sour lemony citrus. AllBud says the high hits quickly with a clear-headed activation of the mind, happy and calm feelings and a relaxing body high that balances everything out. AllBud describes fluffy, oversized popcorn-shaped dark olive green nugs with deep purple undertones, thin orange hairs and a coating of chunky, purple-tinted white trichomes. Leafly lists caryophyllene as the dominant terpene, and reviewers also mention that it can be a creeper that builds slowly. Barney's Farm says plants grow to 100-120 cm indoors and can yield up to 650 g/m2. Because the strain is described as potent and slow to build, newer consumers may want to start with a small amount.",
+        "aka": [
+          "Cherry Poppers",
+          "Cherry Popper"
+        ],
+        "flavors": [
+          "cherry",
+          "sweet",
+          "citrus",
+          "berry",
+          "pungent",
+          "creamy",
+          "fruity",
+          "lemon",
+          "sour"
+        ],
+        "aromas": [
+          "berry",
+          "cherry",
+          "citrus",
+          "earthy",
+          "fruity",
+          "lemon"
+        ],
+        "colors": [
+          "dark olive green",
+          "deep purple undertones",
+          "thin orange hairs",
+          "purple-tinted white trichomes"
+        ],
+        "effects": [
+          {
+            "effect_name": "Focused",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Creative",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Energetic",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Happy",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Calming",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Uplifted",
+            "effect_type": "positive",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Anxious",
+            "effect_type": "negative",
+            "intensity": 3
+          },
+          {
+            "effect_name": "Dry Eyes",
+            "effect_type": "negative",
+            "intensity": 3
+          }
+        ],
+        "terpenes": [
+          {
+            "terpene_name": "Caryophyllene"
+          }
+        ],
+        "genetics": [
+          {
+            "parent_strain_name": "Lemon Kush",
+            "parent_type": "mother"
+          },
+          {
+            "parent_strain_name": "Cherry Zkittlez",
+            "parent_type": "father"
+          }
+        ],
+        "thc_reported": [
+          20,
+          31
+        ],
+        "strain_type": "hybrid",
+        "claims": [
+          {
+            "sentence": "An OG Nation dispensary review from March 2022 lists the brand as Super Dope x Fear of Boof x Hi Tech and the lineage as Lemon Cherry Gelato.",
+            "url": "https://www.ognation.com/blogs/fire-scale-strain-reviews/super-dope-cherry-popperz"
+          },
+          {
+            "sentence": "Super Dope says Cherry Popperz was its first release, on December 24, 2021, cultivated by HI TECH in California and Fear of Boof in Michigan.",
+            "url": "https://shop.superdopebrand.com/blogs/cherry-popperz/super-hentai-series"
+          },
+          {
+            "sentence": "Super Dope frames the series as an attempt to carry the torch of the popular Lemon Cherry Gelato strain with a unique twist that leans in on the cherry notes.",
+            "url": "https://shop.superdopebrand.com/blogs/cherry-popperz/super-hentai-series"
+          },
+          {
+            "sentence": "Cherry Popperz, also listed as Cherry Poppers and Cherry Popper, is a hybrid strain whose origin is disputed between sources.",
+            "url": "https://www.leafly.com/strains/cherry-poppers"
+          },
+          {
+            "sentence": "Leafly describes the same name as a genetic cross of Lemon Kush and Cherry Zkittlez bred by Superdope HI TECH and Fear of Boof, and reports about 20% THC.",
+            "url": "https://www.leafly.com/strains/cherry-poppers"
+          },
+          {
+            "sentence": "Leafly's top flavor tags are berry, pungent and citrus, and its top reported effects are focused, creative and energetic.",
+            "url": "https://www.leafly.com/strains/cherry-poppers"
+          },
+          {
+            "sentence": "Leafly lists caryophyllene as the dominant terpene, and reviewers also mention that it can be a creeper that builds slowly.",
+            "url": "https://www.leafly.com/strains/cherry-poppers"
+          },
+          {
+            "sentence": "Barney's Farm lists Cherry Poppers as a cross of Lemon Kush and Cherry Z, describes a hybrid that is 60% sativa-dominant, and lists THC levels reaching 31%.",
+            "url": "https://www.barneysfarm.com/cherry-poppers-712"
+          },
+          {
+            "sentence": "Barney's Farm says plants grow to 100-120 cm indoors and can yield up to 650 g/m2.",
+            "url": "https://www.barneysfarm.com/cherry-poppers-712"
+          },
+          {
+            "sentence": "AllBud lists Cherry Popperz as a slightly sativa-dominant hybrid, 60/40, and credits the Super Dope, Fear of Boof and Hi Tech brands rather than naming specific strains.",
+            "url": "https://www.allbud.com/marijuana-strains/sativa-dominant-hybrid/cherry-popperz"
+          },
+          {
+            "sentence": "AllBud lists a reported THC range of 30 to 31% for Cherry Popperz.",
+            "url": "https://www.allbud.com/marijuana-strains/sativa-dominant-hybrid/cherry-popperz"
+          },
+          {
+            "sentence": "AllBud describes a super sweet and sugary cherry berry flavor with hints of sour, citrusy lemons and fresh earthiness, and an aroma with a notable cherry berry overtone and sour lemony citrus.",
+            "url": "https://www.allbud.com/marijuana-strains/sativa-dominant-hybrid/cherry-popperz"
+          },
+          {
+            "sentence": "AllBud says the high hits quickly with a clear-headed activation of the mind, happy and calm feelings and a relaxing body high that balances everything out.",
+            "url": "https://www.allbud.com/marijuana-strains/sativa-dominant-hybrid/cherry-popperz"
+          },
+          {
+            "sentence": "AllBud describes fluffy, oversized popcorn-shaped dark olive green nugs with deep purple undertones, thin orange hairs and a coating of chunky, purple-tinted white trichomes.",
+            "url": "https://www.allbud.com/marijuana-strains/sativa-dominant-hybrid/cherry-popperz"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "field": "strain_type",
+          "url": "https://www.allbud.com/marijuana-strains/sativa-dominant-hybrid/cherry-popperz",
+          "value": "hybrid",
+          "quote": "Cherry Popperz is a Sativa Dominant Hybrid (60% Sativa / 40% Indica) marijuana strain.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "strain_type",
+          "url": "https://www.barneysfarm.com/cherry-poppers-712",
+          "value": "hybrid",
+          "quote": "presenting as a balanced hybrid with 60% sativa dominance",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "strain_type",
+          "url": "https://www.leafly.com/strains/cherry-poppers",
+          "value": "hybrid",
+          "quote": "Cherry Poppers Chr Hybrid",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "description",
+          "url": "https://www.leafly.com/strains/cherry-poppers",
+          "quote": "Cherry Poppers is a sativa weed strain made from a genetic cross between Lemon Kush and Cherry Zkittlez.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "description",
+          "url": "https://www.allbud.com/marijuana-strains/sativa-dominant-hybrid/cherry-popperz",
+          "quote": "Cherry Popperz is a slightly sativa dominant hybrid strain (60% sativa/40% indica) created through crossing the delicious Super Dope X Fear of Boof X Hi Tech strains.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "description",
+          "url": "https://shop.superdopebrand.com/blogs/cherry-popperz/super-hentai-series",
+          "quote": "Cultivated by HI TECH in California and Fear of Boof in Michigan",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "description",
+          "url": "https://www.ognation.com/blogs/fire-scale-strain-reviews/super-dope-cherry-popperz",
+          "quote": "Brand: Super Dope x Fear of Boof x Hi Tech",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "aka",
+          "url": "https://www.leafly.com/strains/cherry-poppers",
+          "value": "Cherry Poppers; Cherry Popper",
+          "quote": "aka Cherry Popperz, Cherry Popper",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.leafly.com/strains/cherry-poppers",
+          "value": "Lemon Kush x Cherry Zkittlez",
+          "quote": "Cherry Poppers is a sativa weed strain made from a genetic cross between Lemon Kush and Cherry Zkittlez.",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "genetics",
+          "url": "https://www.barneysfarm.com/cherry-poppers-712",
+          "value": "Lemon Kush x Cherry Zkittlez",
+          "quote": "Cherry Poppers represents a sophisticated fusion of Lemon Kush and Cherry Z genetics",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "thc",
+          "url": "https://www.allbud.com/marijuana-strains/sativa-dominant-hybrid/cherry-popperz",
+          "value": "30-31",
+          "quote": "THC: 30% - 31%",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "thc",
+          "url": "https://www.leafly.com/strains/cherry-poppers",
+          "value": "20",
+          "quote": "Cherry Poppers is 20% THC",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "thc",
+          "url": "https://www.barneysfarm.com/cherry-poppers-712",
+          "value": "31",
+          "quote": "THC levels reaching 31%",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.leafly.com/strains/cherry-poppers",
+          "quote": "Top flavors Berry Pungent Citrus",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "flavors",
+          "url": "https://www.allbud.com/marijuana-strains/sativa-dominant-hybrid/cherry-popperz",
+          "quote": "Flavors Cherry, Citrus, Creamy, Fruity, Lemon, Sour, Sweet",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "aromas",
+          "url": "https://www.allbud.com/marijuana-strains/sativa-dominant-hybrid/cherry-popperz",
+          "quote": "Aromas Berry, Cherry, Citrus, Earthy, Fruity, Lemon",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "colors",
+          "url": "https://www.allbud.com/marijuana-strains/sativa-dominant-hybrid/cherry-popperz",
+          "quote": "fluffy and oversized popcorn-shaped dark olive green nugs with deep purple undertones, thin orange hairs and a coating of chunky, purple-tinted white crystal trichomes",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "effects",
+          "url": "https://www.leafly.com/strains/cherry-poppers",
+          "quote": "Top effects Focused Creative Energetic",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "effects",
+          "url": "https://www.allbud.com/marijuana-strains/sativa-dominant-hybrid/cherry-popperz",
+          "quote": "Effects Body High, Calming, Happy, Relaxing, Uplifting",
+          "retrieved_at": "2026-12-14"
+        },
+        {
+          "field": "terpenes",
+          "url": "https://www.leafly.com/strains/cherry-poppers",
+          "quote": "The dominant terpene of this strain is caryophyllene.",
+          "retrieved_at": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}
