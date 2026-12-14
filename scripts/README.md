@@ -97,5 +97,15 @@ python scripts/build_compare_allowlist.py --api --end 2026-12-04
 # 2. Review the JSON diff, open a PR. Existing pairs are kept; add --prune to drop unselected ones.
 ```
 
+Pairs added by hand (e.g. from a search-demand review, not Search Console) are flagged
+`"manual": true` with a `reason` in the JSON. They are indexable and sitemapped like the others, are not shown on the
+/strains/compare hub (that stays `COMPARISON_PAIRS`), survive `--prune`, and are appended after the auto pairs so
+they never displace an already-indexed auto pair. Use the alphabetical slug order (`a < b`) and only strains that are not thin.
+
+Article strain links: `strain_index.json` (used by `internal_linker.py`) carries a `thin` flag per strain, the same
+rule as the site's thin-page gate. The linker never links thin (noindex) strains, and
+`python internal_linker.py --unlink-noindex-strains [--dry-run]` removes existing links to them. Re-run
+`refresh_strain_index.py` (needs Supabase read access) after strains are fleshed out so they become linkable.
+
 After a merge and deploy, resubmit `https://strainreport.com/sitemap.xml` in Search Console so Google
 picks up the new compare URLs.

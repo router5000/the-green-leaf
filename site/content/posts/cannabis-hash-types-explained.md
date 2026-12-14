@@ -104,7 +104,7 @@ Terpenes are volatile aromatic compounds, and how well they survive the hash-mak
 - **Myrcene** (earthy, musky) — common in traditional Afghani-derived hash; associated with relaxing, heavy body sensations
 - **Caryophyllene** (spicy, peppery) — survives heat well; present in many modern rosin products
 - **Limonene** (citrus) — more volatile, better preserved in bubble hash and rosin than in traditionally cured brick hash
-- **Terpinolene** (floral, piney) — found in high-grade ice water hash made from strains like [Jack Herer](/strains/jack-herer) or [Dutch Treat](/strains/dutch-treat)
+- **Terpinolene** (floral, piney) — found in high-grade ice water hash made from strains like [Jack Herer](/strains/jack-herer) or Dutch Treat
 
 Solventless methods like bubble hash and rosin preserve the broadest terpene spectrum, which is why these products are often described as more flavorful and nuanced than older pressed formats[[1]](#user-content-fn-1)[[5]](#user-content-fn-5). Peer-reviewed research supports the idea that terpenes contribute meaningfully to the overall cannabis experience beyond THC alone[[6]](#user-content-fn-6).
 

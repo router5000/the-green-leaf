@@ -1,4 +1,4 @@
-import { COMPARISON_PAIRS, SEARCH_TRAFFIC_PAIRS } from '@/data/strainComparisonPairs'
+import { COMPARISON_PAIRS, SEARCH_TRAFFIC_PAIRS, MANUAL_SEARCH_PAIRS } from '@/data/strainComparisonPairs'
 import { isThinStrain, getRelatedStrainsMap, type CatalogStrain } from '@/lib/strainCatalog'
 import { canonicalCompareSlug } from '@/lib/compareSlug'
 
@@ -53,7 +53,8 @@ export function getPopularStrains(catalog: CatalogStrain[], limit = POPULAR_STRA
 const memo = new WeakMap<CatalogStrain[], ComparisonPair[]>()
 
 /**
- * Curated COMPARISON_PAIRS + SEARCH_TRAFFIC_PAIRS (always kept) plus auto pairs: each indexable
+ * Curated COMPARISON_PAIRS + SEARCH_TRAFFIC_PAIRS (always kept) plus auto pairs
+ * (then MANUAL_SEARCH_PAIRS, appended last): each indexable
  * strain gets up to AUTO_PAIRS_PER_STRAIN comparisons against popular strains
  * of the SAME type (most related first), skipping variant pairs, with each
  * popular strain capped at AUTO_PAIRS_PER_POPULAR auto pairings. Strains are
@@ -113,6 +114,12 @@ export function getAllComparisonPairs(catalog: CatalogStrain[]): ComparisonPair[
       }
     }
   }
+  // Hand-added search pairs go last so they only ever ADD indexable pairs: the auto
+  // pass above counts earlier pairs against its per-strain and per-popular-strain
+  // quotas, and adding to it here would silently swap out already-indexed auto pairs.
+  for (const [a, b] of MANUAL_SEARCH_PAIRS) {
+    if (known(a) && known(b) && !thinSlugs.has(a) && !thinSlugs.has(b)) add(a, b, true)
+  }
   memo.set(catalog, out)
   return out
 }
@@ -126,4 +133,36 @@ export function getComparisonPairsForStrain(slug: string, catalog: CatalogStrain
   const mine = getAllComparisonPairs(catalog).filter((p) => p.a === slug || p.b === slug)
   const rank = (p: ComparisonPair) => (p.curated ? 0 : p.a === slug ? 1 : 2)
   return [...mine].sort((x, y) => rank(x) - rank(y)).slice(0, COMPARE_LINKS_PER_PAGE)
+}
+
+/**
+ * Compare links for an article page: same ordering as getComparisonPairsForStrain,
+ * but never a pair with a thin (noindex) strain, even for the curated list.
+ * Every returned pair is on the allowlist, so it is in the sitemap and indexable.
+ */
+export function getIndexableComparisonPairsForStrain(
+  slug: string,
+  catalog: CatalogStrain[],
+  limit = 4,
+): ComparisonPair[] {
+  const thin = new Set(catalog.filter(isThinStrain).map((s) => s.slug))
+  return getComparisonPairsForStrain(slug, catalog)
+    .filter((p) => !thin.has(p.a) && !thin.has(p.b))
+    .slice(0, limit)
+}
+
+/**
+ * Indexable compare pairs where BOTH strains are in the given set (e.g. the
+ * strains a list article already links to). Thin strains are excluded.
+ */
+export function getIndexableComparisonPairsAmong(
+  slugs: Iterable<string>,
+  catalog: CatalogStrain[],
+  limit = 4,
+): ComparisonPair[] {
+  const wanted = new Set(slugs)
+  const thin = new Set(catalog.filter(isThinStrain).map((s) => s.slug))
+  return getAllComparisonPairs(catalog)
+    .filter((p) => wanted.has(p.a) && wanted.has(p.b) && !thin.has(p.a) && !thin.has(p.b))
+    .slice(0, limit)
 }

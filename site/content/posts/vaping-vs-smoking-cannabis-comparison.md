@@ -94,7 +94,7 @@ For consumers who prefer strain-specific experiences driven by the [full spectru
 
 The answer depends largely on your priorities as a consumer.
 
-**For flavor-focused consumers:** Vaping is the clear winner. A terpene-rich strain like **[Papaya Cake](/strains/papaya-cake)** (myrcene-dominant, ~23% THC) or **[Strawberry Cough](/strains/strawberry-cough)** (terpinolene, myrcene, ocimene) will express dramatically more of its aromatic complexity through a quality dry herb vaporizer than through combustion[[4]](#user-content-fn-4).
+**For flavor-focused consumers:** Vaping is the clear winner. A terpene-rich strain like **Papaya Cake** (myrcene-dominant, ~23% THC) or **[Strawberry Cough](/strains/strawberry-cough)** (terpinolene, myrcene, ocimene) will express dramatically more of its aromatic complexity through a quality dry herb vaporizer than through combustion[[4]](#user-content-fn-4).
 
 **For casual or social consumers:** Smoking remains accessible, shareable, and requires no charging or device maintenance. Pre-rolls featuring strains like **[Blue Dream](/strains/blue-dream)** (myrcene, caryophyllene, pinene; 17–24% THC) or **Sour Diesel** (caryophyllene, myrcene, limonene; 20–25% THC) remain popular for good reason[[5]](#user-content-fn-5).
 
