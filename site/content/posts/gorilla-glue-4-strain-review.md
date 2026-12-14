@@ -1,6 +1,6 @@
 ---
-title: "Gorilla Glue 4 Strain Review: Effects, Terpenes & Full Info"
-meta_description: "Read our full Gorilla Glue 4 strain review: THC levels, terpenes, effects, flavor profile, and who it's best for. Everything cannabis consumers need to know."
+title: "Gorilla Glue #4 (GG4) Strain: Effects, THC & Review"
+meta_description: "Gorilla Glue #4, also searched as GG4 and GG #4: THC range, terpenes, effects, flavor and who it may suit. Read our full strain review."
 slug: "gorilla-glue-4-strain-review"
 keyword: "Gorilla Glue 4 strain review"
 featured_image: "/images/articles/gorilla-glue-4-strain-review.jpg"
@@ -40,6 +40,7 @@ affiliate_count: 1
 qa_score: 8.5
 qa_passed: True
 refinement_rounds: 2
+seo_locked: true
 ---
 
 # Gorilla Glue 4 Strain Review: The Heavy-Hitting Hybrid You Need to Know

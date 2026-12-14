@@ -1,6 +1,6 @@
 ---
-title: "Indica vs Sativa vs Hybrid Explained"
-meta_description: "What's the difference between indica, sativa, and hybrid cannabis? Learn how terpenes, cannabinoids, and the entourage effect actually determine your experience."
+title: "Indica vs Sativa vs Hybrid: What's the Real Difference?"
+meta_description: "What's the difference between indica, sativa and hybrid cannabis? See what terpenes, cannabinoids and the entourage effect say about your experience."
 slug: "indica-vs-sativa-vs-hybrid-explained"
 keyword: "indica vs sativa vs hybrid explained"
 featured_image: "/images/articles/indica-vs-sativa-vs-hybrid-explained.jpg"
@@ -39,6 +39,7 @@ internal_link_count: 4
 qa_score: 8.9
 qa_passed: True
 refinement_rounds: 1
+seo_locked: true
 ---
 
 # Indica vs Sativa vs Hybrid Explained: What Actually Determines Your High

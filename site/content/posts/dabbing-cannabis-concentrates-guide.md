@@ -1,6 +1,6 @@
 ---
-title: "Dabbing Cannabis Concentrates: A Beginner's Guide"
-meta_description: "Learn how dabbing cannabis concentrates works, what types exist, and how to choose the right one based on potency, terpenes, and effects. Beginner-friendly guide."
+title: "Dabbing 101: Concentrates and Dabs for Beginners"
+meta_description: "New to dabbing? Learn what dabs and concentrates are, the main types, how potency differs from flower, and how to start low and slow."
 slug: "dabbing-cannabis-concentrates-guide"
 keyword: "dabbing cannabis concentrates guide"
 featured_image: "/images/articles/dabbing-cannabis-concentrates-guide.jpg"
@@ -38,6 +38,7 @@ last_updated: "2026-09-16T13:27:04.072391"
 qa_score: 8.6
 qa_passed: True
 refinement_rounds: 2
+seo_locked: true
 ---
 
 # Dabbing Cannabis Concentrates: A Complete Beginner's Guide

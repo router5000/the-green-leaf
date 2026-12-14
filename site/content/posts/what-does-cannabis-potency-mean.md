@@ -1,6 +1,6 @@
 ---
-title: "What Does Cannabis Potency Mean? A Clear Guide"
-meta_description: "Learn what cannabis potency really means, how THC percentages work, why high THC isn't always best, and how terpenes shape your experience."
+title: "What Does Cannabis Potency Mean? THC % Explained"
+meta_description: "Cannabis potency explained: how THC percentages work, what counts as high potency, why higher THC isn't always better, and how terpenes shape the effect."
 slug: "what-does-cannabis-potency-mean"
 keyword: "what does cannabis potency mean"
 featured_image: "/images/articles/what-does-cannabis-potency-mean.jpg"
@@ -38,6 +38,7 @@ last_updated: "2026-08-05T10:44:39.089250"
 qa_score: 8.3
 qa_passed: True
 refinement_rounds: 1
+seo_locked: true
 ---
 
 # What Does Cannabis Potency Mean? A Clear Guide

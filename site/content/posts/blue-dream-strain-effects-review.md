@@ -1,6 +1,6 @@
 ---
-title: "Blue Dream Strain Effects & Review (2026)"
-meta_description: "Blue Dream delivers balanced euphoria and gentle relaxation with 17–24% THC. Read our full strain review covering effects, terpenes, flavor, and who it's best for."
+title: "Blue Dream Strain Review: Effects, THC & Flavor"
+meta_description: "Blue Dream is a balanced hybrid, often reported around 17–24% THC. See its effects, terpenes, flavor and aroma, and who it may suit best."
 slug: "blue-dream-strain-effects-review"
 keyword: "Blue Dream strain effects and review"
 featured_image: "/images/articles/blue-dream-strain-effects-review.jpg"
@@ -38,6 +38,7 @@ last_updated: "2026-09-10T13:50:00.000000"
 qa_score: 8.9
 qa_passed: True
 refinement_rounds: 2
+seo_locked: true
 ---
 
 # Blue Dream Strain Effects & Review: Everything You Need to Know
