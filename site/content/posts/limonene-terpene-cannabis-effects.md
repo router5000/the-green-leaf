@@ -1,6 +1,6 @@
 ---
-title: "Limonene Terpene Cannabis Effects Explained"
-meta_description: "Discover what limonene terpene cannabis effects feel like, which strains are highest in this citrus compound, and how it may shape your mood and overall experience."
+title: "Limonene in Cannabis: Effects, Aroma & Top Strains"
+meta_description: "What does limonene do in cannabis? Learn how this citrus terpene smells, how it may shape mood, and which strains tend to be high in it."
 slug: "limonene-terpene-cannabis-effects"
 keyword: "limonene terpene cannabis effects"
 featured_image: "/images/articles/limonene-terpene-cannabis-effects.jpg"
@@ -41,6 +41,7 @@ internal_link_count: 9
 qa_score: 8.7
 qa_passed: True
 refinement_rounds: 1
+seo_locked: true
 ---
 
 # Limonene Terpene Cannabis Effects Explained

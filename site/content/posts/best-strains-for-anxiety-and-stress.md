@@ -1,6 +1,6 @@
 ---
-title: "Best Strains for Anxiety and Stress in 2026"
-meta_description: "Discover the best cannabis strains for anxiety and stress relief. Learn which cannabinoid profiles and terpenes may help you feel calmer and more relaxed."
+title: "Best CBD & Calming Strains for Stress and Anxiety"
+meta_description: "Which strains do people choose when they want to feel calmer? Compare CBD-rich and balanced options, terpenes and cautions. Not medical advice."
 slug: "best-strains-for-anxiety-and-stress"
 keyword: "best strains for anxiety and stress"
 featured_image: "/images/articles/best-strains-for-anxiety-and-stress.jpg"
@@ -38,6 +38,7 @@ last_updated: "2026-09-10T13:50:00.000000"
 qa_score: 8.3
 qa_passed: True
 refinement_rounds: 0
+seo_locked: true
 ---
 
 # Best Strains for Anxiety and Stress in 2026

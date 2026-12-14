@@ -44,6 +44,36 @@ def backup_old_article(article_path: Path, backup_dir: Path):
     return backup_path
 
 
+def preserve_locked_seo(old_path: Path, new_path: Path) -> bool:
+    """Keep hand-edited SEO title/meta_description when the old article is locked.
+
+    Articles whose frontmatter has seo_locked: true (e.g. the Dec 2026 CTR
+    rewrites) keep their title and meta_description when regenerated, and
+    the lock flag is carried over. Returns True if anything was preserved.
+    """
+    old = old_path.read_text(encoding="utf-8")
+    old_fm = re.match(r"^---\n(.*?)\n---", old, re.S)
+    if not old_fm or not re.search(r"^seo_locked:\s*(true|True|yes)\s*$", old_fm.group(1), re.M):
+        return False
+    new = new_path.read_text(encoding="utf-8")
+    new_fm = re.match(r"^---\n(.*?)\n---", new, re.S)
+    if not new_fm:
+        return False
+    fm = new_fm.group(1)
+    for key in ("title", "meta_description"):
+        m = re.search(rf"^{key}:.*$", old_fm.group(1), re.M)
+        if not m:
+            continue
+        if re.search(rf"^{key}:.*$", fm, re.M):
+            fm = re.sub(rf"^{key}:.*$", lambda _: m.group(0), fm, count=1, flags=re.M)
+        else:
+            fm = m.group(0) + "\n" + fm
+    if not re.search(r"^seo_locked:", fm, re.M):
+        fm = fm + "\nseo_locked: true"
+    new_path.write_text(new[: new_fm.start(1)] + fm + new[new_fm.end(1):], encoding="utf-8")
+    return True
+
+
 def regenerate_article_smart(article_path: Path, enable_qa: bool = True, auto_replace: bool = False):
     """
     Intelligently regenerate an article:
@@ -114,6 +144,10 @@ def regenerate_article_smart(article_path: Path, enable_qa: bool = True, auto_re
         replace = response == 'y'
 
     if replace:
+        # Keep locked SEO titles/descriptions from the current article
+        if article_path.exists() and temp_path.exists() and preserve_locked_seo(article_path, temp_path):
+            print(f"   Preserved locked SEO title/meta_description from {article_path.name}")
+
         # Copy new article to replace old one
         shutil.copy2(temp_path, article_path)
         print(f"   ✅ Replaced: {article_path}")

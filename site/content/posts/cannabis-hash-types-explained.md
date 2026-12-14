@@ -1,6 +1,6 @@
 ---
-title: "Cannabis Hash Types Explained | The Strain Report"
-meta_description: "From pressed kief to bubble hash and rosin, learn the key cannabis hash types, their THC levels, terpene profiles, and how to choose the right one for you."
+title: "Hash Types Explained: Bubble, Rosin, Kief & More"
+meta_description: "Hash types compared: kief, bubble hash, rosin, brick and more. See how each is made, how strong each tends to be, and how to choose the right one."
 slug: "cannabis-hash-types-explained"
 keyword: "cannabis hash types explained"
 featured_image: "/images/articles/cannabis-hash-types-explained.jpg"
@@ -41,6 +41,7 @@ internal_link_count: 3
 qa_score: 8.9
 qa_passed: True
 refinement_rounds: 2
+seo_locked: true
 ---
 
 # Cannabis Hash Types Explained: A Consumer's Guide

@@ -1,6 +1,6 @@
 ---
-title: "Best CBD:THC Ratios for Insomnia: A Guide"
-meta_description: "Discover the best CBD:THC ratios for insomnia, including 1:1, 2:1, and high-CBD options, plus top strains and terpenes that may support better sleep."
+title: "Best CBD:THC Ratios for Sleep and Insomnia: A Guide"
+meta_description: "Compare 1:1, 2:1 and high-CBD ratios for sleep, plus strains and terpenes people often pair with them. Educational guide, not medical advice."
 slug: "best-cbd-thc-ratios-for-insomnia"
 keyword: "best CBD:THC ratios for insomnia"
 featured_image: "/images/articles/best-cbd-thc-ratios-for-insomnia.jpg"
@@ -36,6 +36,7 @@ key_stat: "A 2:1 CBD:THC ratio is among the most commonly recommended starting p
 tldr: "CBD:THC ratios between 1:1 and 4:1 are the most widely explored for sleep support, with terpenes like myrcene and linalool amplifying calming effects — and the best ratio for you depends on your THC tolerance and what's keeping you awake."
 last_updated: "2026-09-18T20:11:20.343355"
 internal_link_count: 4
+seo_locked: true
 ---
 
 # Best CBD:THC Ratios for Insomnia: What the Science Says

@@ -1,6 +1,6 @@
 ---
-title: "Sour Diesel Strain Review: Effects, Flavor & What to Expect"
-meta_description: "Read our full Sour Diesel strain review: THC levels, terpene profile, fuel-forward aroma, fast-acting cerebral effects, and who should try this legendary sativa-dominant strain."
+title: "Sour Diesel: Indica or Sativa? Strain Review & Effects"
+meta_description: "Is Sour Diesel indica or sativa? Our review covers its usual sativa-dominant label, THC range, fuel-forward aroma, effects and who it may suit."
 slug: "sour-diesel-strain-review"
 keyword: "Sour Diesel strain review"
 featured_image: "/images/articles/sour-diesel-strain-review.jpg"
@@ -39,6 +39,7 @@ internal_link_count: 10
 qa_score: 8.9
 qa_passed: True
 refinement_rounds: 1
+seo_locked: true
 ---
 
 # Sour Diesel Strain Review: Effects, Flavor & What to Expect

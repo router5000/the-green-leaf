@@ -7,7 +7,7 @@ import { statesData, getStateBySlug } from '@/data/statesData'
 import type { StateData } from '@/data/statesData'
 import { getStateContent, STATES_LAST_REVIEWED } from '@/data/statesContent'
 import { getStateFaqs } from '@/data/statesCompare'
-import { buildStateMetaDescription } from '@/lib/stateSeoText'
+import { buildStateMetaDescription, buildStateTitle } from '@/lib/stateSeoText'
 import BlinkingSquares from '@/components/ui/BlinkingSquares'
 import type { Metadata } from 'next'
 import type React from 'react'
@@ -83,7 +83,7 @@ export async function generateMetadata({
   if (!state) return {}
   const description = buildStateMetaDescription(state, STATES_LAST_REVIEWED)
   return {
-    title: `${state.name} Cannabis Laws — Possession Limits & Regulations | The Strain Report`,
+    title: buildStateTitle(state),
     description,
     alternates: { canonical: `${baseUrl}/states/${slug}` },
     openGraph: {

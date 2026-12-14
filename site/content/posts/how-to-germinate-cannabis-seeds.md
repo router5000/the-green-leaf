@@ -1,6 +1,6 @@
 ---
-title: "How to Germinate Cannabis Seeds (5 Easy Methods)"
-meta_description: "Learn how to germinate cannabis seeds successfully with 5 proven methods, expert tips, and step-by-step guidance for healthy seedling growth."
+title: "How to Germinate Cannabis Seeds: 5 Easy Methods"
+meta_description: "Five ways to germinate cannabis seeds, with step-by-step tips for healthy seedlings. Check your local laws before you grow."
 slug: "how-to-germinate-cannabis-seeds"
 keyword: "how to germinate cannabis seeds"
 featured_image: "/images/articles/how-to-germinate-cannabis-seeds.jpg"
@@ -31,6 +31,7 @@ affiliate_count: 2
 qa_score: 8.7
 qa_passed: True
 refinement_rounds: 0
+seo_locked: true
 ---
 
 # How to Germinate Cannabis Seeds (5 Easy Methods)
