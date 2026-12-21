@@ -29,3 +29,33 @@ export function canonicalizeCompareSlug(slug: string): string | null {
   if (!pair) return null
   return canonicalCompareSlug(pair[0], pair[1])
 }
+
+/** Path for any pair that is not (or may not be) on the indexable allowlist:
+ *  /strains/compare?a=<a>&b=<b>, alphabetical like the path form. That route is
+ *  always noindex,nofollow with canonical /strains/compare, is never linked or
+ *  sitemapped, and 307s to the path URL when the pair turns out to be
+ *  allowlisted. Safe to build client-side: it needs no allowlist. */
+export function compareQueryPath(a: string, b: string): string {
+  const [left, right] = a.localeCompare(b) <= 0 ? [a, b] : [b, a]
+  return `/strains/compare?a=${encodeURIComponent(left)}&b=${encodeURIComponent(right)}`
+}
+
+type QueryValue = string | string[] | undefined
+
+function firstValue(v: QueryValue): string {
+  return (Array.isArray(v) ? v[0] : v)?.trim().toLowerCase() ?? ''
+}
+
+/** True when /strains/compare was requested with an `a` or `b` param
+ *  (valid or not). Those URLs are always noindex,nofollow. */
+export function hasCompareQuery(sp: { a?: QueryValue; b?: QueryValue }): boolean {
+  return sp.a !== undefined || sp.b !== undefined
+}
+
+/** [a, b] from ?a=&b= when both are present and distinct, else null. */
+export function parseCompareQuery(sp: { a?: QueryValue; b?: QueryValue }): [string, string] | null {
+  const a = firstValue(sp.a)
+  const b = firstValue(sp.b)
+  if (!a || !b || a === b) return null
+  return [a, b]
+}

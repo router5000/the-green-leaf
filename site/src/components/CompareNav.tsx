@@ -1,12 +1,14 @@
 'use client'
 
 import { useRouter, useSearchParams } from 'next/navigation'
-import { comparePath } from '@/lib/compareSlug'
+import { compareQueryPath } from '@/lib/compareSlug'
 import { Suspense } from 'react'
 
 /**
  * Compare-flow navigation that never emits a crawlable `?compare=` href
- * or a precomputed `/strains/compare/<a>-vs-<b>` path in SSR/RSC HTML.
+ * or a precomputed `/strains/compare/<a>-vs-<b>` path in SSR/RSC HTML. Pair
+ * destinations are `/strains/compare?a=&b=` (built on click), which the server
+ * sends on to the clean path when the pair is allowlisted.
  * Crawlers see either a <button> or a plain <a href={href}>; pair URLs are
  * built on click, client-side, from the two slugs.
  */
@@ -53,7 +55,7 @@ type CompareButtonProps = {
 )
 
 /** Button that navigates on click (no href). Pass `pair` for a compare-page
- *  destination so the `/strains/compare/<a>-vs-<b>` path is built in the
+ *  destination so the compare URL is built in the
  *  click handler, not serialized into RSC/HTML. */
 export function CompareButton({
   to,
@@ -68,7 +70,7 @@ export function CompareButton({
       type="button"
       aria-label={ariaLabel}
       className={className}
-      onClick={() => router.push(pair ? comparePath(pair[0], pair[1]) : to!)}
+      onClick={() => router.push(pair ? compareQueryPath(pair[0], pair[1]) : to!)}
     >
       {children}
     </button>
