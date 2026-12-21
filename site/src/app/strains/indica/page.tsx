@@ -1,11 +1,12 @@
 import StrainsListing from '@/components/StrainsListing'
 import type { Metadata } from 'next'
+import { withListingPagination } from '@/lib/listingPagination'
 
 export const dynamic = 'force-dynamic'
 
 const baseUrl = 'https://strainreport.com'
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: 'Indica Cannabis Strains — Relaxing & Sedating | The Strain Report',
   description: 'Browse indica cannabis strains. Body-focused, calming strains best for evening use, deep relaxation, and sleep. Detailed profiles on effects, terpenes, and growing info.',
   openGraph: {
@@ -19,6 +20,16 @@ export const metadata: Metadata = {
 }
 
 type SearchParams = { q?: string; page?: string; compare?: string }
+
+// Pages 2+ are noindex,follow (see lib/listingPagination.ts); page 1 is unchanged.
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: Promise<SearchParams>
+}): Promise<Metadata> {
+  const sp = await searchParams
+  return withListingPagination(baseMetadata, '/strains/indica', sp.page)
+}
 
 export default async function IndicaPage({
   searchParams,

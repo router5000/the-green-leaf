@@ -2,14 +2,19 @@ import { getSupabase } from '@/lib/supabase'
 import Link from 'next/link'
 import CompareAnotherStrain from '@/components/CompareAnotherStrain'
 import { COMPARISON_PAIRS } from '@/data/strainComparisonPairs'
-import { comparePath } from '@/lib/compareSlug'
+import { canonicalCompareSlug, comparePath, hasCompareQuery, parseCompareQuery } from '@/lib/compareSlug'
+import { getStrainCatalogSafe } from '@/lib/strainCatalog'
+import { isIndexableCompareSlug } from '@/lib/compareRobots'
+import { buildCompareTitle, buildCompareDescription } from '@/lib/compareSeoText'
+import { CompareView, fetchComparePair } from './CompareView'
+import { redirect } from 'next/navigation'
 import type { Metadata } from 'next'
 
 export const dynamic = 'force-dynamic'
 
 const baseUrl = 'https://strainreport.com'
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: 'Cannabis Strain Comparison Tool | The Strain Report',
   description: 'Compare cannabis strains side by side. See THC, CBD, effects, terpenes, flowering time, yields, and growing difficulty for any two strains in our database.',
   openGraph: {
@@ -27,7 +32,50 @@ export const metadata: Metadata = {
   alternates: { canonical: `${baseUrl}/strains/compare` },
 }
 
-export default async function CompareLandingPage() {
+type SearchParams = Promise<{ a?: string | string[]; b?: string | string[] }>
+
+/**
+ * /strains/compare?a=<slug>&b=<slug> is the interactive-picker destination for
+ * pairs that are NOT on the indexable allowlist. It renders the same comparison
+ * as /strains/compare/<a>-vs-<b> but is noindex,nofollow with canonical
+ * /strains/compare (proxy.ts sends the matching X-Robots-Tag header). Any a/b
+ * param, valid or not, gets noindex so no query variant can be indexed.
+ */
+export async function generateMetadata({ searchParams }: { searchParams: SearchParams }): Promise<Metadata> {
+  const sp = await searchParams
+  if (!hasCompareQuery(sp)) return baseMetadata
+  const robots = { index: false, follow: false }
+  const pair = parseCompareQuery(sp)
+  const fetched = pair ? await fetchComparePair(pair[0], pair[1]) : null
+  // Invalid/unknown pair: hub metadata (canonical /strains/compare) but never indexable.
+  if (!fetched) return { ...baseMetadata, robots }
+  const [a, b] = fetched
+  const title = buildCompareTitle(a, b)
+  const description = buildCompareDescription(a, b)
+  return {
+    title,
+    description,
+    openGraph: { title, description, url: `${baseUrl}/strains/compare`, siteName: 'The Strain Report', type: 'website' },
+    twitter: { card: 'summary_large_image', title, description },
+    alternates: { canonical: `${baseUrl}/strains/compare` },
+    robots,
+  }
+}
+
+export default async function CompareLandingPage({ searchParams }: { searchParams: SearchParams }) {
+  const sp = await searchParams
+  const requested = hasCompareQuery(sp)
+  const pair = parseCompareQuery(sp)
+  const fetched = pair ? await fetchComparePair(pair[0], pair[1]) : null
+  if (fetched) {
+    const [a, b] = fetched
+    // Allowlisted + non-thin pairs live at the clean path URL. Temporary (307)
+    // because the allowlist is computed from the catalog and can change.
+    if (isIndexableCompareSlug(canonicalCompareSlug(a.slug, b.slug), await getStrainCatalogSafe())) {
+      redirect(comparePath(a.slug, b.slug))
+    }
+    return <CompareView a={a} b={b} />
+  }
   let allSlugs: { slug: string; name: string; strain_type: string }[] = []
   try {
     const { data } = await getSupabase()
@@ -78,6 +126,12 @@ export default async function CompareLandingPage() {
           effects, terpene profile, flowering time, yields, and growing difficulty. Pick two strains
           below or jump into one of our popular comparisons.
         </p>
+
+        {requested && (
+          <p role="status" className="mb-4 rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-800">
+            We couldn&apos;t load that comparison. Pick two different strains below.
+          </p>
+        )}
 
         {/* Compare form */}
         <CompareAnotherStrain slugs={allSlugs.map(({ slug, name }) => ({ slug, name }))} />

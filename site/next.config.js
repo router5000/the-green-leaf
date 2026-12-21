@@ -62,6 +62,9 @@ const nextConfig = {
       // GSC 404 (first detected Nov 27): /about linked here, but no /disclaimer page exists.
       // Terms already includes a Disclaimers and Limitations section; confirmed live 200.
       { source: '/disclaimer', destination: '/terms-of-service', statusCode: 301 },
+      // The Markdown-for-Agents variant (proxy.ts) used to answer 200 with the
+      // Terms text at /disclaimer.md, a second live URL for the retired page.
+      { source: '/disclaimer.md', destination: '/terms-of-service.md', statusCode: 301 },
     ]
   },
   images: {

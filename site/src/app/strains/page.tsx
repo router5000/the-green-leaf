@@ -4,6 +4,7 @@ import type { Metadata } from 'next'
 import PopularStrainsBlock from '@/components/PopularStrainsBlock'
 import { getStrainCatalogSafe } from '@/lib/strainCatalog'
 import { getPopularStrains } from '@/lib/strainComparisons'
+import { parseListingPage } from '@/lib/listingPagination'
 
 export const dynamic = 'force-dynamic'
 
@@ -18,7 +19,7 @@ export async function generateMetadata({
   searchParams: Promise<SearchParams>
 }): Promise<Metadata> {
   const sp = await searchParams
-  const page = Math.max(1, parseInt(sp.page ?? '1', 10) || 1)
+  const page = parseListingPage(sp.page)
 
   // Build canonical reflecting the current page
   const canonicalParams = new URLSearchParams()
@@ -75,7 +76,8 @@ export async function generateMetadata({
     alternates: { canonical },
     // Compare-selection and ?type= filters are not indexable. Type hubs live at
     // /strains/indica, /sativa, /hybrid; filter URLs should not compete with them.
-    ...(sp.compare || sp.type ? { robots: { index: false, follow: true } } : {}),
+    // Pages 2+ are noindex,follow too: still crawled, but only page 1 is indexed.
+    ...(sp.compare || sp.type || page > 1 ? { robots: { index: false, follow: true } } : {}),
     other: otherLinks,
   }
 }

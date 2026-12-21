@@ -2,7 +2,7 @@
 
 import { useRouter } from 'next/navigation'
 import { useState } from 'react'
-import { comparePath } from '@/lib/compareSlug'
+import { compareQueryPath } from '@/lib/compareSlug'
 
 type Props = {
   slugs: { slug: string; name: string }[]
@@ -43,7 +43,10 @@ export default function CompareAnotherStrain({ slugs, currentSlugA = '', current
       return
     }
     setError(null)
-    router.push(comparePath(sa, sb))
+    // No allowlist on the client: /strains/compare?a=&b= 307s to the clean
+    // /strains/compare/<a>-vs-<b> path for allowlisted pairs and otherwise renders
+    // the same comparison as noindex,nofollow (see strains/compare/page.tsx).
+    router.push(compareQueryPath(sa, sb))
   }
 
   const inputClass =

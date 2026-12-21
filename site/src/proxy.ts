@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from 'next/server'
-import { canonicalizeCompareSlug } from '@/lib/compareSlug'
+import { canonicalizeCompareSlug, hasCompareQuery } from '@/lib/compareSlug'
+import { isNoindexCompareSlug } from '@/lib/compareRobots'
 
 /**
  * Markdown for Agents: requests that prefer text/markdown (or end in .md)
@@ -20,7 +21,7 @@ function wantsMarkdown(accept: string): boolean {
   return q('text/markdown') >= q('text/html')
 }
 
-export function proxy(req: NextRequest) {
+export async function proxy(req: NextRequest) {
   if (req.headers.get('x-agent-md') === '1') return NextResponse.next()
   const { pathname } = req.nextUrl
 
@@ -38,6 +39,23 @@ export function proxy(req: NextRequest) {
     }
   }
 
+  // X-Robots-Tag mirrors the page's <meta robots> as an HTTP header so Google sees
+  // noindex without rendering. Kept crawlable in robots.txt on purpose: a
+  // Disallow would stop Google from ever fetching the page to see the noindex.
+  //  - /strains/compare/<a>-vs-<b>: noindex only when the pair is NOT on the
+  //    allowlist (allowlisted pairs send no header). Fails open if the catalog
+  //    can't be loaded.
+  //  - /strains/compare?a=&b=: always noindex,nofollow.
+  let robotsTag: string | null = null
+  if (compareMatch && !compareMatch[2] && !wantsMarkdown(req.headers.get('accept') || '') && (await isNoindexCompareSlug(compareMatch[1]))) {
+    robotsTag = 'noindex'
+  } else if (pathname === '/strains/compare' && hasCompareQuery({
+    a: req.nextUrl.searchParams.get('a') ?? undefined,
+    b: req.nextUrl.searchParams.get('b') ?? undefined,
+  })) {
+    robotsTag = 'noindex, nofollow'
+  }
+
   const isMdPath = pathname.endsWith('.md') && pathname !== '/.md'
   if (isMdPath || wantsMarkdown(req.headers.get('accept') || '')) {
     let target = isMdPath ? pathname.slice(0, -3) : pathname
@@ -49,6 +67,7 @@ export function proxy(req: NextRequest) {
   }
   const res = NextResponse.next()
   res.headers.set('Vary', 'Accept')
+  if (robotsTag) res.headers.set('X-Robots-Tag', robotsTag)
   return res
 }
 
