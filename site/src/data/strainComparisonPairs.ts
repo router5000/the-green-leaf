@@ -1,4 +1,5 @@
 import searchTrafficPairs from './searchTrafficPairs.json'
+import trimmedAutoPairs from './trimmedAutoPairs.json'
 
 // Curated list of popular strain comparisons. Expand based on real traffic.
 // COMPARISON_PAIRS is what /strains/compare renders under "Popular Comparisons".
@@ -47,3 +48,12 @@ export const SEARCH_TRAFFIC_PAIRS: [string, string][] = searchPairRows
 export const MANUAL_SEARCH_PAIRS: [string, string][] = searchPairRows
   .filter((p) => p.manual)
   .map((p) => [p.a, p.b])
+
+/**
+ * Phase 2 index-bloat trim: auto-generated pairs with 0 clicks and < 20
+ * impressions (Sep 20 - Dec 12, 2026) that are removed from the allowlist and
+ * sitemap. 63 of the 233 candidates are deliberately NOT listed here: they are
+ * kept so every published non-thin strain that had a compare link keeps at
+ * least one (see trimmedAutoPairs.json "retainedForLinkFloor").
+ */
+export const TRIMMED_AUTO_PAIR_SLUGS: string[] = trimmedAutoPairs.excluded

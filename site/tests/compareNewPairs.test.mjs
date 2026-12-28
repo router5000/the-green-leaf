@@ -29,6 +29,7 @@ function transpile(rel, replacements = []) {
 }
 const put = (name, code) => writeFileSync(join(tmp, name), code)
 
+const trimmedAutoPairsJson = JSON.parse(readFileSync(new URL('../src/data/trimmedAutoPairs.json', import.meta.url), 'utf8'))
 const pairsJson = JSON.parse(read('../src/data/searchTrafficPairs.json'))
 const index = JSON.parse(read('../../strain_index.json')).strains
 const bySlug = new Map(index.map((s) => [s.slug, s]))
@@ -37,6 +38,7 @@ const thinSlugs = new Set(index.filter((s) => s.thin).map((s) => s.slug))
 // ── module graph with stubs (no Supabase, no markdown pipeline) ────────────
 put('compareSlug.mjs', transpile('../src/lib/compareSlug.ts'))
 const dataWith = (pairs) => transpile('../src/data/strainComparisonPairs.ts', [
+  ["import trimmedAutoPairs from './trimmedAutoPairs.json'", 'const trimmedAutoPairs = ' + JSON.stringify(trimmedAutoPairsJson)],
   ["import searchTrafficPairs from './searchTrafficPairs.json'", 'const searchTrafficPairs = ' + JSON.stringify({ ...pairsJson, pairs })],
 ])
 put('pairsData.mjs', dataWith(pairsJson.pairs))

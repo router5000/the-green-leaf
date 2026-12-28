@@ -9,6 +9,7 @@ import { getStrainCatalogSafe } from '@/lib/strainCatalog'
 import { getComparisonPairsForStrain } from '@/lib/strainComparisons'
 import { keyDifferences, compareFaq, parentNames, higher } from '@/lib/compareSummary'
 import { findArticlesForStrain } from '@/lib/strainArticleLinks'
+import { strainContentUpdatedAt, formatContentDate } from '@/lib/contentDates'
 
 /**
  * Shared side-by-side comparison view. Rendered by both
@@ -61,6 +62,8 @@ export type Strain = {
   effects: Effect[]
   terpenes: Terpene[]
   genetics?: { parent_strain_name: string; parent_type: string | null }[] | null
+  created_at?: string | null
+  updated_at?: string | null
 }
 
 // ── Helpers ────────────────────────────────────────────────────────────────
@@ -91,7 +94,7 @@ export const fetchComparePair = cache(async (slugA: string, slugB: string): Prom
   try {
     const { data } = await getSupabase()
       .from('strains')
-      .select('id, name, slug, strain_type, thc_min, thc_max, cbd_min, cbd_max, description, short_description, flavors, difficulty, flowering_time_days, yield_indoor, yield_outdoor, effects(*), terpenes(*), genetics(parent_strain_name, parent_type), ' + SOURCES_EMBED)
+      .select('id, name, slug, strain_type, thc_min, thc_max, cbd_min, cbd_max, description, short_description, flavors, difficulty, flowering_time_days, yield_indoor, yield_outdoor, effects(*), terpenes(*), genetics(parent_strain_name, parent_type), created_at, updated_at, ' + SOURCES_EMBED)
       .in('slug', [slugA, slugB])
       .eq('published', true)
     if (!data || data.length !== 2) return null
@@ -126,6 +129,12 @@ export async function CompareView({ a, b }: { a: Strain; b: Strain }) {
   const differences = keyDifferences(a, b)
   const faq = compareFaq(a, b)
 
+  // Real data date only: the later of the two strains' content updates, using the
+  // same rule as strain pages (seed-only rows have no trustworthy date). Null
+  // when neither strain has one, so nothing is shown or claimed.
+  const strainDates = [strainContentUpdatedAt(a), strainContentUpdatedAt(b)].filter((d): d is string => !!d)
+  const dataUpdatedAt = strainDates.length ? strainDates.sort().at(-1)! : null
+
   // JSON-LD (FAQ text is the same text rendered below)
   const faqSchema = {
     '@context': 'https://schema.org',
@@ -143,8 +152,19 @@ export async function CompareView({ a, b }: { a: Strain; b: Strain }) {
     ],
   }
 
+  // Page-level WebPage node carries dateModified for the comparison itself
+  // (the two strain Thing nodes describe the strains, not this page).
+  const webPageSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: `${a.name} vs ${b.name}`,
+    url: `${baseUrl}/strains/compare/${pageSlug}`,
+    ...(dataUpdatedAt ? { dateModified: dataUpdatedAt } : {}),
+  }
+
   return (
     <div className="min-h-screen bg-[#f0f0f0]">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildStrainSchema(a)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildStrainSchema(b)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
@@ -167,8 +187,21 @@ export async function CompareView({ a, b }: { a: Strain; b: Strain }) {
         <h1 className="font-serif text-4xl md:text-5xl text-gray-900 mb-2">
           {a.name} <span className="text-gray-400">vs</span> {b.name}
         </h1>
-        <p className="text-gray-500 mb-8">
+        <p className="text-gray-500 mb-2">
           How these two strains compare on type, THC, reported effects, terpenes and flavor.
+        </p>
+        <p className="text-sm text-gray-500 mb-8">
+          {dataUpdatedAt && (
+            <>
+              Data updated{' '}
+              <time dateTime={dataUpdatedAt}>{formatContentDate(dataUpdatedAt)}</time>
+              <span aria-hidden="true"> · </span>
+            </>
+          )}
+          How we compile and review strain data:{' '}
+          <Link href="/about" className="text-leaf-700 hover:text-leaf-800 underline underline-offset-2">
+            our editorial process
+          </Link>
         </p>
 
         {/* Strain cards */}

@@ -31,12 +31,14 @@ function transpile(rel, replacements = []) {
 const q = (s) => JSON.stringify(s)
 
 // ── module graph (real allowlist code, stubbed catalog / Supabase) ──────────
+const trimmedAutoPairsJson = JSON.parse(readFileSync(new URL('../src/data/trimmedAutoPairs.json', import.meta.url), 'utf8'))
 const pairsJson = JSON.parse(read('../src/data/searchTrafficPairs.json'))
 const index = JSON.parse(read('../../strain_index.json')).strains
 const catalog = index.map((s) => ({ slug: s.slug, name: s.name, strain_type: 'hybrid', thin: !!s.thin }))
 
 put('compareSlug.mjs', transpile('../src/lib/compareSlug.ts'))
 put('pairsData.mjs', transpile('../src/data/strainComparisonPairs.ts', [
+  ["import trimmedAutoPairs from './trimmedAutoPairs.json'", 'const trimmedAutoPairs = ' + JSON.stringify(trimmedAutoPairsJson)],
   ["import searchTrafficPairs from './searchTrafficPairs.json'", 'const searchTrafficPairs = ' + JSON.stringify(pairsJson)],
 ]))
 // Controllable catalog: tests flip globalThis.__catalog (e.g. [] = Supabase outage).
@@ -54,6 +56,7 @@ put('comparisons.mjs', transpile('../src/lib/strainComparisons.ts', [
 put('compareIndex.mjs', transpile('../src/lib/compareIndex.ts', [["'@/lib/compareSlug'", q(href('compareSlug.mjs'))]]))
 put('compareRobots.mjs', transpile('../src/lib/compareRobots.ts', [
   ["'@/lib/strainCatalog'", q(href('catalogStub.mjs'))],
+  ["'@/lib/compareSlug'", q(href('compareSlug.mjs'))],
   ["'@/lib/strainComparisons'", q(href('comparisons.mjs'))],
   ["'@/lib/compareIndex'", q(href('compareIndex.mjs'))],
 ]))
@@ -212,11 +215,10 @@ test('proxy: allowlisted compare path sends no X-Robots-Tag', async () => {
   assert.equal(res.headers.get('vary'), 'Accept')
 })
 
-test('proxy: non-allowlisted compare path sends X-Robots-Tag: noindex', async () => {
+test('proxy: non-allowlisted compare path is 410 Gone (Phase 2 hard drop)', async () => {
   assert.ok(stranger)
   const res = await call('/strains/compare/' + stranger)
-  assert.equal(tag(res), 'noindex')
-  assert.equal(res.status, 200)
+  assert.equal(res.status, 410)
 })
 
 test('proxy: thin-strain pair and unparseable slug are noindex too', async () => {
@@ -248,9 +250,14 @@ test('proxy: /strains/compare?a=&b= is noindex, nofollow; the bare hub is not', 
   assert.equal(tag(await call('/strains/blue-dream')), null)
 })
 
-test('proxy: markdown variants are not tagged', async () => {
-  assert.equal(tag(await call('/strains/compare/' + stranger + '.md')), null)
-  assert.equal(tag(await call('/strains/compare/' + stranger, { accept: 'text/markdown' })), null)
+test('proxy: markdown variants of a non-allowlisted compare path are 410 too (Phase 2)', async () => {
+  assert.equal((await call('/strains/compare/' + stranger + '.md')).status, 410)
+  assert.equal((await call('/strains/compare/' + stranger, { accept: 'text/markdown' })).status, 410)
+})
+
+test('proxy: markdown variants of an allowlisted compare path are not tagged', async () => {
+  assert.equal(tag(await call('/strains/compare/' + live.slug + '.md')), null)
+  assert.equal(tag(await call('/strains/compare/' + live.slug, { accept: 'text/markdown' })), null)
 })
 
 test('robots.txt does not disallow /strains/compare (Google must crawl to see noindex)', () => {

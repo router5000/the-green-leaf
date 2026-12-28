@@ -1,4 +1,4 @@
-import { COMPARISON_PAIRS, SEARCH_TRAFFIC_PAIRS, MANUAL_SEARCH_PAIRS } from '@/data/strainComparisonPairs'
+import { COMPARISON_PAIRS, SEARCH_TRAFFIC_PAIRS, MANUAL_SEARCH_PAIRS, TRIMMED_AUTO_PAIR_SLUGS } from '@/data/strainComparisonPairs'
 import { isThinStrain, getRelatedStrainsMap, type CatalogStrain } from '@/lib/strainCatalog'
 import { canonicalCompareSlug } from '@/lib/compareSlug'
 
@@ -60,6 +60,7 @@ const memo = new WeakMap<CatalogStrain[], ComparisonPair[]>()
  * popular strain capped at AUTO_PAIRS_PER_POPULAR auto pairings. Strains are
  * processed in a stable hashed order so the cap isn't spent alphabetically.
  * Deterministic; one URL per unordered pair. Empty catalog => curated only.
+ * Trimmed dead auto pairs (TRIMMED_AUTO_PAIR_SLUGS) are removed at the end.
  */
 export function getAllComparisonPairs(catalog: CatalogStrain[]): ComparisonPair[] {
   const cached = memo.get(catalog)
@@ -120,8 +121,14 @@ export function getAllComparisonPairs(catalog: CatalogStrain[]): ComparisonPair[
   for (const [a, b] of MANUAL_SEARCH_PAIRS) {
     if (known(a) && known(b) && !thinSlugs.has(a) && !thinSlugs.has(b)) add(a, b, true)
   }
-  memo.set(catalog, out)
-  return out
+  // Phase 2: drop trimmed dead auto pairs AFTER every pass, so removing them
+  // never lets the auto quotas generate replacement pairs. Only auto pairs
+  // (curated === false) can be trimmed; curated, search-earned and manual
+  // pairs are never removed here.
+  const trimmed = new Set(TRIMMED_AUTO_PAIR_SLUGS)
+  const kept = out.filter((p) => p.curated || !trimmed.has(p.slug))
+  memo.set(catalog, kept)
+  return kept
 }
 
 /**
