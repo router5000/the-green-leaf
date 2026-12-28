@@ -4,11 +4,11 @@ import type { Metadata } from 'next'
 const baseUrl = 'https://strainreport.com'
 
 export const metadata: Metadata = {
-  title: 'About The Strain Report - Our Mission & Expert Sources',
-  description: 'Learn about The Strain Report, our content methodology, expert sources, and commitment to providing accurate, balanced cannabis education.',
+  title: 'About The Strain Report - Our Mission & Editorial Process',
+  description: 'Learn about The Strain Report, our editorial process, and our commitment to providing accurate, balanced cannabis education.',
   openGraph: {
-    title: 'About The Strain Report - Our Mission & Expert Sources',
-    description: 'Learn about The Strain Report, our content methodology, expert sources, and commitment to providing accurate, balanced cannabis education.',
+    title: 'About The Strain Report - Our Mission & Editorial Process',
+    description: 'Learn about The Strain Report, our editorial process, and our commitment to providing accurate, balanced cannabis education.',
     url: `${baseUrl}/about`,
     siteName: 'The Strain Report',
     type: 'website',
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary',
     title: 'About Us - The Strain Report',
-    description: 'Learn about The Strain Report and our expert cannabis education content.',
+    description: 'Learn about The Strain Report and our balanced cannabis education content.',
   },
   alternates: {
     canonical: `${baseUrl}/about`,
@@ -107,58 +107,56 @@ export default function AboutPage() {
               strains, cultivation, consumption methods, health and wellness, and legal developments.
             </p>
 
-            <h2>Content Methodology</h2>
+            <h2>Editorial Process &amp; Methodology</h2>
             <p>
-              Every article on The Strain Report follows a rigorous process to ensure accuracy
-              and usefulness:
+              Every strain profile, comparison, and guide on The Strain Report is built to give
+              readers clear, practical information without hype:
             </p>
             <ol>
               <li>
-                <strong>Research:</strong> Topics are selected based on real search demand and
-                seasonal relevance using Google Trends data.
+                <strong>Topic &amp; Strain Selection:</strong> We focus on the strains, comparisons,
+                and state rules readers actively look up.
               </li>
               <li>
-                <strong>Expert Sources:</strong> Content is informed by peer-reviewed research
-                from the Journal of Cannabis Research, Project CBD, NORML, and established
-                industry publications.
+                <strong>Sourced Reference Data:</strong> Strain genetics, terpene profiles, and legal
+                summaries draw from established cannabis references, state regulatory agencies, and
+                published research. Where lineage or lab ranges vary across breeders and growers, we
+                note the uncertainty rather than guessing.
               </li>
               <li>
-                <strong>Video Verification:</strong> We embed relevant tutorials from trusted
-                YouTube creators to provide visual demonstrations and additional expert perspectives.
+                <strong>Editorial Review &amp; AI Assistance:</strong> We use modern research and
+                writing tools, including AI, to help organize reference data and draft educational
+                guides. Content is reviewed against source material for accuracy, clarity, and
+                non-medical framing before publication.
               </li>
               <li>
-                <strong>Quality Assurance:</strong> Each article undergoes multi-dimensional
-                evaluation for factual accuracy, actionability, SEO optimization, and proper
-                source citation.
-              </li>
-              <li>
-                <strong>Regular Updates:</strong> Articles are monitored for freshness and updated
-                when new research, regulations, or best practices emerge.
+                <strong>Ongoing Corrections &amp; Updates:</strong> Laws and strain data change. We
+                update pages as regulations shift and welcome reader corrections at{' '}
+                <a href="mailto:info@strainreport.com" className="text-leaf-600 hover:text-leaf-800">
+                  info@strainreport.com
+                </a>.
               </li>
             </ol>
 
             <h2>What We Cover</h2>
             <ul>
-              <li><strong>Strains & Genetics:</strong> Indica, sativa, hybrid profiles, terpene guides, and strain reviews</li>
-              <li><strong>Growing & Cultivation:</strong> Indoor, outdoor, hydroponics, soil, lighting, and nutrient schedules</li>
-              <li><strong>Consumption Methods:</strong> Smoking, edibles, tinctures, vaping, topicals, and concentrates</li>
-              <li><strong>Health & Wellness:</strong> CBD benefits, medical cannabis, pain relief, anxiety, and sleep</li>
-              <li><strong>Legal & Industry:</strong> State-by-state laws, legalization news, regulations, and licensing</li>
-              <li><strong>Culture & Lifestyle:</strong> History, recipes, events, travel guides, and accessories</li>
+              <li>
+                <strong>Strains &amp; Genetics:</strong> Indica, sativa, and hybrid profiles, lineage
+                notes, terpene breakdowns, and side-by-side strain comparisons.
+              </li>
+              <li>
+                <strong>State Laws:</strong> Plain-English summaries of state-by-state cannabis rules
+                and possession limits, linked to official statutes where applicable.
+              </li>
+              <li>
+                <strong>Consumption &amp; Formats:</strong> Flower, concentrates, edibles, tinctures,
+                and potency basics explained for everyday consumers.
+              </li>
+              <li>
+                <strong>Cannabis Science:</strong> How cannabinoids, terpenes, and lab testing work,
+                framed strictly as general education rather than medical advice.
+              </li>
             </ul>
-
-            <h2>AI-Assisted Content</h2>
-            <p>
-              The Strain Report uses AI technology to assist in content creation. Our articles are
-              generated with the help of large language models and then verified against expert
-              sources. This approach allows us to produce comprehensive guides at scale while
-              maintaining accuracy through our citation and quality assurance process.
-            </p>
-            <p>
-              All factual claims in our articles are supported by citations from peer-reviewed
-              research, government agencies, or established industry sources. We are transparent
-              about our methodology because we believe readers deserve to know how content is produced.
-            </p>
 
             <h2>Legal Disclaimer</h2>
             <p>
