@@ -24,6 +24,7 @@ const CONTENT_DATE_GROUPS = {
   terpenes: ['src/app/terpenes', 'src/lib/terpenes.ts'],
   home: ['src/app/page.tsx', 'src/components/ui/Showcase2.tsx', 'src/components/GlobeSection.tsx'],
   about: ['src/app/about'],
+  methodology: ['src/app/methodology'],
   contact: ['src/app/contact'],
   privacy: ['src/app/privacy-policy'],
   terms: ['src/app/terms-of-service'],

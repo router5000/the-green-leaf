@@ -31,6 +31,8 @@ Not a fit for: medical diagnosis or dosing advice, legal advice, buying cannabis
 - [Strains](https://strainreport.com/strains): Strain profiles, A–Z index, indica/sativa/hybrid hubs
 - [Terpenes](https://strainreport.com/terpenes): Terpene guides
 - [State Laws](https://strainreport.com/states): Cannabis laws for all 50 states
+- [Methodology](https://strainreport.com/methodology): Where strain THC ranges, effects and terpene data come from and how they are checked
+- [About & editorial policy](https://strainreport.com/about): Sourcing standard, fact-checking and corrections
 
 - [All Articles](https://strainreport.com/articles): Complete index of cannabis guides
 - [Videos](https://strainreport.com/videos): Curated YouTube video tutorials from trusted creators

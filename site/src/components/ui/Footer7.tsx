@@ -17,6 +17,7 @@ const resourceLinks = [
   { label: "Terpenes", href: "/terpenes" },
   { label: "States",   href: "/states" },
   { label: "About",    href: "/about" },
+  { label: "Methodology", href: "/methodology" },
 ];
 
 export default function Footer7() {

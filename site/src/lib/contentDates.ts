@@ -7,7 +7,7 @@
  */
 export type ContentDateGroup =
   | 'strain' | 'strainHub' | 'compare' | 'states' | 'terpenes' | 'home'
-  | 'about' | 'contact' | 'privacy' | 'terms' | 'affiliate' | 'videos' | 'topics' | 'articles'
+  | 'about' | 'methodology' | 'contact' | 'privacy' | 'terms' | 'affiliate' | 'videos' | 'topics' | 'articles'
 
 type Raw = Partial<Record<ContentDateGroup | 'build', string>>
 
