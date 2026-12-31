@@ -6,7 +6,9 @@ import { findArticlesForStrain } from '@/lib/strainArticleLinks'
 import RelatedArticlesForStrain from '@/components/RelatedArticlesForStrain'
 import { formatPctRange } from '@/lib/formatRange'
 import { strainContentUpdatedAt, formatContentDate } from '@/lib/contentDates'
-import { hideUnsourced, SOURCES_EMBED } from '@/lib/sourcedFields'
+import { hideUnsourced, SOURCES_DETAIL_EMBED, groupStrainCitations, type StrainSourceRow } from '@/lib/sourcedFields'
+import StrainSources from '@/components/StrainSources'
+import MedicalDisclaimer from '@/components/MedicalDisclaimer'
 export { generateMetadata } from '@/lib/strainMetaDescription'
 
 import { StrainCompareButton } from '@/components/CompareNav'
@@ -96,6 +98,7 @@ type Strain = {
   effects: Effect[]
   terpenes: Terpene[]
   genetics: Genetic[]
+  strain_sources?: StrainSourceRow[] | null
 }
 
 // ── Page ───────────────────────────────────────────────────────────────────
@@ -117,7 +120,7 @@ export default async function StrainDetailPage({
         effects(*),
         terpenes(*),
         genetics(*),
-        ${SOURCES_EMBED}
+        ${SOURCES_DETAIL_EMBED}
       `)
       .eq('slug', slug)
       .eq('published', true)
@@ -131,6 +134,7 @@ export default async function StrainDetailPage({
 
   const s = hideUnsourced(strain as unknown as Strain)
   const contentUpdatedAt = strainContentUpdatedAt(s)
+  const citations = groupStrainCitations(s.strain_sources)
   const relatedArticles = findArticlesForStrain(s.slug)
   const catalog = await getStrainCatalogSafe()
   const nameIndex = buildNameIndex(catalog)
@@ -237,6 +241,11 @@ export default async function StrainDetailPage({
           {s.origin_country && (
             <StatPill label="Origin" value={s.origin_country} />
           )}
+          {s.thc_min != null && s.thc_max != null && (
+            <Link href="/methodology#thc-ranges" className="self-center text-xs text-leaf-700 hover:text-leaf-800">
+              How we report THC ranges
+            </Link>
+          )}
         </div>
 
         {/* Compare with another strain (button: no crawlable ?compare= URL) */}
@@ -274,6 +283,11 @@ export default async function StrainDetailPage({
             {/* Effects */}
             {s.effects && s.effects.length > 0 && (
               <Section title="Effects">
+                <p className="text-sm text-gray-500 mb-4">
+                  Effects are what consumers and published strain references commonly report, not clinical
+                  findings, and they vary from person to person.{' '}
+                  <Link href="/methodology#effects" className="text-leaf-700 hover:text-leaf-800">How we compile effects</Link>
+                </p>
                 <div className="flex flex-col gap-5">
                   {(['positive', 'medical', 'negative'] as const).map((type) => {
                     const group = effectsByType[type]
@@ -365,6 +379,11 @@ export default async function StrainDetailPage({
                 </div>
               </Section>
             )}
+
+            {/* Citations from strain_sources (renders nothing when there are none) */}
+            <StrainSources strainName={s.name} citations={citations} />
+
+            <MedicalDisclaimer />
 
             {/* Related strains (internal links between profiles) */}
             {relatedStrains.length > 0 && (
