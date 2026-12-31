@@ -179,10 +179,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       }
     })
 
-  // Comparison pages: curated pairs + auto pairs (same set the strain pages
-  // link to). lastmod = newest of the template and both strains' data.
+  // Comparison pages: only the curated, indexable set (hub pairs + pairs with
+  // real search demand; see getAllComparisonPairs). Pairs with a thin strain are
+  // noindex, so they stay out of the sitemap too.
   const contentAtBySlug = new Map(catalog.map((s) => [s.slug, strainContentUpdatedAt(s)]))
-  const comparisonPages: MetadataRoute.Sitemap = getAllComparisonPairs(catalog).map((p) => ({
+  const thinSlugs = new Set(catalog.filter(isThinStrain).map((s) => s.slug))
+  const comparisonPages: MetadataRoute.Sitemap = getAllComparisonPairs(catalog)
+    .filter((p) => !thinSlugs.has(p.a) && !thinSlugs.has(p.b))
+    .map((p) => ({
     url: `${baseUrl}/strains/compare/${p.slug}`,
     lastModified: latestDate(compareTpl, contentAtBySlug.get(p.a), contentAtBySlug.get(p.b)),
     changeFrequency: 'monthly',
