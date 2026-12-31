@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { hasTerpeneHub } from '@/lib/terpenes'
 import { findArticlesForStrain } from '@/lib/strainArticleLinks'
 import RelatedArticlesForStrain from '@/components/RelatedArticlesForStrain'
-import { formatPctRange, describePctRange } from '@/lib/formatRange'
+import { formatPctRange } from '@/lib/formatRange'
 import { strainContentUpdatedAt, formatContentDate } from '@/lib/contentDates'
 import { hideUnsourced, SOURCES_EMBED } from '@/lib/sourcedFields'
 export { generateMetadata } from '@/lib/strainMetaDescription'
@@ -154,9 +154,6 @@ export default async function StrainDetailPage({
   const maxTerpene = Math.max(...(s.terpenes ?? []).map((t) => t.percentage ?? 0), 0.01)
 
   // ── JSON-LD schemas ─────────────────────────────────────────────────────
-  const positiveEffects = (effectsByType.positive ?? []).slice(0, 5).map((e) => e.effect_name)
-  const medicalEffects  = (effectsByType.medical  ?? []).slice(0, 5).map((e) => e.effect_name)
-  const topTerpenes     = [...(s.terpenes ?? [])].sort((a, b) => (b.percentage ?? 0) - (a.percentage ?? 0)).slice(0, 5)
 
   const productProps: { name: string; value: string }[] = []
   if (s.thc_min != null && s.thc_max != null) productProps.push({ name: 'THC', value: formatPctRange(s.thc_min, s.thc_max, { sep: '-' })! })
@@ -182,54 +179,8 @@ export default async function StrainDetailPage({
     ...(contentUpdatedAt ? { dateModified: contentUpdatedAt } : {}),
   }
 
-  // FAQ Q&As (skip any with no source data)
-  const faqEntries: { name: string; text: string }[] = []
-  if (positiveEffects.length)
-    faqEntries.push({
-      name: `What are the effects of ${s.name}?`,
-      text: `${s.name} is known for effects including ${positiveEffects.join(', ')}.`,
-    })
-  if (topTerpenes.length)
-    faqEntries.push({
-      name: `What terpenes does ${s.name} have?`,
-      text: `The dominant terpenes in ${s.name} are ${topTerpenes
-        .map((t) => `${t.terpene_name}${t.percentage != null ? ` (${t.percentage.toFixed(2)}%)` : ''}`)
-        .join(', ')}.`,
-    })
-  if (s.thc_min != null && s.thc_max != null) {
-    const cbdPart = (s.cbd_min != null && s.cbd_max != null)
-      ? ` CBD is typically ${describePctRange(s.cbd_min, s.cbd_max)}.`
-      : ''
-    faqEntries.push({
-      name: `How strong is ${s.name}?`,
-      text: `${s.name} has reported THC levels of ${describePctRange(s.thc_min, s.thc_max)}.${cbdPart}`,
-    })
-  }
-  faqEntries.push({
-    name: `Is ${s.name} indica, sativa, or hybrid?`,
-    text: `${s.name} is a ${s.strain_type} strain${
-      s.strain_type === 'indica'
-        ? ', typically producing relaxing, body-focused effects.'
-        : s.strain_type === 'sativa'
-          ? ', typically producing energizing, cerebral effects.'
-          : ', combining both indica and sativa effects for a balanced profile.'
-    }`,
-  })
-  if (medicalEffects.length)
-    faqEntries.push({
-      name: `What is ${s.name} good for?`,
-      text: `${s.name} is commonly used for ${medicalEffects.join(', ')}.`,
-    })
-
-  const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqEntries.map((f) => ({
-      '@type': 'Question',
-      name: f.name,
-      acceptedAnswer: { '@type': 'Answer', text: f.text },
-    })),
-  }
+  // No FAQPage JSON-LD: the old Q&As were templated and not shown on the page,
+  // which Google's structured-data guidelines don't allow.
 
   const typeLabel = s.strain_type.charAt(0).toUpperCase() + s.strain_type.slice(1)
   const breadcrumbSchema = {
@@ -246,7 +197,6 @@ export default async function StrainDetailPage({
   return (
     <div className="min-h-screen bg-[#f0f0f0]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(strainSchema) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       <div className="px-4 sm:px-6 md:px-[160px] pt-10 pb-16">

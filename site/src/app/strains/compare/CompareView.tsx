@@ -7,7 +7,7 @@ import { hideUnsourced, SOURCES_EMBED } from '@/lib/sourcedFields'
 import { canonicalCompareSlug } from '@/lib/compareSlug'
 import { getStrainCatalogSafe } from '@/lib/strainCatalog'
 import { getComparisonPairsForStrain } from '@/lib/strainComparisons'
-import { keyDifferences, compareFaq, parentNames, higher } from '@/lib/compareSummary'
+import { keyDifferences, parentNames, higher } from '@/lib/compareSummary'
 import { findArticlesForStrain } from '@/lib/strainArticleLinks'
 
 /**
@@ -124,14 +124,8 @@ export async function CompareView({ a, b }: { a: Strain; b: Strain }) {
   const relatedB = relatedFor(b)
 
   const differences = keyDifferences(a, b)
-  const faq = compareFaq(a, b)
-
-  // JSON-LD (FAQ text is the same text rendered below)
-  const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
-  }
+  // No FAQ block / FAQPage markup: the old three questions were sentence
+  // templates that repeated the cards and key differences on every pair.
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -147,7 +141,6 @@ export async function CompareView({ a, b }: { a: Strain; b: Strain }) {
     <div className="min-h-screen bg-[#f0f0f0]">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildStrainSchema(a)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildStrainSchema(b)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       <div className="px-4 sm:px-6 md:px-[160px] pt-10 pb-16">
@@ -201,19 +194,6 @@ export async function CompareView({ a, b }: { a: Strain; b: Strain }) {
             </p>
           </div>
           <CompareTable a={a} b={b} />
-        </section>
-
-        {/* FAQ (same text as the FAQPage JSON-LD) */}
-        <section className="bg-white rounded-xl border border-gray-200 p-6 mb-6" aria-labelledby="faq">
-          <h2 id="faq" className="font-serif text-2xl text-gray-900 mb-4">Common questions</h2>
-          <div className="divide-y divide-gray-100">
-            {faq.map((f) => (
-              <div key={f.q} className="py-4 first:pt-0 last:pb-0">
-                <h3 className="font-semibold text-gray-900 mb-1">{f.q}</h3>
-                <p className="text-gray-700 leading-relaxed">{f.a}</p>
-              </div>
-            ))}
-          </div>
         </section>
 
         {/* Related comparisons (only pairs from the shared list, so every link is in the sitemap) */}
