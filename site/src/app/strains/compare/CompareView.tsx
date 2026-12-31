@@ -194,6 +194,10 @@ export async function CompareView({ a, b }: { a: Strain; b: Strain }) {
             </p>
           </div>
           <CompareTable a={a} b={b} />
+          <p className="px-6 pb-5 text-xs text-gray-500">
+            Values come from each strain&apos;s profile, where the sources are listed.{' '}
+            <Link href="/methodology" className="text-leaf-700 hover:text-leaf-800">How we compile strain data</Link>
+          </p>
         </section>
 
         {/* Related comparisons (only pairs from the shared list, so every link is in the sitemap) */}

@@ -20,6 +20,8 @@ import {
   PrintableChecklist
 } from '@/components/ArticleContent'
 import ShareButtons from '@/components/ShareButtons'
+import MedicalDisclaimer from '@/components/MedicalDisclaimer'
+import Link from 'next/link'
 import ReadingProgress from '@/components/ReadingProgress'
 import RelatedStrainCard from '@/components/RelatedStrainCard'
 import RelatedComparisons, { type RelatedComparisonItem } from '@/components/RelatedComparisons'
@@ -447,6 +449,9 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <TLDRSummary summary={post.tldr} />
             )}
 
+            {/* Same medical disclaimer as the footer, in-content on every article */}
+            <MedicalDisclaimer className="my-8" />
+
             {/* Strain profile + terpene hubs (SEO cross-links) */}
             {strainLink && <RelatedStrainCard link={strainLink} />}
             <RelatedComparisons
@@ -478,6 +483,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
 
             {/* Last Updated - freshness signal */}
             <LastUpdated date={post.last_updated || post.generated_at} />
+            <p className="mt-2 text-sm text-gray-500">
+              How we research, source and correct articles:{' '}
+              <Link href="/about#editorial-policy" className="text-leaf-700 hover:text-leaf-800">editorial policy</Link>
+            </p>
           </footer>
         </div>
       </article>
