@@ -4,11 +4,11 @@ import type { Metadata } from 'next'
 const baseUrl = 'https://strainreport.com'
 
 export const metadata: Metadata = {
-  title: 'About The Strain Report - Our Mission & Expert Sources',
-  description: 'Learn about The Strain Report, our content methodology, expert sources, and commitment to providing accurate, balanced cannabis education.',
+  title: 'About The Strain Report: Mission & Editorial Policy',
+  description: 'About The Strain Report: our mission, editorial policy, sourcing standard, how we check facts, and how to request a correction.',
   openGraph: {
-    title: 'About The Strain Report - Our Mission & Expert Sources',
-    description: 'Learn about The Strain Report, our content methodology, expert sources, and commitment to providing accurate, balanced cannabis education.',
+    title: 'About The Strain Report: Mission & Editorial Policy',
+    description: 'About The Strain Report: our mission, editorial policy, sourcing standard, how we check facts, and how to request a correction.',
     url: `${baseUrl}/about`,
     siteName: 'The Strain Report',
     type: 'website',
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary',
     title: 'About Us - The Strain Report',
-    description: 'Learn about The Strain Report and our expert cannabis education content.',
+    description: 'Our mission, editorial policy, sourcing standard and corrections process.',
   },
   alternates: {
     canonical: `${baseUrl}/about`,
@@ -107,35 +107,56 @@ export default function AboutPage() {
               strains, cultivation, consumption methods, health and wellness, and legal developments.
             </p>
 
-            <h2>Content Methodology</h2>
+            <h2 id="editorial-policy">Editorial Policy</h2>
             <p>
-              Every article on The Strain Report follows a rigorous process to ensure accuracy
-              and usefulness:
+              We write for people trying to understand cannabis: what a strain is like, how to grow or use it
+              responsibly, what the research says, and what the law allows where they live. Our job is to answer
+              those questions plainly, show where the information comes from, and fix it when it is wrong.
             </p>
-            <ol>
+
+            <h3>Sourcing standard</h3>
+            <ul>
               <li>
-                <strong>Research:</strong> Topics are selected based on real search demand and
-                seasonal relevance using Google Trends data.
+                <strong>Articles</strong> cite their sources inline: peer-reviewed research, government and
+                public-health agencies, and established industry publications. Cited links must go to the specific
+                page that supports the claim, not a homepage.
               </li>
               <li>
-                <strong>Expert Sources:</strong> Content is informed by peer-reviewed research
-                from the Journal of Cannabis Research, Project CBD, NORML, and established
-                industry publications.
+                <strong>Strain profiles</strong> are built from published strain references, breeder and seed-bank
+                pages, and lab or press coverage. Each fact is stored with the page that supports it, and profiles
+                list those pages in a Sources section. Our <Link href="/methodology" className="text-leaf-600 hover:text-leaf-800">data
+                methodology</Link> explains where THC ranges, reported effects and terpene data come from.
               </li>
               <li>
-                <strong>Video Verification:</strong> We embed relevant tutorials from trusted
-                YouTube creators to provide visual demonstrations and additional expert perspectives.
+                <strong>State law pages</strong> link to official state sources and are general information, not
+                legal advice.
               </li>
-              <li>
-                <strong>Quality Assurance:</strong> Each article undergoes multi-dimensional
-                evaluation for factual accuracy, actionability, SEO optimization, and proper
-                source citation.
-              </li>
-              <li>
-                <strong>Regular Updates:</strong> Articles are monitored for freshness and updated
-                when new research, regulations, or best practices emerge.
-              </li>
-            </ol>
+            </ul>
+
+            <h3>How claims are checked</h3>
+            <ul>
+              <li>Before a page is published, every cited link is checked to make sure it loads and points to a specific page.</li>
+              <li>Numbers, awards and lineage claims have to match the text of the source they cite.</li>
+              <li>THC figures are presented as reported ranges with a source, never as guarantees.</li>
+              <li>We do not make medical claims. Health-related content describes what research and consumers report and points readers to a healthcare professional.</li>
+              <li>Affiliate relationships never decide what we say about a product or strain.</li>
+            </ul>
+
+            <h3>Corrections</h3>
+            <p>
+              If you find an error, an outdated fact or a broken source, email{' '}
+              <a href="mailto:info@strainreport.com" className="text-leaf-600 hover:text-leaf-800">info@strainreport.com</a>{' '}
+              or use our <Link href="/contact" className="text-leaf-600 hover:text-leaf-800">contact page</Link>. Please include
+              the page and, if you can, a source. We review reports, correct verified errors, and a page&apos;s updated
+              date changes when its content does.
+            </p>
+
+            <h3>Updates</h3>
+            <p>
+              Published articles and the sources they cite are re-checked on a regular weekly schedule for broken
+              links and unsupported claims. Pages are revised when new research, regulations or best practices
+              emerge, and pages show an updated date when their content changes.
+            </p>
 
             <h2>What We Cover</h2>
             <ul>
@@ -146,19 +167,6 @@ export default function AboutPage() {
               <li><strong>Legal & Industry:</strong> State-by-state laws, legalization news, regulations, and licensing</li>
               <li><strong>Culture & Lifestyle:</strong> History, recipes, events, travel guides, and accessories</li>
             </ul>
-
-            <h2>AI-Assisted Content</h2>
-            <p>
-              The Strain Report uses AI technology to assist in content creation. Our articles are
-              generated with the help of large language models and then verified against expert
-              sources. This approach allows us to produce comprehensive guides at scale while
-              maintaining accuracy through our citation and quality assurance process.
-            </p>
-            <p>
-              All factual claims in our articles are supported by citations from peer-reviewed
-              research, government agencies, or established industry sources. We are transparent
-              about our methodology because we believe readers deserve to know how content is produced.
-            </p>
 
             <h2>Legal Disclaimer</h2>
             <p>
