@@ -52,3 +52,15 @@ test('latestDate still picks the newest input', () => {
   const d = latestDate('2026-01-01', '2026-11-08T17:24:35.554Z', null)
   assert.equal(d.toISOString(), '2026-11-08T17:24:35.554Z')
 })
+
+test('latestDate with no valid input is undefined (no build-time fallback)', () => {
+  assert.equal(latestDate(null, undefined, 'not a date'), undefined)
+})
+
+test('sitemap never uses the build time or template dates for lastmod', () => {
+  const sm = readFileSync(new URL('../src/app/sitemap.ts', import.meta.url), 'utf8')
+  assert.equal(/new Date\(\)/.test(sm), false)
+  assert.equal(/templateDate/.test(sm), false)
+  const cfg = readFileSync(new URL('../next.config.js', import.meta.url), 'utf8')
+  assert.equal(/BUILD_DATE/.test(cfg), false)
+})
