@@ -51,3 +51,93 @@ export function hideUnsourced<T extends object>(input: T): T {
   }
   return out as T
 }
+
+// ── Visible citations ("Sources" block on strain profiles) ─────────────────
+
+/** Embed with the columns needed to render citations (superset of SOURCES_EMBED,
+ *  so hideUnsourced() keeps working on rows fetched with it). */
+export const SOURCES_DETAIL_EMBED =
+  'strain_sources!strain_sources_strain_id_fkey(field, source_url, source_name, retrieved_at)'
+
+export type StrainSourceRow = {
+  field: string
+  source_url?: string | null
+  source_name?: string | null
+  retrieved_at?: string | null
+}
+
+export type StrainCitation = {
+  url: string
+  name: string
+  /** Human labels for the claims this source backs, in display order. */
+  claims: string[]
+  retrievedAt: string | null
+}
+
+/** strain_sources.field -> the claim it backs, as shown to readers. */
+const FIELD_LABELS: Record<string, string> = {
+  description: 'overview (history, breeder & background)',
+  short_description: 'overview (history, breeder & background)',
+  strain_type: 'indica/sativa/hybrid type',
+  thc: 'THC range',
+  cbd: 'CBD range',
+  genetics: 'genetics & lineage',
+  aka: 'alternate names',
+  effects: 'reported effects',
+  terpenes: 'terpenes',
+  terpene_pct: 'terpene percentages',
+  terpene_percentages: 'terpene percentages',
+  flavors: 'flavor & aroma',
+  aromas: 'flavor & aroma',
+  colors: 'appearance',
+  origin_country: 'origin',
+  flowering_time_days: 'grow info (flowering, yield, height)',
+  yield_indoor: 'grow info (flowering, yield, height)',
+  yield_outdoor: 'grow info (flowering, yield, height)',
+  height_indoor: 'grow info (flowering, yield, height)',
+  height_outdoor: 'grow info (flowering, yield, height)',
+  difficulty: 'grow info (flowering, yield, height)',
+}
+const LABEL_ORDER = [...new Set(Object.values(FIELD_LABELS))]
+
+function hostLabel(url: string): string | null {
+  try {
+    const u = new URL(url)
+    if (u.protocol !== 'https:' && u.protocol !== 'http:') return null
+    return u.hostname.replace(/^www\./, '')
+  } catch {
+    return null
+  }
+}
+
+/**
+ * Groups strain_sources rows into one citation per source URL, listing the
+ * claims each backs. Only real stored rows are used: rows without a valid
+ * http(s) URL are dropped, nothing is synthesized. Returns [] when there are
+ * no usable rows, so callers can skip rendering an empty block.
+ */
+export function groupStrainCitations(rows: StrainSourceRow[] | null | undefined): StrainCitation[] {
+  const byUrl = new Map<string, { name: string; claims: Set<string>; retrievedAt: string | null }>()
+  for (const r of rows ?? []) {
+    const url = r.source_url?.trim()
+    if (!url) continue
+    const host = hostLabel(url)
+    if (!host) continue
+    const entry = byUrl.get(url) ?? { name: r.source_name?.trim() || host, claims: new Set<string>(), retrievedAt: null }
+    entry.claims.add(FIELD_LABELS[r.field] ?? r.field.replace(/_/g, ' '))
+    if (r.retrieved_at && (!entry.retrievedAt || r.retrieved_at > entry.retrievedAt)) entry.retrievedAt = r.retrieved_at
+    byUrl.set(url, entry)
+  }
+  const rank = (label: string) => {
+    const i = LABEL_ORDER.indexOf(label)
+    return i === -1 ? LABEL_ORDER.length : i
+  }
+  return [...byUrl.entries()]
+    .map(([url, e]) => ({
+      url,
+      name: e.name,
+      claims: [...e.claims].sort((x, y) => rank(x) - rank(y)),
+      retrievedAt: e.retrievedAt,
+    }))
+    .sort((x, y) => y.claims.length - x.claims.length || x.name.localeCompare(y.name) || x.url.localeCompare(y.url))
+}

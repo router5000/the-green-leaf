@@ -1,41 +1,43 @@
 const { execSync } = require('child_process')
 
-// Build-time "template last changed" dates for sitemap lastmod (see
+// Build-time "content last changed" dates for sitemap lastmod (see
 // src/lib/contentDates.ts). Each group is the newest git commit date that
-// touched any of its paths; falls back to the build date when git history is
-// unavailable (e.g. no .git or the paths predate a shallow clone).
-const BUILD_DATE = new Date().toISOString()
+// touched the files holding that page's CONTENT (data files, or the page file
+// itself for hand-written pages). Shared templates/components are deliberately
+// NOT included: a layout or styling change is not a content change, and bumping
+// hundreds of lastmods at once teaches Google to ignore them. When git history
+// is unavailable (no .git, or the paths predate a shallow clone) the group is
+// omitted and the sitemap leaves lastmod out instead of using the build time.
 function gitDate(paths) {
   try {
     const out = execSync(`git log -1 --format=%cI -- ${paths.map((p) => `"${p}"`).join(' ')}`, {
       cwd: __dirname,
       stdio: ['ignore', 'pipe', 'ignore'],
     }).toString().trim()
-    return out ? new Date(out).toISOString() : BUILD_DATE
+    return out ? new Date(out).toISOString() : null
   } catch {
-    return BUILD_DATE
+    return null
   }
 }
 const CONTENT_DATE_GROUPS = {
-  strain: ['src/app/strains/[slug]', 'src/lib/strainCatalog.ts', 'src/lib/strainMetaDescription.ts', 'src/lib/formatRange.ts', 'src/lib/strainArticleLinks.ts', 'src/components/RelatedArticlesForStrain.tsx'],
-  strainHub: ['src/app/strains/page.tsx', 'src/app/strains/indica', 'src/app/strains/sativa', 'src/app/strains/hybrid', 'src/app/strains/a-z', 'src/components/StrainsListing.tsx', 'src/components/StrainCard.tsx'],
-  compare: ['src/app/strains/compare', 'src/data/strainComparisonPairs.ts', 'src/lib/strainComparisons.ts', 'src/lib/formatRange.ts'],
-  states: ['src/app/states', 'src/data/statesData.ts', 'src/data/statesContent.ts', 'src/data/statesCompare.ts'],
-  terpenes: ['src/app/terpenes', 'src/lib/terpenes.ts'],
-  home: ['src/app/page.tsx', 'src/components/ui/Showcase2.tsx', 'src/components/GlobeSection.tsx'],
-  about: ['src/app/about'],
-  contact: ['src/app/contact'],
-  privacy: ['src/app/privacy-policy'],
-  terms: ['src/app/terms-of-service'],
-  affiliate: ['src/app/affiliate-disclosure'],
-  videos: ['src/app/videos'],
-  topics: ['src/app/topics'],
-  articles: ['src/app/articles'],
+  states: ['src/data/statesData.ts', 'src/data/statesContent.ts', 'src/data/statesCompare.ts'],
+  terpenes: ['src/lib/terpenes.ts'],
+  about: ['src/app/about/page.tsx'],
+  methodology: ['src/app/methodology/page.tsx'],
+  contact: ['src/app/contact/page.tsx'],
+  privacy: ['src/app/privacy-policy/page.tsx'],
+  terms: ['src/app/terms-of-service/page.tsx'],
+  affiliate: ['src/app/affiliate-disclosure/page.tsx'],
+  topics: ['src/app/topics/topicClusters.ts'],
+  compareHub: ['src/data/strainComparisonPairs.ts', 'src/data/searchTrafficPairs.json'],
 }
-const CONTENT_DATES = JSON.stringify({
-  build: BUILD_DATE,
-  ...Object.fromEntries(Object.entries(CONTENT_DATE_GROUPS).map(([k, paths]) => [k, gitDate(paths)])),
-})
+const CONTENT_DATES = JSON.stringify(
+  Object.fromEntries(
+    Object.entries(CONTENT_DATE_GROUPS)
+      .map(([k, paths]) => [k, gitDate(paths)])
+      .filter(([, v]) => v),
+  ),
+)
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {

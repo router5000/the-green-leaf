@@ -34,7 +34,7 @@ export default function VideosGrid({ videos }: VideosGridProps) {
           No videos yet
         </h2>
         <p className="text-gray-600">
-          Videos will appear here once articles are generated with YouTube content.
+          Videos will appear here once articles include YouTube content.
         </p>
       </div>
     )

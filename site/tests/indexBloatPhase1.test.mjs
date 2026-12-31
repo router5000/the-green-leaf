@@ -83,7 +83,7 @@ test('sitemap.ts builds compare URLs only from getAllComparisonPairs', () => {
   const src = read('../src/app/sitemap.ts')
   const pairTemplate = BT + DOLLAR_BRACE + 'baseUrl}/strains/compare/' + DOLLAR_BRACE + 'p.slug}' + BT
   assert.equal(src.split(pairTemplate).length - 1, 1, 'exactly one pair-URL template in sitemap.ts')
-  assert.ok(src.includes('getAllComparisonPairs(catalog).map((p) => ({'), 'compare entries come from the allowlist')
+  assert.ok(/getAllComparisonPairs\(catalog\)\s*\.filter\([^\n]*thinSlugs[^\n]*\)\s*\.map\(\(p\) => \(\{/.test(src), 'compare entries come from the allowlist, minus thin pairs')
   assert.equal(src.includes('?a='), false)
 })
 
@@ -212,16 +212,16 @@ test('proxy: allowlisted compare path sends no X-Robots-Tag', async () => {
   assert.equal(res.headers.get('vary'), 'Accept')
 })
 
-test('proxy: non-allowlisted compare path sends X-Robots-Tag: noindex', async () => {
+test('proxy: non-allowlisted compare path sends X-Robots-Tag: noindex, follow', async () => {
   assert.ok(stranger)
   const res = await call('/strains/compare/' + stranger)
-  assert.equal(tag(res), 'noindex')
+  assert.equal(tag(res), 'noindex, follow')
   assert.equal(res.status, 200)
 })
 
 test('proxy: thin-strain pair and unparseable slug are noindex too', async () => {
-  if (thinPair) assert.equal(tag(await call('/strains/compare/' + thinPair.slug)), 'noindex')
-  assert.equal(tag(await call('/strains/compare/not-a-pair')), 'noindex')
+  if (thinPair) assert.equal(tag(await call('/strains/compare/' + thinPair.slug)), 'noindex, follow')
+  assert.equal(tag(await call('/strains/compare/not-a-pair')), 'noindex, follow')
 })
 
 test('proxy: reverse order still 301s to the canonical path (no header on the redirect)', async () => {
@@ -352,4 +352,26 @@ test('/disclaimer.md redirects to the Terms markdown variant instead of serving 
   assert.ok(r)
   assert.equal(r.statusCode, 301)
   assert.equal(r.destination, '/terms-of-service.md')
+})
+
+
+// ── Core-update cleanup (Dec 2026): curated compare set only ───────────────
+
+test('compare allowlist = hub pairs + Search Console / manual demand pairs; no auto-generated pairs', () => {
+  const key = (a, b) => [a, b].sort().join('|')
+  const hubSrc = read('../src/data/strainComparisonPairs.ts')
+  const hub = [...hubSrc.matchAll(/\['([a-z0-9-]+)',\s*'([a-z0-9-]+)'\]/g)].map((m) => key(m[1], m[2]))
+  const demand = JSON.parse(read('../src/data/searchTrafficPairs.json')).pairs.map((p) => key(p.a, p.b))
+  const curated = new Set([...hub, ...demand])
+  for (const p of pairs) assert.ok(curated.has(key(p.a, p.b)), 'not a curated pair: ' + p.slug)
+  assert.ok(pairs.length <= curated.size)
+  assert.equal(read('../src/lib/strainComparisons.ts').includes('AUTO_PAIRS_PER_STRAIN'), false)
+})
+
+test('strain pages link at most 3 compare pairs, all curated', () => {
+  for (const s of catalog) {
+    const links = getComparisonPairsForStrain(s.slug, catalog)
+    assert.ok(links.length <= 3, s.slug + ' links ' + links.length)
+    for (const p of links) assert.ok(allowed.has(p.slug), p.slug)
+  }
 })

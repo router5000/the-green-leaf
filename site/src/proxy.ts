@@ -42,13 +42,13 @@ export async function proxy(req: NextRequest) {
   // X-Robots-Tag mirrors the page's <meta robots> as an HTTP header so Google sees
   // noindex without rendering. Kept crawlable in robots.txt on purpose: a
   // Disallow would stop Google from ever fetching the page to see the noindex.
-  //  - /strains/compare/<a>-vs-<b>: noindex only when the pair is NOT on the
+  //  - /strains/compare/<a>-vs-<b>: noindex, follow only when the pair is NOT on the
   //    allowlist (allowlisted pairs send no header). Fails open if the catalog
   //    can't be loaded.
   //  - /strains/compare?a=&b=: always noindex,nofollow.
   let robotsTag: string | null = null
   if (compareMatch && !compareMatch[2] && !wantsMarkdown(req.headers.get('accept') || '') && (await isNoindexCompareSlug(compareMatch[1]))) {
-    robotsTag = 'noindex'
+    robotsTag = 'noindex, follow'
   } else if (pathname === '/strains/compare' && hasCompareQuery({
     a: req.nextUrl.searchParams.get('a') ?? undefined,
     b: req.nextUrl.searchParams.get('b') ?? undefined,

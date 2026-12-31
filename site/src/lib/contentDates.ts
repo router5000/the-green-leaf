@@ -1,15 +1,15 @@
 /**
- * Template "last changed" dates, computed from git history at build time in
- * next.config.js (inlined via `env.CONTENT_DATES`). Used for sitemap lastmod
- * so a page's date reflects the later of its data update and its template
- * change, instead of a hardcoded constant. Missing groups fall back to the
- * build date.
+ * Content "last changed" dates for sitemap lastmod, computed from git history
+ * at build time in next.config.js (inlined via `env.CONTENT_DATES`). Groups
+ * cover content files only (data files / hand-written page files), never shared
+ * templates. Unknown dates are undefined so the sitemap omits lastmod rather
+ * than claiming the build time as a change.
  */
 export type ContentDateGroup =
-  | 'strain' | 'strainHub' | 'compare' | 'states' | 'terpenes' | 'home'
-  | 'about' | 'contact' | 'privacy' | 'terms' | 'affiliate' | 'videos' | 'topics' | 'articles'
+  | 'states' | 'terpenes' | 'about' | 'methodology' | 'contact' | 'privacy' | 'terms'
+  | 'affiliate' | 'topics' | 'compareHub'
 
-type Raw = Partial<Record<ContentDateGroup | 'build', string>>
+type Raw = Partial<Record<ContentDateGroup, string>>
 
 function parse(): Raw {
   try {
@@ -20,7 +20,6 @@ function parse(): Raw {
 }
 
 const RAW = parse()
-const BUILD = toDate(RAW.build) ?? new Date()
 
 function toDate(v: string | null | undefined): Date | null {
   if (!v) return null
@@ -28,14 +27,15 @@ function toDate(v: string | null | undefined): Date | null {
   return isNaN(d.getTime()) ? null : d
 }
 
-export function templateDate(group: ContentDateGroup): Date {
-  return toDate(RAW[group]) ?? BUILD
+/** Git date of the group's content files, or undefined when unknown. */
+export function contentDate(group: ContentDateGroup): Date | undefined {
+  return toDate(RAW[group]) ?? undefined
 }
 
-/** Newest valid date among the inputs (strings, Dates, null). */
-export function latestDate(...inputs: (Date | string | null | undefined)[]): Date {
+/** Newest valid date among the inputs (strings, Dates, null), or undefined if none. */
+export function latestDate(...inputs: (Date | string | null | undefined)[]): Date | undefined {
   const ds = inputs.map((x) => (x instanceof Date ? x : toDate(x))).filter((d): d is Date => !!d && !isNaN(d.getTime()))
-  return ds.length ? new Date(Math.max(...ds.map((d) => d.getTime()))) : BUILD
+  return ds.length ? new Date(Math.max(...ds.map((d) => d.getTime()))) : undefined
 }
 
 /** Strain row fields needed to decide a trustworthy content-change date. */

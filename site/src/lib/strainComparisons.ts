@@ -1,5 +1,5 @@
 import { COMPARISON_PAIRS, SEARCH_TRAFFIC_PAIRS, MANUAL_SEARCH_PAIRS } from '@/data/strainComparisonPairs'
-import { isThinStrain, getRelatedStrainsMap, type CatalogStrain } from '@/lib/strainCatalog'
+import { isThinStrain, type CatalogStrain } from '@/lib/strainCatalog'
 import { canonicalCompareSlug } from '@/lib/compareSlug'
 
 /**
@@ -17,12 +17,12 @@ export const POPULAR_STRAIN_SLUGS: string[] = [
   'purple-haze', 'ak-47', 'bubba-kush', 'trainwreck', 'chemdawg',
 ]
 
-/** Auto-generated comparisons per strain on top of the curated list. */
-const AUTO_PAIRS_PER_STRAIN = 2
-/** Max auto pairings any single popular strain takes part in. */
-const AUTO_PAIRS_PER_POPULAR = 15
-/** Max compare links rendered on one strain page. */
-export const COMPARE_LINKS_PER_PAGE = 8
+/**
+ * Max compare links rendered on one strain page (and per strain in the
+ * "More comparisons" block on a compare page). Kept small on purpose: compare
+ * pairs are a secondary navigation aid, not a link farm on every profile.
+ */
+export const COMPARE_LINKS_PER_PAGE = 3
 
 export type ComparisonPair = { a: string; b: string; slug: string; curated: boolean }
 
@@ -39,12 +39,6 @@ export function isVariantPair(a: string, b: string): boolean {
   return a.startsWith(`${b}-`) || b.startsWith(`${a}-`) || baseSlug(a) === baseSlug(b)
 }
 
-function hash(s: string): number {
-  let h = 2166136261
-  for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619)
-  return h >>> 0
-}
-
 export function getPopularStrains(catalog: CatalogStrain[], limit = POPULAR_STRAIN_SLUGS.length): CatalogStrain[] {
   const bySlug = new Map(catalog.map((s) => [s.slug, s]))
   return POPULAR_STRAIN_SLUGS.map((slug) => bySlug.get(slug)).filter(Boolean).slice(0, limit) as CatalogStrain[]
@@ -53,12 +47,18 @@ export function getPopularStrains(catalog: CatalogStrain[], limit = POPULAR_STRA
 const memo = new WeakMap<CatalogStrain[], ComparisonPair[]>()
 
 /**
- * Curated COMPARISON_PAIRS + SEARCH_TRAFFIC_PAIRS (always kept) plus auto pairs
- * (then MANUAL_SEARCH_PAIRS, appended last): each indexable
- * strain gets up to AUTO_PAIRS_PER_STRAIN comparisons against popular strains
- * of the SAME type (most related first), skipping variant pairs, with each
- * popular strain capped at AUTO_PAIRS_PER_POPULAR auto pairings. Strains are
- * processed in a stable hashed order so the cap isn't spent alphabetically.
+ * The curated compare set — the ONLY /strains/compare/<a>-vs-<b> URLs we link,
+ * list in sitemap.xml, and allow to be indexed:
+ *   1. COMPARISON_PAIRS: the 15 hand-picked pairs shown on the /strains/compare hub.
+ *   2. SEARCH_TRAFFIC_PAIRS: pairs that earned real Google Search Console demand
+ *      (>= 1 click, or >= 30 impressions at position <= 10; see
+ *      scripts/build_compare_allowlist.py), while both strains are non-thin.
+ *   3. MANUAL_SEARCH_PAIRS: the hand-reviewed search-demand pairs, same thin gate.
+ *
+ * The old "auto pairs" pass (every profile paired with up to 2 popular strains)
+ * was removed in the Dec 2026 core-update cleanup: it produced hundreds of
+ * templated pages with no search demand behind them. Any other pair still
+ * renders for visitors (picker / ?a=&b=) but is noindex,follow and unlinked.
  * Deterministic; one URL per unordered pair. Empty catalog => curated only.
  */
 export function getAllComparisonPairs(catalog: CatalogStrain[]): ComparisonPair[] {
@@ -85,38 +85,7 @@ export function getAllComparisonPairs(catalog: CatalogStrain[]): ComparisonPair[
     if (known(a) && known(b) && !thinSlugs.has(a) && !thinSlugs.has(b)) add(a, b, true)
   }
 
-  if (catalog.length) {
-    const popular = getPopularStrains(catalog).filter((s) => !isThinStrain(s))
-    const popularSet = new Set(popular.map((s) => s.slug))
-    const used = new Map(popular.map((s) => [s.slug, 0]))
-    const related = getRelatedStrainsMap(catalog)
-    const order = catalog
-      .filter((s) => !isThinStrain(s))
-      .sort((x, y) => hash(x.slug) - hash(y.slug) || x.slug.localeCompare(y.slug))
-    for (const s of order) {
-      const sameType = (slug: string) => bySlug.get(slug)?.strain_type === s.strain_type
-      const ranked = [
-        ...(related.get(s.slug) ?? []).map((r) => r.slug).filter((x) => popularSet.has(x)),
-        ...popular.map((p) => p.slug),
-      ]
-      let added = 0
-      for (const p of new Set(ranked)) {
-        if (added >= AUTO_PAIRS_PER_STRAIN) break
-        if (p === s.slug || !sameType(p) || isVariantPair(s.slug, p)) continue
-        if (seen.has(pairKey(s.slug, p))) { added++; continue }
-        if ((used.get(p) ?? 0) >= AUTO_PAIRS_PER_POPULAR) continue
-        // a popular strain on the s side also spends its own quota
-        if (popularSet.has(s.slug) && (used.get(s.slug) ?? 0) >= AUTO_PAIRS_PER_POPULAR) break
-        add(s.slug, p, false)
-        used.set(p, (used.get(p) ?? 0) + 1)
-        if (popularSet.has(s.slug)) used.set(s.slug, (used.get(s.slug) ?? 0) + 1)
-        added++
-      }
-    }
-  }
-  // Hand-added search pairs go last so they only ever ADD indexable pairs: the auto
-  // pass above counts earlier pairs against its per-strain and per-popular-strain
-  // quotas, and adding to it here would silently swap out already-indexed auto pairs.
+  // Hand-added search-demand pairs.
   for (const [a, b] of MANUAL_SEARCH_PAIRS) {
     if (known(a) && known(b) && !thinSlugs.has(a) && !thinSlugs.has(b)) add(a, b, true)
   }
@@ -125,9 +94,8 @@ export function getAllComparisonPairs(catalog: CatalogStrain[]): ComparisonPair[
 }
 
 /**
- * Compare links for one strain page: curated first, then pairs where this
- * strain is the non-popular side (so every auto pair is linked from at least
- * one page), then the rest — capped at COMPARE_LINKS_PER_PAGE.
+ * Compare links for one strain page: hub pairs first, then search-demand pairs,
+ * capped at COMPARE_LINKS_PER_PAGE. Only pairs from the curated set.
  */
 export function getComparisonPairsForStrain(slug: string, catalog: CatalogStrain[]): ComparisonPair[] {
   const mine = getAllComparisonPairs(catalog).filter((p) => p.a === slug || p.b === slug)

@@ -60,14 +60,14 @@ test('search matches names, aliases and spelling variants ignoring case, spaces 
 })
 
 test('title shows a short sourced alias only when it fits 60 characters', () => {
-  assert.equal(T.buildStrainTitle('Gorilla Glue', 2026, A.titleAliasFor('gorilla-glue')), 'Gorilla Glue (GG4) Strain: Effects, THC & Review (2026)')
-  const atfTitle = T.buildStrainTitle('Alaskan Thunder Fuck', 2026, A.titleAliasFor('alaskan-thunder-fuck'))
-  assert.equal(atfTitle, 'Alaskan Thunder Fuck (ATF) Strain: Effects & THC (2026)')
+  assert.equal(T.buildStrainTitle('Gorilla Glue', A.titleAliasFor('gorilla-glue')), 'Gorilla Glue (GG4) Strain: Effects, THC & Terpenes')
+  const atfTitle = T.buildStrainTitle('Alaskan Thunder Fuck', A.titleAliasFor('alaskan-thunder-fuck'))
+  assert.equal(atfTitle, 'Alaskan Thunder Fuck (ATF) Strain: Effects, THC & Terpenes')
   assert.ok(atfTitle.length <= 60)
-  assert.equal(T.buildStrainTitle('Blue Dream'), 'Blue Dream Strain: Effects, THC & Review (2026)')
+  assert.equal(T.buildStrainTitle('Blue Dream'), 'Blue Dream Strain: Effects, THC & Terpenes')
   // alias already in the name, or too long to fit: fall back to the plain title
-  assert.equal(T.buildStrainTitle('GG4', 2026, 'GG4'), 'GG4 Strain: Effects, THC & Review (2026)')
-  const long = T.buildStrainTitle('Strawberry Banana Cheesecake Supreme', 2026, 'SBCS')
+  assert.equal(T.buildStrainTitle('GG4', 'GG4'), 'GG4 Strain: Effects, THC & Terpenes')
+  const long = T.buildStrainTitle('Strawberry Banana Cheesecake Supreme Haze Kush', 'SBCS')
   assert.ok(!long.includes('(SBCS)'), long)
   assert.equal(A.titleAliasFor('blue-dream'), null)
 })

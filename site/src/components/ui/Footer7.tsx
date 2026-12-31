@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "motion/react";
+import { MEDICAL_DISCLAIMER_TEXT } from "@/components/MedicalDisclaimer";
 
 const navLinks = [
   { label: "Home",     href: "/" },
@@ -16,6 +17,7 @@ const resourceLinks = [
   { label: "Terpenes", href: "/terpenes" },
   { label: "States",   href: "/states" },
   { label: "About",    href: "/about" },
+  { label: "Methodology", href: "/methodology" },
 ];
 
 export default function Footer7() {
@@ -103,10 +105,7 @@ export default function Footer7() {
           </div>
 
           <p className="text-neutral-500 text-xs sm:text-sm leading-relaxed">
-            Content on The Strain Report is for educational and informational purposes only and is
-            not medical advice. It does not diagnose, treat, cure, or prevent any disease. Always
-            consult a qualified healthcare professional before using cannabis for any health-related
-            purpose.
+            {MEDICAL_DISCLAIMER_TEXT}
           </p>
         </div>
       </div>

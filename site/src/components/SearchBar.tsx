@@ -64,16 +64,20 @@ export default function SearchBar() {
   return (
     <div className="relative flex items-center">
       {/* Desktop: Always show input (xl and up - 1280px) */}
-      <form onSubmit={handleSubmit} className="hidden xl:flex items-center">
+      <form onSubmit={handleSubmit} className="hidden xl:flex items-center" role="search" aria-label="Site search">
         <div className="relative">
+          <label htmlFor="site-search-desktop" className="sr-only">Search articles, strains and videos</label>
           <input
+            id="site-search-desktop"
             type="text"
+            name="q"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Search articles & videos..."
             className="w-64 pl-10 pr-4 py-2 text-sm border border-gray-200 rounded-lg bg-gray-50 focus:bg-white focus:border-leaf-500 focus:ring-1 focus:ring-leaf-500 focus:outline-none transition-all"
           />
           <svg
+            aria-hidden="true"
             className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400"
             fill="none"
             stroke="currentColor"
@@ -138,17 +142,21 @@ export default function SearchBar() {
               transition={{ type: 'spring', damping: 30, stiffness: 300 }}
             >
               <div className="flex items-center gap-3 p-4">
-                <form onSubmit={handleSubmit} className="flex-1">
+                <form onSubmit={handleSubmit} className="flex-1" role="search" aria-label="Site search">
                   <div className="relative">
+                    <label htmlFor="site-search-mobile" className="sr-only">Search articles, strains and videos</label>
                     <input
+                      id="site-search-mobile"
                       ref={inputRef}
                       type="text"
+                      name="q"
                       value={query}
                       onChange={(e) => setQuery(e.target.value)}
                       placeholder="Search articles & videos..."
                       className="w-full pl-10 pr-4 py-3 text-base border border-gray-200 rounded-xl bg-gray-50 focus:bg-white focus:border-leaf-500 focus:ring-2 focus:ring-leaf-500/20 focus:outline-none transition-all"
                     />
                     <svg
+                      aria-hidden="true"
                       className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400"
                       fill="none"
                       stroke="currentColor"
