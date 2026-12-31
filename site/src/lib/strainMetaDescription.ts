@@ -66,7 +66,7 @@ export async function generateMetadata({
 
   // Uniform, unique title format for every strain (DB meta_title is not used:
   // the old fallback "<Name> Strain | The Strain Report" was generic).
-  const title = buildStrainTitle(data.name, undefined, titleAliasFor(slug))
+  const title = buildStrainTitle(data.name, titleAliasFor(slug))
   const description = resolveStrainDescription(data, slug)
 
   // Thin-page gate: below THIN_STRAIN_WORD_THRESHOLD visible words the

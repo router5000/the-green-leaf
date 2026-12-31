@@ -21,23 +21,25 @@ export type StrainSeoInput = {
 }
 
 /**
- * "<Name> Strain: Effects, THC & Review (2026)", shortened for long names so
- * it stays within TITLE_MAX where possible. Always unique per strain name.
+ * "<Name> Strain: Effects, THC & Terpenes", shortened for long names so it
+ * stays within TITLE_MAX where possible. Always unique per strain name. No year
+ * and no "Review": profiles are data references, not dated reviews.
  */
-export function buildStrainTitle(name: string, year = 2026, alias?: string | null): string {
+export function buildStrainTitle(name: string, alias?: string | null): string {
   const n = name.trim()
   const a = alias?.trim()
   const withAlias = a && !n.toLowerCase().includes(a.toLowerCase()) ? `${n} (${a})` : null
   const variants = [
     ...(withAlias
       ? [
-          `${withAlias} Strain: Effects, THC & Review (${year})`,
-          `${withAlias} Strain: Effects & THC (${year})`,
+          `${withAlias} Strain: Effects, THC & Terpenes`,
+          `${withAlias} Strain: Effects & THC`,
         ]
       : []),
-    `${n} Strain: Effects, THC & Review (${year})`,
-    `${n} Strain: Effects & THC (${year})`,
-    `${n} Strain Review (${year})`,
+    `${n} Strain: Effects, THC & Terpenes`,
+    `${n} Strain: Effects & THC`,
+    `${n} Strain Profile`,
+    `${n} Strain`,
   ]
   return variants.find((t) => t.length <= TITLE_MAX) ?? variants[variants.length - 1]
 }

@@ -9,7 +9,9 @@ const js = ts.transpileModule(src, { compilerOptions: { module: ts.ModuleKind.ES
 const { buildStrainTitle, buildStrainDescription, truncateAtWord } = await import('data:text/javascript,' + encodeURIComponent(js))
 
 test('title format and length', () => {
-  assert.equal(buildStrainTitle('Blue Dream'), 'Blue Dream Strain: Effects, THC & Review (2026)')
+  assert.equal(buildStrainTitle('Blue Dream'), 'Blue Dream Strain: Effects, THC & Terpenes')
+  assert.equal(buildStrainTitle('Thai'), 'Thai Strain: Effects, THC & Terpenes')
+  assert.doesNotMatch(buildStrainTitle('Strawberry Banana Cheesecake', 'SBC'), /Review|\(20\d\d\)/)
   assert.ok(buildStrainTitle('Blue Dream').length <= 60)
   const long = buildStrainTitle('Strawberry Banana Cheesecake')
   assert.ok(long.length <= 60, long)
