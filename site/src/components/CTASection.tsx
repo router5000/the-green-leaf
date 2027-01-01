@@ -1,6 +1,7 @@
 'use client'
 
 import { FormEvent, useState } from 'react'
+import { honeypotValue, submitNewsletter } from '@/lib/newsletterClient'
 
 function DashedLine() {
   return (
@@ -85,42 +86,17 @@ export default function CTASection() {
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
   const [message, setMessage] = useState('')
 
-  async function onSubmit(e: FormEvent) {
+  async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault()
     if (status === 'loading') return
 
     setStatus('loading')
     setMessage('')
 
-    try {
-      const res = await fetch('/api/newsletter', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, source: 'homepage_cta', website: '' }),
-      })
-      const data = (await res.json().catch(() => ({}))) as {
-        ok?: boolean
-        error?: string
-        alreadySubscribed?: boolean
-      }
-
-      if (!res.ok || !data.ok) {
-        setStatus('error')
-        setMessage(data.error || 'Something went wrong. Please try again.')
-        return
-      }
-
-      setStatus('success')
-      setMessage(
-        data.alreadySubscribed
-          ? "You're already on the list — thanks for being here."
-          : "You're on the list. We'll keep it useful and spam-free."
-      )
-      setEmail('')
-    } catch {
-      setStatus('error')
-      setMessage('Network error. Check your connection and try again.')
-    }
+    const r = await submitNewsletter({ email, source: 'homepage_cta', website: honeypotValue(e.currentTarget) })
+    setStatus(r.ok ? 'success' : 'error')
+    setMessage(r.message)
+    if (r.ok) setEmail('')
   }
 
   return (
