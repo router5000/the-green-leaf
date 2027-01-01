@@ -5,6 +5,7 @@ import StrainFilters from '@/components/StrainFilters'
 import StrainCard from '@/components/StrainCard'
 import { CompareAwareLink } from '@/components/CompareNav'
 import { getStrainCatalogSafe } from '@/lib/strainCatalog'
+import { neutralizeStrainCopy } from '@/lib/medicalClaims'
 import { matchesStrainQuery } from '@/lib/strainAliases'
 
 const PAGE_SIZE = 24
@@ -83,7 +84,7 @@ export default async function StrainsListing({
       .order('name', { ascending: true })
       .range(from, to)
 
-    strains    = (data as unknown as Strain[]) ?? []
+    strains    = ((data as unknown as Strain[]) ?? []).map(neutralizeStrainCopy)
     totalCount = count ?? 0
 
     // Look up display name for the banner
