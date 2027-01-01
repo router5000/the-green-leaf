@@ -42,15 +42,20 @@ put('pairsData.mjs', transpile('../src/data/strainComparisonPairs.ts', [
 // Controllable catalog: tests flip globalThis.__catalog (e.g. [] = Supabase outage).
 put('catalogStub.mjs', [
   'export const isThinStrain = (s) => !!s.thin',
+  'export const isIndexableStrain = (s) => !s.thin && s.sourced !== false',
+  'export const isNoindexStrain = (s) => !isIndexableStrain(s)',
   'export const getRelatedStrainsMap = () => new Map()',
   'export const getStrainCatalogSafe = async () => globalThis.__catalog ?? []',
   'export const getStrainCatalog = getStrainCatalogSafe',
 ].join('\n') + '\n')
+put('compareCap.mjs', transpile('../src/lib/compareCap.ts', [["'@/lib/compareSlug'", q(href('compareSlug.mjs'))]]))
 put('comparisons.mjs', transpile('../src/lib/strainComparisons.ts', [
   ["'@/data/strainComparisonPairs'", q(href('pairsData.mjs'))],
+  ["import compareDemand from '@/data/compareDemand.json'", 'const compareDemand = ' + read('../src/data/compareDemand.json')],
   ["'@/lib/strainCatalog'", q(href('catalogStub.mjs'))],
-  ["'@/lib/compareSlug'", q(href('compareSlug.mjs'))],
+  ["'@/lib/compareCap'", q(href('compareCap.mjs'))],
 ]))
+put('strainRobots.mjs', transpile('../src/lib/strainRobots.ts', [["'@/lib/strainCatalog'", q(href('catalogStub.mjs'))]]))
 put('compareIndex.mjs', transpile('../src/lib/compareIndex.ts', [["'@/lib/compareSlug'", q(href('compareSlug.mjs'))]]))
 put('compareRobots.mjs', transpile('../src/lib/compareRobots.ts', [
   ["'@/lib/strainCatalog'", q(href('catalogStub.mjs'))],
@@ -62,6 +67,7 @@ put('proxy.mjs', transpile('../src/proxy.ts', [
   ["from 'next/server'", "from 'next/server.js'"],
   ["'@/lib/compareSlug'", q(href('compareSlug.mjs'))],
   ["'@/lib/compareRobots'", q(href('compareRobots.mjs'))],
+  ["'@/lib/strainRobots'", q(href('strainRobots.mjs'))],
 ]))
 
 const slugLib = await import(href('compareSlug.mjs'))
@@ -83,12 +89,12 @@ test('sitemap.ts builds compare URLs only from getAllComparisonPairs', () => {
   const src = read('../src/app/sitemap.ts')
   const pairTemplate = BT + DOLLAR_BRACE + 'baseUrl}/strains/compare/' + DOLLAR_BRACE + 'p.slug}' + BT
   assert.equal(src.split(pairTemplate).length - 1, 1, 'exactly one pair-URL template in sitemap.ts')
-  assert.ok(/getAllComparisonPairs\(catalog\)\s*\.filter\([^\n]*thinSlugs[^\n]*\)\s*\.map\(\(p\) => \(\{/.test(src), 'compare entries come from the allowlist, minus thin pairs')
+  assert.ok(/getAllComparisonPairs\(catalog\)\s*\.filter\([^\n]*indexableSlugs[^\n]*\)\s*\.map\(\(p\) => \(\{/.test(src), 'compare entries come from the capped set, minus pairs with a noindex strain')
   assert.equal(src.includes('?a='), false)
 })
 
 test('every sitemap compare URL is canonical, unique and indexable unless it holds a thin strain', () => {
-  assert.ok(pairs.length > 100)
+  assert.ok(pairs.length >= 40 && pairs.length <= 50, 'capped compare set: ' + pairs.length)
   const seen = new Set()
   for (const p of pairs) {
     assert.equal(p.slug, slugLib.canonicalCompareSlug(p.a, p.b), 'alphabetical canonical: ' + p.slug)
@@ -357,11 +363,11 @@ test('/disclaimer.md redirects to the Terms markdown variant instead of serving 
 
 // ── Core-update cleanup (Dec 2026): curated compare set only ───────────────
 
-test('compare allowlist = hub pairs + Search Console / manual demand pairs; no auto-generated pairs', () => {
+test('compare allowlist = hub pairs + Search Console demand pairs (capped); no auto-generated pairs', () => {
   const key = (a, b) => [a, b].sort().join('|')
   const hubSrc = read('../src/data/strainComparisonPairs.ts')
   const hub = [...hubSrc.matchAll(/\['([a-z0-9-]+)',\s*'([a-z0-9-]+)'\]/g)].map((m) => key(m[1], m[2]))
-  const demand = JSON.parse(read('../src/data/searchTrafficPairs.json')).pairs.map((p) => key(p.a, p.b))
+  const demand = JSON.parse(read('../src/data/compareDemand.json')).pairs.map((p) => key(p.a, p.b))
   const curated = new Set([...hub, ...demand])
   for (const p of pairs) assert.ok(curated.has(key(p.a, p.b)), 'not a curated pair: ' + p.slug)
   assert.ok(pairs.length <= curated.size)
@@ -373,5 +379,39 @@ test('strain pages link at most 3 compare pairs, all curated', () => {
     const links = getComparisonPairsForStrain(s.slug, catalog)
     assert.ok(links.length <= 3, s.slug + ' links ' + links.length)
     for (const p of links) assert.ok(allowed.has(p.slug), p.slug)
+  }
+})
+
+// ── Round two (Jan 2027): unsourced strain profiles are noindex ────────────
+
+test('proxy: unsourced strain profile gets X-Robots-Tag: noindex, follow; sourced one gets none', async () => {
+  const sourced = catalog.find((s) => !s.thin)
+  const unsourcedCatalog = catalog.map((s) => (s.slug === sourced.slug ? { ...s, sourced: false } : s))
+  assert.equal(tag(await call('/strains/' + sourced.slug)), null)
+  globalThis.__catalog = unsourcedCatalog
+  try {
+    assert.equal(tag(await call('/strains/' + sourced.slug)), 'noindex, follow')
+    // hubs and unknown slugs are never tagged by the strain rule
+    assert.equal(tag(await call('/strains/indica')), null)
+    assert.equal(tag(await call('/strains/a-z')), null)
+  } finally { globalThis.__catalog = catalog }
+})
+
+test('proxy: thin strain profile is noindex too; strain rule fails open without a catalog', async () => {
+  const thinStrain = catalog.find((s) => s.thin)
+  if (thinStrain) assert.equal(tag(await call('/strains/' + thinStrain.slug)), 'noindex, follow')
+  globalThis.__catalog = []
+  try {
+    if (thinStrain) assert.equal(tag(await call('/strains/' + thinStrain.slug)), null)
+  } finally { globalThis.__catalog = catalog }
+})
+
+test('compare pairs with an unsourced strain are not indexable and not linked', () => {
+  const victim = pairs[0]
+  const unsourcedCatalog = catalog.map((s) => (s.slug === victim.a ? { ...s, sourced: false } : s))
+  assert.equal(isIndexableCompareSlug(victim.slug, unsourcedCatalog), false)
+  for (const p of getAllComparisonPairs(unsourcedCatalog)) assert.ok(p.a !== victim.a && p.b !== victim.a, p.slug)
+  for (const s of unsourcedCatalog) {
+    for (const p of getComparisonPairsForStrain(s.slug, unsourcedCatalog)) assert.ok(p.a !== victim.a && p.b !== victim.a, 'linked ' + p.slug)
   }
 })

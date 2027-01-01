@@ -41,14 +41,16 @@ const dataWith = (pairs) => transpile('../src/data/strainComparisonPairs.ts', [
 ])
 put('pairsData.mjs', dataWith(pairsJson.pairs))
 put('pairsDataNoManual.mjs', dataWith(pairsJson.pairs.filter((p) => !p.manual)))
-put('catalogStub.mjs', 'export const isThinStrain = (s) => !!s.thin\nexport const getRelatedStrainsMap = () => new Map()\n')
+put('catalogStub.mjs', 'export const isThinStrain = (s) => !!s.thin\nexport const isIndexableStrain = (s) => !s.thin && s.sourced !== false\nexport const isNoindexStrain = (s) => !isIndexableStrain(s)\nexport const getRelatedStrainsMap = () => new Map()\n')
+put('compareCap.mjs', transpile('../src/lib/compareCap.ts', [["'@/lib/compareSlug'", JSON.stringify(href('compareSlug.mjs'))]]))
+const demandJson = JSON.parse(read('../src/data/compareDemand.json'))
 const comparisons = (data) => transpile('../src/lib/strainComparisons.ts', [
   ["'@/data/strainComparisonPairs'", JSON.stringify(href(data))],
+  ["import compareDemand from '@/data/compareDemand.json'", 'const compareDemand = ' + JSON.stringify(demandJson)],
   ["'@/lib/strainCatalog'", JSON.stringify(href('catalogStub.mjs'))],
-  ["'@/lib/compareSlug'", JSON.stringify(href('compareSlug.mjs'))],
+  ["'@/lib/compareCap'", JSON.stringify(href('compareCap.mjs'))],
 ])
 put('comparisons.mjs', comparisons('pairsData.mjs'))
-put('comparisonsNoManual.mjs', comparisons('pairsDataNoManual.mjs'))
 
 const postsDir = new URL('../content/posts/', import.meta.url)
 put('postsStub.mjs', 'import { readdirSync } from "node:fs"\nexport const getSortedPostsData = () => readdirSync(' + JSON.stringify(fileURLToPath(postsDir)) +
@@ -64,7 +66,6 @@ put('RelatedComparisons.mjs', transpile('../src/components/RelatedComparisons.ts
 const data = await import(href('pairsData.mjs'))
 const { getAllComparisonPairs, getComparisonPairsForStrain, getIndexableComparisonPairsForStrain, getIndexableComparisonPairsAmong } =
   await import(href('comparisons.mjs'))
-const noManual = await import(href('comparisonsNoManual.mjs'))
 const { canonicalCompareSlug } = await import(href('compareSlug.mjs'))
 const { getStrainLinkForArticle, findArticlesForStrain } = await import(href('articleLinks.mjs'))
 const { default: RelatedComparisons } = await import(href('RelatedComparisons.mjs'))
@@ -118,31 +119,59 @@ test('the hub list (COMPARISON_PAIRS) stays at 15 and does not contain the new p
   assert.equal(data.SEARCH_TRAFFIC_PAIRS.length, pairsJson.pairs.length - 46)
 })
 
-test('bubba-kush vs pre-98-bubba-kush (variant pair) is on the allowlist', () => {
-  const slugs = new Set(getAllComparisonPairs(catalog).map((p) => p.slug))
-  assert.ok(slugs.has('bubba-kush-vs-pre-98-bubba-kush'))
-})
-
-test('getAllComparisonPairs contains all 46, none with a thin strain, and manual pairs only ADD (no auto pair displaced)', () => {
-  const withManual = getAllComparisonPairs(catalog)
-  const slugs = new Set(withManual.map((p) => p.slug))
-  for (const slug of PART_C) assert.ok(slugs.has(slug), slug + ' not allowlisted')
-  for (const p of withManual) {
+test('compare cap: at most 50 pairs, hub pairs first, canonical and unique, no noindex strain', () => {
+  const pairs = getAllComparisonPairs(catalog)
+  assert.ok(pairs.length <= 50, 'got ' + pairs.length)
+  assert.ok(pairs.length >= 40, 'cap should be nearly filled from demand pairs, got ' + pairs.length)
+  const slugs = pairs.map((p) => p.slug)
+  assert.equal(new Set(slugs).size, slugs.length, 'duplicate pair')
+  for (const p of pairs) {
     assert.ok(!thinSlugs.has(p.a) && !thinSlugs.has(p.b), p.slug + ' includes a thin strain')
     assert.equal(p.slug, canonicalCompareSlug(p.a, p.b))
   }
-  assert.equal(slugs.size, withManual.length, 'duplicate pair')
-  const before = new Set(noManual.getAllComparisonPairs(catalog).map((p) => p.slug))
-  for (const s of before) assert.ok(slugs.has(s), s + ' was dropped by adding the manual pairs')
-  const added = [...slugs].filter((s) => !before.has(s))
-  for (const s of added) assert.ok(PART_C.includes(s), s + ' was added but is not one of the 46')
+  const hub = data.COMPARISON_PAIRS.map(([a, b]) => canonicalCompareSlug(a, b))
+    .filter((s) => { const [a, b] = s.split('-vs-'); return bySlug.has(a) && bySlug.has(b) && !thinSlugs.has(a) && !thinSlugs.has(b) })
+  assert.deepEqual(slugs.slice(0, hub.length), hub, 'eligible hub pairs come first, in hub order')
 })
 
-test('a manual pair with a thin strain stays out of the allowlist until the strain is filled in', () => {
-  const thinned = catalog.map((s) => (s.slug === 'kush-mints' ? { ...s, thin: true } : s))
-  const slugs = new Set(getAllComparisonPairs(thinned).map((p) => p.slug))
-  assert.ok(!slugs.has('gush-mints-vs-kush-mints'))
-  assert.ok(!slugs.has('kush-mints-vs-wedding-cake'))
+test('compare cap: demand pairs follow by clicks, then impressions', () => {
+  const pairs = getAllComparisonPairs(catalog)
+  const demandBySlug = new Map(demandJson.pairs.map((p) => [canonicalCompareSlug(p.a, p.b), p]))
+  const hub = new Set(data.COMPARISON_PAIRS.map(([a, b]) => canonicalCompareSlug(a, b)))
+  const rest = pairs.filter((p) => !hub.has(p.slug)).map((p) => demandBySlug.get(p.slug))
+  for (const d of rest) assert.ok(d, 'non-hub pair without Search Console demand')
+  for (let i = 1; i < rest.length; i++) {
+    const x = rest[i - 1], y = rest[i]
+    assert.ok(x.clicks > y.clicks || (x.clicks === y.clicks && x.impressions >= y.impressions), 'out of order at ' + i)
+  }
+})
+
+test('compare cap: a pair drops out while either strain is unsourced, and its slot goes to the next pair', () => {
+  const before = getAllComparisonPairs(catalog).map((p) => p.slug)
+  const victim = before.find((s) => s.startsWith('blue-dream-vs-') || s.endsWith('-vs-blue-dream'))
+  assert.ok(victim, 'expected a blue-dream pair in the capped set')
+  const unsourced = catalog.map((s) => (s.slug === 'blue-dream' ? { ...s, sourced: false } : s))
+  const after = getAllComparisonPairs(unsourced).map((p) => p.slug)
+  for (const s of after) assert.ok(!s.split('-vs-').includes('blue-dream'), s + ' kept with an unsourced strain')
+  assert.ok(after.length <= 50)
+  if (before.length === 50) assert.equal(after.length, 50, 'freed slots are refilled from the demand list')
+})
+
+test('compare cap: variant pairs from the demand list are skipped', async () => {
+  const { selectCappedComparePairs } = await import(href('compareCap.mjs'))
+  const out = selectCappedComparePairs({
+    hub: [['og-kush', 'blue-dream']],
+    demand: [
+      { a: 'runtz', b: 'runtz-auto', clicks: 9, impressions: 90 },
+      { a: 'gelato', b: 'runtz', clicks: 1, impressions: 50 },
+      { a: 'biscotti', b: 'gelato', clicks: 1, impressions: 80 },
+    ],
+    isEligible: () => true,
+    isVariantPair: (a, b) => a.startsWith(b + '-') || b.startsWith(a + '-'),
+    cap: 3,
+  })
+  assert.deepEqual(out.map((p) => p.slug), ['blue-dream-vs-og-kush', 'biscotti-vs-gelato', 'gelato-vs-runtz'])
+  assert.deepEqual(out.map((p) => p.source), ['hub', 'demand', 'demand'])
 })
 
 test('indexable article helpers never return a pair with a thin strain', () => {

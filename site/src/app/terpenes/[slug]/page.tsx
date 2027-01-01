@@ -6,7 +6,8 @@ import StrainCard from '@/components/StrainCard'
 import { getTerpene } from '@/lib/terpenes'
 import type { Metadata } from 'next'
 import { hasSourcedTerpenePct, sourcedFieldSet, SOURCES_EMBED } from '@/lib/sourcedFields'
-import { getStrainCatalogSafe, isThinStrain } from '@/lib/strainCatalog'
+import { getStrainCatalogSafe, isNoindexStrain } from '@/lib/strainCatalog'
+import { neutralizeStrainCopy } from '@/lib/medicalClaims'
 
 export const dynamic = 'force-dynamic'
 
@@ -77,6 +78,7 @@ export default async function TerpeneHubPage({
     rows = ((data as unknown as (StrainRow & { strains: { strain_sources?: { field: string }[] | null } })[]) ?? [])
       // #57: show a percentage only when a strain_sources row backs terpene %
       .map((r) => (hasSourcedTerpenePct(sourcedFieldSet(r.strains)) ? r : { ...r, percentage: null }))
+      .map((r) => ({ ...r, strains: neutralizeStrainCopy(r.strains) }))
   } catch {
     // env unavailable during build
   }
@@ -85,7 +87,7 @@ export default async function TerpeneHubPage({
   // fails to load, keep the terpene rows (fail open) rather than emptying the hub.
   const catalog = await getStrainCatalogSafe()
   if (catalog.length > 0) {
-    const indexable = new Set(catalog.filter((s) => !isThinStrain(s)).map((s) => s.slug))
+    const indexable = new Set(catalog.filter((s) => !isNoindexStrain(s)).map((s) => s.slug))
     rows = rows.filter((r) => indexable.has(r.strains.slug))
   }
 

@@ -1,6 +1,7 @@
 import { NextResponse, type NextRequest } from 'next/server'
 import { canonicalizeCompareSlug, hasCompareQuery } from '@/lib/compareSlug'
 import { isNoindexCompareSlug } from '@/lib/compareRobots'
+import { isNoindexStrainSlug } from '@/lib/strainRobots'
 
 /**
  * Markdown for Agents: requests that prefer text/markdown (or end in .md)
@@ -46,7 +47,10 @@ export async function proxy(req: NextRequest) {
   //    allowlist (allowlisted pairs send no header). Fails open if the catalog
   //    can't be loaded.
   //  - /strains/compare?a=&b=: always noindex,nofollow.
+  //  - /strains/<slug>: noindex, follow when the profile is thin or cites no
+  //    sources (isNoindexStrain), same as its <meta robots>. Fails open.
   let robotsTag: string | null = null
+  const strainMatch = pathname.match(/^\/strains\/([a-z0-9-]+)$/)
   if (compareMatch && !compareMatch[2] && !wantsMarkdown(req.headers.get('accept') || '') && (await isNoindexCompareSlug(compareMatch[1]))) {
     robotsTag = 'noindex, follow'
   } else if (pathname === '/strains/compare' && hasCompareQuery({
@@ -54,6 +58,8 @@ export async function proxy(req: NextRequest) {
     b: req.nextUrl.searchParams.get('b') ?? undefined,
   })) {
     robotsTag = 'noindex, nofollow'
+  } else if (strainMatch && strainMatch[1] !== 'compare' && !wantsMarkdown(req.headers.get('accept') || '') && (await isNoindexStrainSlug(strainMatch[1]))) {
+    robotsTag = 'noindex, follow'
   }
 
   const isMdPath = pathname.endsWith('.md') && pathname !== '/.md'

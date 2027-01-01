@@ -1,0 +1,2808 @@
+{
+  "generatedAt": "2027-01-01",
+  "source": "Google Search Console, sc-domain:strainreport.com, pages containing /strains/compare/, grouped by page; reverse-order URLs merged into one unordered pair",
+  "window": {
+    "start": "2026-09-01",
+    "end": "2026-12-12"
+  },
+  "criteria": {
+    "minClicks": 1,
+    "orMinImpressions": 20
+  },
+  "note": "Ranking input for the compare cap (strainComparisons.ts). Sorted by clicks, then impressions. Position is impression-weighted.",
+  "pairs": [
+    {
+      "a": "amnesia-haze",
+      "b": "super-silver-haze",
+      "clicks": 6,
+      "impressions": 245,
+      "position": 7.7
+    },
+    {
+      "a": "blue-nerds",
+      "b": "skywalker-og",
+      "clicks": 5,
+      "impressions": 69,
+      "position": 4.2
+    },
+    {
+      "a": "chemdawg",
+      "b": "stardawg",
+      "clicks": 4,
+      "impressions": 40,
+      "position": 6.3
+    },
+    {
+      "a": "ak-47",
+      "b": "pre-98-bubba-kush",
+      "clicks": 3,
+      "impressions": 28,
+      "position": 7.2
+    },
+    {
+      "a": "acapulco-gold",
+      "b": "strawberry-cough",
+      "clicks": 3,
+      "impressions": 24,
+      "position": 4.8
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "panama-red",
+      "clicks": 3,
+      "impressions": 10,
+      "position": 19.2
+    },
+    {
+      "a": "blue-dream",
+      "b": "wedding-crashers",
+      "clicks": 3,
+      "impressions": 9,
+      "position": 3.8
+    },
+    {
+      "a": "apples-and-bananas",
+      "b": "gelato",
+      "clicks": 2,
+      "impressions": 190,
+      "position": 35.1
+    },
+    {
+      "a": "acapulco-gold",
+      "b": "colombian-gold",
+      "clicks": 2,
+      "impressions": 81,
+      "position": 6.5
+    },
+    {
+      "a": "blue-nerds",
+      "b": "runtz-auto",
+      "clicks": 2,
+      "impressions": 46,
+      "position": 4.2
+    },
+    {
+      "a": "haze",
+      "b": "maui-wowie",
+      "clicks": 2,
+      "impressions": 35,
+      "position": 6.7
+    },
+    {
+      "a": "tigers-blood",
+      "b": "wedding-cake",
+      "clicks": 2,
+      "impressions": 34,
+      "position": 5
+    },
+    {
+      "a": "acapulco-gold",
+      "b": "green-crack",
+      "clicks": 2,
+      "impressions": 26,
+      "position": 4.7
+    },
+    {
+      "a": "blue-dream",
+      "b": "cereal-milk",
+      "clicks": 2,
+      "impressions": 23,
+      "position": 4.7
+    },
+    {
+      "a": "biscotti",
+      "b": "strawberry-shortcake",
+      "clicks": 2,
+      "impressions": 20,
+      "position": 17
+    },
+    {
+      "a": "apple-fritter",
+      "b": "northern-lights",
+      "clicks": 2,
+      "impressions": 17,
+      "position": 4.9
+    },
+    {
+      "a": "blueberry-caviar",
+      "b": "og-kush-auto",
+      "clicks": 2,
+      "impressions": 16,
+      "position": 7
+    },
+    {
+      "a": "apples-and-bananas",
+      "b": "pave",
+      "clicks": 2,
+      "impressions": 15,
+      "position": 4.1
+    },
+    {
+      "a": "banana-kush",
+      "b": "pink-runtz",
+      "clicks": 2,
+      "impressions": 14,
+      "position": 24.6
+    },
+    {
+      "a": "acapulco-gold",
+      "b": "alaskan-thunder-fuck",
+      "clicks": 2,
+      "impressions": 10,
+      "position": 3.8
+    },
+    {
+      "a": "afghani",
+      "b": "blackberry-kush",
+      "clicks": 2,
+      "impressions": 10,
+      "position": 12.3
+    },
+    {
+      "a": "black-maple",
+      "b": "white-truffle",
+      "clicks": 2,
+      "impressions": 10,
+      "position": 4.1
+    },
+    {
+      "a": "apple-fritter",
+      "b": "gorilla-glue",
+      "clicks": 2,
+      "impressions": 9,
+      "position": 4.4
+    },
+    {
+      "a": "blue-nerds",
+      "b": "grape-runtz",
+      "clicks": 2,
+      "impressions": 8,
+      "position": 17.8
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "green-crack",
+      "clicks": 2,
+      "impressions": 6,
+      "position": 4.2
+    },
+    {
+      "a": "gelato",
+      "b": "lemon-cherry-gelato",
+      "clicks": 1,
+      "impressions": 243,
+      "position": 13
+    },
+    {
+      "a": "blue-dream",
+      "b": "white-widow",
+      "clicks": 1,
+      "impressions": 104,
+      "position": 10.2
+    },
+    {
+      "a": "acapulco-gold",
+      "b": "blue-dream",
+      "clicks": 1,
+      "impressions": 67,
+      "position": 6.3
+    },
+    {
+      "a": "haze",
+      "b": "super-lemon-haze",
+      "clicks": 1,
+      "impressions": 67,
+      "position": 7.3
+    },
+    {
+      "a": "animal-cookies",
+      "b": "runtz",
+      "clicks": 1,
+      "impressions": 66,
+      "position": 18.3
+    },
+    {
+      "a": "biscotti",
+      "b": "do-si-dos",
+      "clicks": 1,
+      "impressions": 62,
+      "position": 18
+    },
+    {
+      "a": "ak-47",
+      "b": "amnesia-haze",
+      "clicks": 1,
+      "impressions": 56,
+      "position": 8.1
+    },
+    {
+      "a": "bubba-kush",
+      "b": "granddaddy-purple",
+      "clicks": 1,
+      "impressions": 56,
+      "position": 6.3
+    },
+    {
+      "a": "granddaddy-purple",
+      "b": "purple-kush",
+      "clicks": 1,
+      "impressions": 52,
+      "position": 6.2
+    },
+    {
+      "a": "blue-dream",
+      "b": "wedding-cake",
+      "clicks": 1,
+      "impressions": 52,
+      "position": 7.8
+    },
+    {
+      "a": "animal-mints",
+      "b": "zkittlez",
+      "clicks": 1,
+      "impressions": 51,
+      "position": 26.7
+    },
+    {
+      "a": "alien-og",
+      "b": "runtz",
+      "clicks": 1,
+      "impressions": 50,
+      "position": 21.4
+    },
+    {
+      "a": "biscotti",
+      "b": "zkittlez",
+      "clicks": 1,
+      "impressions": 49,
+      "position": 12.4
+    },
+    {
+      "a": "blue-dream",
+      "b": "lemon-tree",
+      "clicks": 1,
+      "impressions": 46,
+      "position": 10.6
+    },
+    {
+      "a": "gelato",
+      "b": "white-runtz",
+      "clicks": 1,
+      "impressions": 45,
+      "position": 9.1
+    },
+    {
+      "a": "blue-nerds",
+      "b": "gushers",
+      "clicks": 1,
+      "impressions": 45,
+      "position": 7.2
+    },
+    {
+      "a": "pineapple-express",
+      "b": "white-widow-auto",
+      "clicks": 1,
+      "impressions": 44,
+      "position": 6.8
+    },
+    {
+      "a": "cherry-gelato",
+      "b": "jack-herer",
+      "clicks": 1,
+      "impressions": 40,
+      "position": 13.4
+    },
+    {
+      "a": "green-crack",
+      "b": "super-lemon-haze",
+      "clicks": 1,
+      "impressions": 35,
+      "position": 7.3
+    },
+    {
+      "a": "blue-dream",
+      "b": "headband",
+      "clicks": 1,
+      "impressions": 35,
+      "position": 6.4
+    },
+    {
+      "a": "sunset-sherbet",
+      "b": "white-widow",
+      "clicks": 1,
+      "impressions": 35,
+      "position": 9.5
+    },
+    {
+      "a": "animal-cookies",
+      "b": "pineapple-express",
+      "clicks": 1,
+      "impressions": 34,
+      "position": 47.7
+    },
+    {
+      "a": "apple-fritter",
+      "b": "green-crack",
+      "clicks": 1,
+      "impressions": 30,
+      "position": 3.8
+    },
+    {
+      "a": "biscotti",
+      "b": "skywalker-og",
+      "clicks": 1,
+      "impressions": 29,
+      "position": 4.8
+    },
+    {
+      "a": "ak-47",
+      "b": "bruce-banner",
+      "clicks": 1,
+      "impressions": 29,
+      "position": 6.6
+    },
+    {
+      "a": "apples-and-bananas",
+      "b": "gelato-33",
+      "clicks": 1,
+      "impressions": 29,
+      "position": 58.6
+    },
+    {
+      "a": "birthday-cake",
+      "b": "rainbow-sherbet",
+      "clicks": 1,
+      "impressions": 28,
+      "position": 4.6
+    },
+    {
+      "a": "apple-fritter",
+      "b": "white-widow-auto",
+      "clicks": 1,
+      "impressions": 28,
+      "position": 4.6
+    },
+    {
+      "a": "birthday-cake",
+      "b": "oreoz",
+      "clicks": 1,
+      "impressions": 27,
+      "position": 20.6
+    },
+    {
+      "a": "apple-fritter",
+      "b": "skunk-1",
+      "clicks": 1,
+      "impressions": 25,
+      "position": 7.4
+    },
+    {
+      "a": "animal-cookies",
+      "b": "pink-runtz",
+      "clicks": 1,
+      "impressions": 24,
+      "position": 16.5
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "papaya-punch",
+      "clicks": 1,
+      "impressions": 23,
+      "position": 33.7
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "super-lemon-haze",
+      "clicks": 1,
+      "impressions": 22,
+      "position": 7.1
+    },
+    {
+      "a": "banana-kush",
+      "b": "bubba-kush",
+      "clicks": 1,
+      "impressions": 22,
+      "position": 6.5
+    },
+    {
+      "a": "animal-cookies",
+      "b": "gary-payton",
+      "clicks": 1,
+      "impressions": 22,
+      "position": 5.7
+    },
+    {
+      "a": "animal-cookies",
+      "b": "animal-face",
+      "clicks": 1,
+      "impressions": 21,
+      "position": 5.1
+    },
+    {
+      "a": "larry-og",
+      "b": "og-kush",
+      "clicks": 1,
+      "impressions": 21,
+      "position": 13
+    },
+    {
+      "a": "banana-kush",
+      "b": "runtz",
+      "clicks": 1,
+      "impressions": 21,
+      "position": 9.5
+    },
+    {
+      "a": "black-truffle",
+      "b": "cadillac-rainbow",
+      "clicks": 1,
+      "impressions": 20,
+      "position": 11.4
+    },
+    {
+      "a": "biscotti",
+      "b": "fire-og",
+      "clicks": 1,
+      "impressions": 18,
+      "position": 5.3
+    },
+    {
+      "a": "ghost-train-haze",
+      "b": "haze",
+      "clicks": 1,
+      "impressions": 18,
+      "position": 31.9
+    },
+    {
+      "a": "biscotti",
+      "b": "grape-gas",
+      "clicks": 1,
+      "impressions": 18,
+      "position": 7.2
+    },
+    {
+      "a": "gelato",
+      "b": "rs11",
+      "clicks": 1,
+      "impressions": 18,
+      "position": 3.7
+    },
+    {
+      "a": "animal-cookies",
+      "b": "strawberry-shortcake",
+      "clicks": 1,
+      "impressions": 18,
+      "position": 14.7
+    },
+    {
+      "a": "acdc",
+      "b": "harlequin",
+      "clicks": 1,
+      "impressions": 17,
+      "position": 4.2
+    },
+    {
+      "a": "purple-haze",
+      "b": "strawberry-cough",
+      "clicks": 1,
+      "impressions": 17,
+      "position": 10.6
+    },
+    {
+      "a": "banana-kush",
+      "b": "tangie",
+      "clicks": 1,
+      "impressions": 17,
+      "position": 33.3
+    },
+    {
+      "a": "apple-fritter",
+      "b": "watermelon",
+      "clicks": 1,
+      "impressions": 17,
+      "position": 4.4
+    },
+    {
+      "a": "animal-cookies",
+      "b": "wedding-cake",
+      "clicks": 1,
+      "impressions": 17,
+      "position": 14.6
+    },
+    {
+      "a": "black-maple",
+      "b": "zkittlez",
+      "clicks": 1,
+      "impressions": 17,
+      "position": 11.1
+    },
+    {
+      "a": "banana-kush",
+      "b": "peach-ringz",
+      "clicks": 1,
+      "impressions": 16,
+      "position": 7.9
+    },
+    {
+      "a": "black-maple",
+      "b": "gmo-cookies",
+      "clicks": 1,
+      "impressions": 16,
+      "position": 4.4
+    },
+    {
+      "a": "ghost-train-haze",
+      "b": "maui-wowie",
+      "clicks": 1,
+      "impressions": 16,
+      "position": 3.9
+    },
+    {
+      "a": "banana-kush",
+      "b": "biscotti",
+      "clicks": 1,
+      "impressions": 15,
+      "position": 13.3
+    },
+    {
+      "a": "animal-face",
+      "b": "wedding-cake",
+      "clicks": 1,
+      "impressions": 15,
+      "position": 4
+    },
+    {
+      "a": "blockberry",
+      "b": "blue-dream",
+      "clicks": 1,
+      "impressions": 14,
+      "position": 3.9
+    },
+    {
+      "a": "banana-kush",
+      "b": "blue-cheese",
+      "clicks": 1,
+      "impressions": 14,
+      "position": 19.8
+    },
+    {
+      "a": "biscotti",
+      "b": "blue-dream",
+      "clicks": 1,
+      "impressions": 14,
+      "position": 10.8
+    },
+    {
+      "a": "blue-dream-auto",
+      "b": "cheetah-piss",
+      "clicks": 1,
+      "impressions": 14,
+      "position": 4.4
+    },
+    {
+      "a": "alien-og",
+      "b": "snowman",
+      "clicks": 1,
+      "impressions": 14,
+      "position": 18.1
+    },
+    {
+      "a": "alien-og",
+      "b": "tahoe-og",
+      "clicks": 1,
+      "impressions": 14,
+      "position": 32.4
+    },
+    {
+      "a": "afghani",
+      "b": "granddaddy-purple",
+      "clicks": 1,
+      "impressions": 13,
+      "position": 9.2
+    },
+    {
+      "a": "alaskan-thunder-fuck",
+      "b": "blue-dream-auto",
+      "clicks": 1,
+      "impressions": 13,
+      "position": 6.1
+    },
+    {
+      "a": "alien-og",
+      "b": "candy-fumez",
+      "clicks": 1,
+      "impressions": 13,
+      "position": 15.6
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "cap-junky",
+      "clicks": 1,
+      "impressions": 13,
+      "position": 7
+    },
+    {
+      "a": "apple-fritter",
+      "b": "gelato-auto",
+      "clicks": 1,
+      "impressions": 13,
+      "position": 4.6
+    },
+    {
+      "a": "girl-scout-cookies",
+      "b": "sundae-driver",
+      "clicks": 1,
+      "impressions": 13,
+      "position": 11.6
+    },
+    {
+      "a": "ak-47",
+      "b": "mac-1",
+      "clicks": 1,
+      "impressions": 13,
+      "position": 6.5
+    },
+    {
+      "a": "maui-wowie",
+      "b": "purple-haze",
+      "clicks": 1,
+      "impressions": 13,
+      "position": 5.9
+    },
+    {
+      "a": "animal-cookies",
+      "b": "mochi",
+      "clicks": 1,
+      "impressions": 13,
+      "position": 8
+    },
+    {
+      "a": "biscotti",
+      "b": "papaya-punch",
+      "clicks": 1,
+      "impressions": 13,
+      "position": 5.8
+    },
+    {
+      "a": "gorilla-glue",
+      "b": "white-widow-auto",
+      "clicks": 1,
+      "impressions": 13,
+      "position": 8.6
+    },
+    {
+      "a": "blue-dream",
+      "b": "candy-fumez",
+      "clicks": 1,
+      "impressions": 12,
+      "position": 5.5
+    },
+    {
+      "a": "blue-dream",
+      "b": "pink-runtz",
+      "clicks": 1,
+      "impressions": 12,
+      "position": 5.3
+    },
+    {
+      "a": "banana-kush",
+      "b": "green-crack",
+      "clicks": 1,
+      "impressions": 12,
+      "position": 7.7
+    },
+    {
+      "a": "haze",
+      "b": "malawi-gold",
+      "clicks": 1,
+      "impressions": 12,
+      "position": 23.9
+    },
+    {
+      "a": "apple-fritter",
+      "b": "pineapple-express",
+      "clicks": 1,
+      "impressions": 12,
+      "position": 3.4
+    },
+    {
+      "a": "alien-og",
+      "b": "black-truffle",
+      "clicks": 1,
+      "impressions": 11,
+      "position": 5.3
+    },
+    {
+      "a": "biscotti",
+      "b": "blueberry-auto",
+      "clicks": 1,
+      "impressions": 11,
+      "position": 19.7
+    },
+    {
+      "a": "animal-cookies",
+      "b": "cap-junky",
+      "clicks": 1,
+      "impressions": 11,
+      "position": 13.2
+    },
+    {
+      "a": "alien-og",
+      "b": "cereal-milk",
+      "clicks": 1,
+      "impressions": 11,
+      "position": 5
+    },
+    {
+      "a": "banana-kush",
+      "b": "cherry-pie",
+      "clicks": 1,
+      "impressions": 11,
+      "position": 16.5
+    },
+    {
+      "a": "blueberry-muffins",
+      "b": "cherry-pie",
+      "clicks": 1,
+      "impressions": 11,
+      "position": 5.7
+    },
+    {
+      "a": "biscotti",
+      "b": "gas-mask",
+      "clicks": 1,
+      "impressions": 11,
+      "position": 15.3
+    },
+    {
+      "a": "kali-mist",
+      "b": "purple-haze",
+      "clicks": 1,
+      "impressions": 11,
+      "position": 7.6
+    },
+    {
+      "a": "birthday-cake",
+      "b": "stardawg",
+      "clicks": 1,
+      "impressions": 11,
+      "position": 5.5
+    },
+    {
+      "a": "birthday-cake",
+      "b": "skywalker-og",
+      "clicks": 1,
+      "impressions": 10,
+      "position": 7.7
+    },
+    {
+      "a": "blue-cheese",
+      "b": "zkittlez-auto",
+      "clicks": 1,
+      "impressions": 10,
+      "position": 17.1
+    },
+    {
+      "a": "badazz-cookies",
+      "b": "glitter-bomb",
+      "clicks": 1,
+      "impressions": 10,
+      "position": 6.9
+    },
+    {
+      "a": "afghani",
+      "b": "hash-burger",
+      "clicks": 1,
+      "impressions": 10,
+      "position": 13.4
+    },
+    {
+      "a": "apple-fritter",
+      "b": "jack-herer",
+      "clicks": 1,
+      "impressions": 10,
+      "position": 5
+    },
+    {
+      "a": "gorilla-glue",
+      "b": "obama-runtz",
+      "clicks": 1,
+      "impressions": 10,
+      "position": 4.9
+    },
+    {
+      "a": "acapulco-gold",
+      "b": "purple-haze",
+      "clicks": 1,
+      "impressions": 10,
+      "position": 8
+    },
+    {
+      "a": "blueberry",
+      "b": "slurricane",
+      "clicks": 1,
+      "impressions": 10,
+      "position": 11.7
+    },
+    {
+      "a": "ak-47",
+      "b": "mango-kush",
+      "clicks": 1,
+      "impressions": 9,
+      "position": 5.3
+    },
+    {
+      "a": "candy-rain",
+      "b": "cheetah-piss",
+      "clicks": 1,
+      "impressions": 9,
+      "position": 7.4
+    },
+    {
+      "a": "cherry-gelato",
+      "b": "grapefruit",
+      "clicks": 1,
+      "impressions": 9,
+      "position": 4.3
+    },
+    {
+      "a": "ghost-train-haze",
+      "b": "green-crack",
+      "clicks": 1,
+      "impressions": 9,
+      "position": 4
+    },
+    {
+      "a": "apple-fritter",
+      "b": "granddaddy-purple",
+      "clicks": 1,
+      "impressions": 9,
+      "position": 12.8
+    },
+    {
+      "a": "banana-kush",
+      "b": "headbanger",
+      "clicks": 1,
+      "impressions": 9,
+      "position": 7.6
+    },
+    {
+      "a": "ak-47",
+      "b": "kali-mist",
+      "clicks": 1,
+      "impressions": 9,
+      "position": 19.4
+    },
+    {
+      "a": "bubba-kush",
+      "b": "purple-urkle",
+      "clicks": 1,
+      "impressions": 9,
+      "position": 21.1
+    },
+    {
+      "a": "biscotti",
+      "b": "watermelon-runtz",
+      "clicks": 1,
+      "impressions": 9,
+      "position": 13
+    },
+    {
+      "a": "animal-face",
+      "b": "white-fire-og",
+      "clicks": 1,
+      "impressions": 9,
+      "position": 4.8
+    },
+    {
+      "a": "afghani",
+      "b": "animal-face",
+      "clicks": 1,
+      "impressions": 8,
+      "position": 5.6
+    },
+    {
+      "a": "apple-fritter",
+      "b": "permanent-marker",
+      "clicks": 1,
+      "impressions": 8,
+      "position": 4.8
+    },
+    {
+      "a": "animal-face",
+      "b": "la-kush-cake",
+      "clicks": 1,
+      "impressions": 8,
+      "position": 4.6
+    },
+    {
+      "a": "alien-og",
+      "b": "oreoz",
+      "clicks": 1,
+      "impressions": 8,
+      "position": 7.5
+    },
+    {
+      "a": "aceh",
+      "b": "popping-candy",
+      "clicks": 1,
+      "impressions": 8,
+      "position": 14.3
+    },
+    {
+      "a": "birthday-cake",
+      "b": "wedding-pie",
+      "clicks": 1,
+      "impressions": 8,
+      "position": 8.6
+    },
+    {
+      "a": "ak-47",
+      "b": "amnesia-haze-auto",
+      "clicks": 1,
+      "impressions": 7,
+      "position": 25.3
+    },
+    {
+      "a": "ak-47",
+      "b": "chemdawg",
+      "clicks": 1,
+      "impressions": 7,
+      "position": 5
+    },
+    {
+      "a": "ak-47",
+      "b": "banana-kush",
+      "clicks": 1,
+      "impressions": 7,
+      "position": 6.1
+    },
+    {
+      "a": "black-maple",
+      "b": "blue-cheese",
+      "clicks": 1,
+      "impressions": 7,
+      "position": 9.6
+    },
+    {
+      "a": "blue-nerds",
+      "b": "frosted-cherry-cookies",
+      "clicks": 1,
+      "impressions": 7,
+      "position": 3.9
+    },
+    {
+      "a": "banana-kush",
+      "b": "fire-og",
+      "clicks": 1,
+      "impressions": 7,
+      "position": 5.6
+    },
+    {
+      "a": "bruce-banner",
+      "b": "ice",
+      "clicks": 1,
+      "impressions": 7,
+      "position": 8.3
+    },
+    {
+      "a": "amnesia-haze-auto",
+      "b": "stardawg",
+      "clicks": 1,
+      "impressions": 7,
+      "position": 4.7
+    },
+    {
+      "a": "ak-47",
+      "b": "super-silver-haze",
+      "clicks": 1,
+      "impressions": 7,
+      "position": 4
+    },
+    {
+      "a": "green-crack",
+      "b": "tangie",
+      "clicks": 1,
+      "impressions": 7,
+      "position": 5.3
+    },
+    {
+      "a": "blueberry-caviar",
+      "b": "tropicana-cookies",
+      "clicks": 1,
+      "impressions": 7,
+      "position": 8.3
+    },
+    {
+      "a": "alien-og",
+      "b": "permanent-marker",
+      "clicks": 1,
+      "impressions": 6,
+      "position": 16.7
+    },
+    {
+      "a": "animal-cookies",
+      "b": "apple-fritter",
+      "clicks": 1,
+      "impressions": 6,
+      "position": 2.7
+    },
+    {
+      "a": "black-maple",
+      "b": "black-truffle",
+      "clicks": 1,
+      "impressions": 6,
+      "position": 3
+    },
+    {
+      "a": "black-maple",
+      "b": "omg",
+      "clicks": 1,
+      "impressions": 6,
+      "position": 10.8
+    },
+    {
+      "a": "black-truffle",
+      "b": "skywalker-og",
+      "clicks": 1,
+      "impressions": 6,
+      "position": 3.3
+    },
+    {
+      "a": "blue-dream",
+      "b": "blue-dream-auto",
+      "clicks": 1,
+      "impressions": 6,
+      "position": 3.8
+    },
+    {
+      "a": "blue-dream",
+      "b": "cap-junky",
+      "clicks": 1,
+      "impressions": 6,
+      "position": 5.3
+    },
+    {
+      "a": "blue-nerds",
+      "b": "cereal-milk",
+      "clicks": 1,
+      "impressions": 6,
+      "position": 4.7
+    },
+    {
+      "a": "blue-nerds",
+      "b": "oreoz",
+      "clicks": 1,
+      "impressions": 6,
+      "position": 8.7
+    },
+    {
+      "a": "grapefruit",
+      "b": "super-lemon-haze",
+      "clicks": 1,
+      "impressions": 6,
+      "position": 8.5
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "platinum-og",
+      "clicks": 1,
+      "impressions": 6,
+      "position": 5.2
+    },
+    {
+      "a": "alien-og",
+      "b": "rs11",
+      "clicks": 1,
+      "impressions": 6,
+      "position": 3.5
+    },
+    {
+      "a": "alien-og",
+      "b": "tropicana-cookies",
+      "clicks": 1,
+      "impressions": 6,
+      "position": 4.5
+    },
+    {
+      "a": "bruce-banner",
+      "b": "tropicana-cookies",
+      "clicks": 1,
+      "impressions": 6,
+      "position": 3
+    },
+    {
+      "a": "ak-47",
+      "b": "zkittlez",
+      "clicks": 1,
+      "impressions": 6,
+      "position": 4.2
+    },
+    {
+      "a": "acdc",
+      "b": "girl-scout-cookies",
+      "clicks": 1,
+      "impressions": 5,
+      "position": 2
+    },
+    {
+      "a": "biscotti",
+      "b": "blue-cheese",
+      "clicks": 1,
+      "impressions": 5,
+      "position": 9.6
+    },
+    {
+      "a": "chemdawg",
+      "b": "mac-1",
+      "clicks": 1,
+      "impressions": 5,
+      "position": 28.8
+    },
+    {
+      "a": "animal-face",
+      "b": "glitter-bomb",
+      "clicks": 1,
+      "impressions": 5,
+      "position": 1.8
+    },
+    {
+      "a": "candyland",
+      "b": "ice",
+      "clicks": 1,
+      "impressions": 5,
+      "position": 6
+    },
+    {
+      "a": "banana-kush",
+      "b": "lemon-haze",
+      "clicks": 1,
+      "impressions": 5,
+      "position": 5
+    },
+    {
+      "a": "harlequin",
+      "b": "maui-wowie",
+      "clicks": 1,
+      "impressions": 5,
+      "position": 3.8
+    },
+    {
+      "a": "apple-fritter",
+      "b": "purple-haze",
+      "clicks": 1,
+      "impressions": 5,
+      "position": 4.8
+    },
+    {
+      "a": "apples-and-bananas",
+      "b": "tangie",
+      "clicks": 1,
+      "impressions": 5,
+      "position": 3.8
+    },
+    {
+      "a": "banana-kush",
+      "b": "white-truffle",
+      "clicks": 1,
+      "impressions": 5,
+      "position": 8
+    },
+    {
+      "a": "blue-dream",
+      "b": "pancakes",
+      "clicks": 1,
+      "impressions": 4,
+      "position": 6.3
+    },
+    {
+      "a": "blue-nerds",
+      "b": "sfv-og",
+      "clicks": 1,
+      "impressions": 4,
+      "position": 3
+    },
+    {
+      "a": "cbd-mango-haze",
+      "b": "purple-haze",
+      "clicks": 1,
+      "impressions": 4,
+      "position": 7.8
+    },
+    {
+      "a": "animal-cookies",
+      "b": "gushers",
+      "clicks": 1,
+      "impressions": 4,
+      "position": 2.3
+    },
+    {
+      "a": "harlequin",
+      "b": "jack-herer",
+      "clicks": 1,
+      "impressions": 4,
+      "position": 5.3
+    },
+    {
+      "a": "acdc",
+      "b": "jack-herer",
+      "clicks": 1,
+      "impressions": 4,
+      "position": 5.3
+    },
+    {
+      "a": "pineapple-express",
+      "b": "rs11",
+      "clicks": 1,
+      "impressions": 4,
+      "position": 26.5
+    },
+    {
+      "a": "black-maple",
+      "b": "snoop-dogg-og",
+      "clicks": 1,
+      "impressions": 4,
+      "position": 4.3
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "violator-kush",
+      "clicks": 1,
+      "impressions": 4,
+      "position": 4
+    },
+    {
+      "a": "biscotti",
+      "b": "white-rhino",
+      "clicks": 1,
+      "impressions": 4,
+      "position": 11.8
+    },
+    {
+      "a": "biscotti",
+      "b": "zlush",
+      "clicks": 1,
+      "impressions": 4,
+      "position": 5.8
+    },
+    {
+      "a": "ak-47",
+      "b": "alien-og",
+      "clicks": 1,
+      "impressions": 3,
+      "position": 4
+    },
+    {
+      "a": "apple-tartz",
+      "b": "apples-and-bananas",
+      "clicks": 1,
+      "impressions": 3,
+      "position": 4.7
+    },
+    {
+      "a": "blue-dream",
+      "b": "do-si-dos",
+      "clicks": 1,
+      "impressions": 3,
+      "position": 6
+    },
+    {
+      "a": "blueberry-muffins",
+      "b": "popping-candy",
+      "clicks": 1,
+      "impressions": 3,
+      "position": 4.3
+    },
+    {
+      "a": "congolese",
+      "b": "malawi-gold",
+      "clicks": 1,
+      "impressions": 3,
+      "position": 2.7
+    },
+    {
+      "a": "black-maple",
+      "b": "gelato-cake",
+      "clicks": 1,
+      "impressions": 3,
+      "position": 5
+    },
+    {
+      "a": "animal-cocktail",
+      "b": "glitter-bomb",
+      "clicks": 1,
+      "impressions": 3,
+      "position": 6.3
+    },
+    {
+      "a": "animal-face",
+      "b": "granddaddy-purple",
+      "clicks": 1,
+      "impressions": 3,
+      "position": 3
+    },
+    {
+      "a": "casey-jones",
+      "b": "lime-skunk",
+      "clicks": 1,
+      "impressions": 3,
+      "position": 6
+    },
+    {
+      "a": "pineapple-express",
+      "b": "wedding-cake",
+      "clicks": 1,
+      "impressions": 3,
+      "position": 4
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "purple-gushers",
+      "clicks": 1,
+      "impressions": 3,
+      "position": 8
+    },
+    {
+      "a": "animal-cookies",
+      "b": "purple-urkle",
+      "clicks": 1,
+      "impressions": 3,
+      "position": 16.7
+    },
+    {
+      "a": "acapulco-gold",
+      "b": "strawberry-lemonade",
+      "clicks": 1,
+      "impressions": 3,
+      "position": 3.7
+    },
+    {
+      "a": "acapulco-gold",
+      "b": "wedding-crashers",
+      "clicks": 1,
+      "impressions": 3,
+      "position": 2.7
+    },
+    {
+      "a": "ak-47",
+      "b": "white-fire-og",
+      "clicks": 1,
+      "impressions": 3,
+      "position": 5.7
+    },
+    {
+      "a": "aceh",
+      "b": "malawi-gold",
+      "clicks": 1,
+      "impressions": 2,
+      "position": 7
+    },
+    {
+      "a": "ak-47",
+      "b": "pave",
+      "clicks": 1,
+      "impressions": 2,
+      "position": 2
+    },
+    {
+      "a": "animal-face",
+      "b": "og-kush-auto",
+      "clicks": 1,
+      "impressions": 2,
+      "position": 2
+    },
+    {
+      "a": "apple-fritter",
+      "b": "skywalker-og",
+      "clicks": 1,
+      "impressions": 2,
+      "position": 1.5
+    },
+    {
+      "a": "acapulco-gold",
+      "b": "bruce-banner",
+      "clicks": 1,
+      "impressions": 2,
+      "position": 4.5
+    },
+    {
+      "a": "afghan-kush",
+      "b": "candy-rain",
+      "clicks": 1,
+      "impressions": 2,
+      "position": 31
+    },
+    {
+      "a": "congolese",
+      "b": "super-silver-haze",
+      "clicks": 1,
+      "impressions": 2,
+      "position": 3
+    },
+    {
+      "a": "chocolope",
+      "b": "kilimanjaro",
+      "clicks": 1,
+      "impressions": 2,
+      "position": 3
+    },
+    {
+      "a": "e85",
+      "b": "maui-wowie",
+      "clicks": 1,
+      "impressions": 2,
+      "position": 8
+    },
+    {
+      "a": "animal-mints",
+      "b": "tahoe-og",
+      "clicks": 1,
+      "impressions": 2,
+      "position": 6.5
+    },
+    {
+      "a": "black-maple",
+      "b": "tahoe-og",
+      "clicks": 1,
+      "impressions": 2,
+      "position": 6.5
+    },
+    {
+      "a": "animal-mints",
+      "b": "trainwreck",
+      "clicks": 1,
+      "impressions": 2,
+      "position": 5
+    },
+    {
+      "a": "afghani",
+      "b": "black-maple",
+      "clicks": 1,
+      "impressions": 1,
+      "position": 3
+    },
+    {
+      "a": "biscotti",
+      "b": "dutch-treat",
+      "clicks": 1,
+      "impressions": 1,
+      "position": 2
+    },
+    {
+      "a": "black-maple",
+      "b": "blue-nerds",
+      "clicks": 1,
+      "impressions": 1,
+      "position": 2
+    },
+    {
+      "a": "blockberry",
+      "b": "tahoe-og",
+      "clicks": 1,
+      "impressions": 1,
+      "position": 6
+    },
+    {
+      "a": "cbd-mango-haze",
+      "b": "j1",
+      "clicks": 1,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "a": "afghan-kush",
+      "b": "lime-skunk",
+      "clicks": 1,
+      "impressions": 1,
+      "position": 14
+    },
+    {
+      "a": "animal-face",
+      "b": "sfv-og",
+      "clicks": 1,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "a": "black-maple",
+      "b": "whitethorn-rose",
+      "clicks": 1,
+      "impressions": 1,
+      "position": 1
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "stardawg",
+      "clicks": 0,
+      "impressions": 160,
+      "position": 6.7
+    },
+    {
+      "a": "pineapple-express",
+      "b": "runtz",
+      "clicks": 0,
+      "impressions": 89,
+      "position": 9.2
+    },
+    {
+      "a": "gorilla-glue",
+      "b": "runtz",
+      "clicks": 0,
+      "impressions": 87,
+      "position": 11
+    },
+    {
+      "a": "biscotti",
+      "b": "runtz",
+      "clicks": 0,
+      "impressions": 86,
+      "position": 16.3
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "lemon-haze",
+      "clicks": 0,
+      "impressions": 85,
+      "position": 9.7
+    },
+    {
+      "a": "durban-poison",
+      "b": "maui-wowie",
+      "clicks": 0,
+      "impressions": 76,
+      "position": 6.2
+    },
+    {
+      "a": "gorilla-glue",
+      "b": "grease-monkey",
+      "clicks": 0,
+      "impressions": 69,
+      "position": 15.6
+    },
+    {
+      "a": "blue-dream",
+      "b": "sour-diesel",
+      "clicks": 0,
+      "impressions": 64,
+      "position": 19.3
+    },
+    {
+      "a": "jack-herer",
+      "b": "super-lemon-haze",
+      "clicks": 0,
+      "impressions": 63,
+      "position": 7.7
+    },
+    {
+      "a": "acapulco-gold",
+      "b": "jack-herer",
+      "clicks": 0,
+      "impressions": 59,
+      "position": 5.8
+    },
+    {
+      "a": "green-crack",
+      "b": "maui-wowie",
+      "clicks": 0,
+      "impressions": 58,
+      "position": 4.9
+    },
+    {
+      "a": "chemdawg",
+      "b": "gelato-41",
+      "clicks": 0,
+      "impressions": 57,
+      "position": 8.2
+    },
+    {
+      "a": "cherry-gelato",
+      "b": "super-lemon-haze",
+      "clicks": 0,
+      "impressions": 56,
+      "position": 17.9
+    },
+    {
+      "a": "biscotti",
+      "b": "strawberry-auto",
+      "clicks": 0,
+      "impressions": 56,
+      "position": 63.3
+    },
+    {
+      "a": "cherry-pie",
+      "b": "gorilla-glue",
+      "clicks": 0,
+      "impressions": 55,
+      "position": 26.7
+    },
+    {
+      "a": "banana-kush",
+      "b": "gelato-33",
+      "clicks": 0,
+      "impressions": 54,
+      "position": 52.5
+    },
+    {
+      "a": "apple-fritter",
+      "b": "blue-dream",
+      "clicks": 0,
+      "impressions": 53,
+      "position": 7.1
+    },
+    {
+      "a": "animal-mints",
+      "b": "banana-kush",
+      "clicks": 0,
+      "impressions": 52,
+      "position": 40.4
+    },
+    {
+      "a": "biscotti",
+      "b": "strawberry-cough",
+      "clicks": 0,
+      "impressions": 51,
+      "position": 48.9
+    },
+    {
+      "a": "jack-herer",
+      "b": "super-silver-haze",
+      "clicks": 0,
+      "impressions": 50,
+      "position": 7.3
+    },
+    {
+      "a": "blueberry",
+      "b": "zkittlez-auto",
+      "clicks": 0,
+      "impressions": 49,
+      "position": 25.8
+    },
+    {
+      "a": "granddaddy-purple",
+      "b": "zkittlez-auto",
+      "clicks": 0,
+      "impressions": 49,
+      "position": 14.5
+    },
+    {
+      "a": "black-truffle",
+      "b": "oreoz",
+      "clicks": 0,
+      "impressions": 48,
+      "position": 16
+    },
+    {
+      "a": "animal-cookies",
+      "b": "zkittlez",
+      "clicks": 0,
+      "impressions": 48,
+      "position": 27.8
+    },
+    {
+      "a": "green-crack",
+      "b": "strawberry-cough",
+      "clicks": 0,
+      "impressions": 46,
+      "position": 5.8
+    },
+    {
+      "a": "apple-fritter",
+      "b": "sunset-sherbet",
+      "clicks": 0,
+      "impressions": 46,
+      "position": 8
+    },
+    {
+      "a": "blue-dream",
+      "b": "runtz-auto",
+      "clicks": 0,
+      "impressions": 45,
+      "position": 10.5
+    },
+    {
+      "a": "og-kush",
+      "b": "skywalker-og",
+      "clicks": 0,
+      "impressions": 45,
+      "position": 11.2
+    },
+    {
+      "a": "bubba-kush",
+      "b": "northern-lights",
+      "clicks": 0,
+      "impressions": 44,
+      "position": 6.9
+    },
+    {
+      "a": "biscotti",
+      "b": "gushers",
+      "clicks": 0,
+      "impressions": 44,
+      "position": 22.3
+    },
+    {
+      "a": "acapulco-gold",
+      "b": "pineapple-express",
+      "clicks": 0,
+      "impressions": 43,
+      "position": 5.3
+    },
+    {
+      "a": "candy-fumez",
+      "b": "carbon-candy",
+      "clicks": 0,
+      "impressions": 43,
+      "position": 28.6
+    },
+    {
+      "a": "durban-poison",
+      "b": "jack-herer",
+      "clicks": 0,
+      "impressions": 43,
+      "position": 10.4
+    },
+    {
+      "a": "banana-kush",
+      "b": "blue-dream",
+      "clicks": 0,
+      "impressions": 42,
+      "position": 28.8
+    },
+    {
+      "a": "haze",
+      "b": "jack-herer",
+      "clicks": 0,
+      "impressions": 42,
+      "position": 6
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "jack-herer",
+      "clicks": 0,
+      "impressions": 41,
+      "position": 9.9
+    },
+    {
+      "a": "banana-kush",
+      "b": "la-kush-cake",
+      "clicks": 0,
+      "impressions": 41,
+      "position": 8.3
+    },
+    {
+      "a": "badazz-cookies",
+      "b": "pancakes",
+      "clicks": 0,
+      "impressions": 40,
+      "position": 20.9
+    },
+    {
+      "a": "banana-kush",
+      "b": "pancakes",
+      "clicks": 0,
+      "impressions": 40,
+      "position": 30.4
+    },
+    {
+      "a": "haze",
+      "b": "super-silver-haze",
+      "clicks": 0,
+      "impressions": 40,
+      "position": 12.6
+    },
+    {
+      "a": "bubba-kush",
+      "b": "pre-98-bubba-kush",
+      "clicks": 0,
+      "impressions": 40,
+      "position": 7.7
+    },
+    {
+      "a": "blue-nerds",
+      "b": "watermelon-runtz",
+      "clicks": 0,
+      "impressions": 40,
+      "position": 12.2
+    },
+    {
+      "a": "biscotti",
+      "b": "rainbow-sherbet",
+      "clicks": 0,
+      "impressions": 39,
+      "position": 16.9
+    },
+    {
+      "a": "bubba-kush",
+      "b": "hindu-kush",
+      "clicks": 0,
+      "impressions": 39,
+      "position": 6
+    },
+    {
+      "a": "animal-face",
+      "b": "animal-mints",
+      "clicks": 0,
+      "impressions": 38,
+      "position": 5
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "watermelon",
+      "clicks": 0,
+      "impressions": 38,
+      "position": 19.3
+    },
+    {
+      "a": "biscotti",
+      "b": "pancakes",
+      "clicks": 0,
+      "impressions": 37,
+      "position": 34.7
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "blue-dream",
+      "clicks": 0,
+      "impressions": 37,
+      "position": 8.5
+    },
+    {
+      "a": "afghan-kush",
+      "b": "purple-kush",
+      "clicks": 0,
+      "impressions": 37,
+      "position": 9.4
+    },
+    {
+      "a": "animal-cookies",
+      "b": "sour-diesel",
+      "clicks": 0,
+      "impressions": 37,
+      "position": 25.5
+    },
+    {
+      "a": "blue-dream",
+      "b": "gelato-33",
+      "clicks": 0,
+      "impressions": 36,
+      "position": 8.7
+    },
+    {
+      "a": "blue-dream",
+      "b": "gorilla-glue",
+      "clicks": 0,
+      "impressions": 36,
+      "position": 8.4
+    },
+    {
+      "a": "mimosa",
+      "b": "pineapple-express",
+      "clicks": 0,
+      "impressions": 36,
+      "position": 14.8
+    },
+    {
+      "a": "alien-og",
+      "b": "cake-mix",
+      "clicks": 0,
+      "impressions": 35,
+      "position": 30.5
+    },
+    {
+      "a": "bubba-kush",
+      "b": "purple-kush",
+      "clicks": 0,
+      "impressions": 35,
+      "position": 13.9
+    },
+    {
+      "a": "blackberry-kush",
+      "b": "cake-mix",
+      "clicks": 0,
+      "impressions": 34,
+      "position": 44.4
+    },
+    {
+      "a": "gelato",
+      "b": "runtz-auto",
+      "clicks": 0,
+      "impressions": 34,
+      "position": 26
+    },
+    {
+      "a": "biscotti",
+      "b": "guava-kush",
+      "clicks": 0,
+      "impressions": 34,
+      "position": 22.5
+    },
+    {
+      "a": "banana-kush",
+      "b": "gushers",
+      "clicks": 0,
+      "impressions": 34,
+      "position": 5.1
+    },
+    {
+      "a": "ak-47",
+      "b": "blue-dream",
+      "clicks": 0,
+      "impressions": 33,
+      "position": 6.6
+    },
+    {
+      "a": "animal-cookies",
+      "b": "snowman",
+      "clicks": 0,
+      "impressions": 33,
+      "position": 26.4
+    },
+    {
+      "a": "chronic",
+      "b": "og-kush",
+      "clicks": 0,
+      "impressions": 33,
+      "position": 8.8
+    },
+    {
+      "a": "gelato-33",
+      "b": "wedding-cake",
+      "clicks": 0,
+      "impressions": 33,
+      "position": 17
+    },
+    {
+      "a": "animal-cookies",
+      "b": "i-95",
+      "clicks": 0,
+      "impressions": 33,
+      "position": 31.3
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "pineapple-express",
+      "clicks": 0,
+      "impressions": 33,
+      "position": 7.6
+    },
+    {
+      "a": "black-truffle",
+      "b": "blackberry-kush",
+      "clicks": 0,
+      "impressions": 32,
+      "position": 17.8
+    },
+    {
+      "a": "blackberry-kush",
+      "b": "purple-kush",
+      "clicks": 0,
+      "impressions": 32,
+      "position": 16.5
+    },
+    {
+      "a": "banana-kush",
+      "b": "blackberry-kush",
+      "clicks": 0,
+      "impressions": 31,
+      "position": 8.3
+    },
+    {
+      "a": "candy-fumez",
+      "b": "remedy",
+      "clicks": 0,
+      "impressions": 31,
+      "position": 26.6
+    },
+    {
+      "a": "gorilla-glue",
+      "b": "og-kush",
+      "clicks": 0,
+      "impressions": 31,
+      "position": 8.5
+    },
+    {
+      "a": "banana-cream-cake",
+      "b": "banana-kush",
+      "clicks": 0,
+      "impressions": 30,
+      "position": 25.6
+    },
+    {
+      "a": "black-maple",
+      "b": "blackberry-kush",
+      "clicks": 0,
+      "impressions": 30,
+      "position": 38.5
+    },
+    {
+      "a": "biscotti",
+      "b": "gelato-33",
+      "clicks": 0,
+      "impressions": 30,
+      "position": 6.7
+    },
+    {
+      "a": "animal-face",
+      "b": "kush-mints",
+      "clicks": 0,
+      "impressions": 30,
+      "position": 13.9
+    },
+    {
+      "a": "aceh",
+      "b": "moroccan-peaches",
+      "clicks": 0,
+      "impressions": 30,
+      "position": 22.9
+    },
+    {
+      "a": "apple-fritter",
+      "b": "runtz-auto",
+      "clicks": 0,
+      "impressions": 29,
+      "position": 12.6
+    },
+    {
+      "a": "biscotti",
+      "b": "pink-runtz",
+      "clicks": 0,
+      "impressions": 29,
+      "position": 40.4
+    },
+    {
+      "a": "gelato-33",
+      "b": "og-kush",
+      "clicks": 0,
+      "impressions": 29,
+      "position": 8.4
+    },
+    {
+      "a": "gelato",
+      "b": "wedding-cake",
+      "clicks": 0,
+      "impressions": 29,
+      "position": 24.6
+    },
+    {
+      "a": "ak-47",
+      "b": "pineapple-express",
+      "clicks": 0,
+      "impressions": 29,
+      "position": 16.4
+    },
+    {
+      "a": "ak-47",
+      "b": "purple-haze",
+      "clicks": 0,
+      "impressions": 29,
+      "position": 13
+    },
+    {
+      "a": "banana-kush",
+      "b": "zoap",
+      "clicks": 0,
+      "impressions": 29,
+      "position": 21.9
+    },
+    {
+      "a": "acdc",
+      "b": "candy-rain",
+      "clicks": 0,
+      "impressions": 28,
+      "position": 23.1
+    },
+    {
+      "a": "cherry-pie",
+      "b": "pineapple-express",
+      "clicks": 0,
+      "impressions": 28,
+      "position": 9
+    },
+    {
+      "a": "og-kush",
+      "b": "white-widow",
+      "clicks": 0,
+      "impressions": 28,
+      "position": 6.7
+    },
+    {
+      "a": "ak-47",
+      "b": "pennywise",
+      "clicks": 0,
+      "impressions": 28,
+      "position": 7.8
+    },
+    {
+      "a": "biscotti",
+      "b": "og-kush",
+      "clicks": 0,
+      "impressions": 27,
+      "position": 11.6
+    },
+    {
+      "a": "purple-haze",
+      "b": "super-lemon-haze",
+      "clicks": 0,
+      "impressions": 27,
+      "position": 14
+    },
+    {
+      "a": "banana-cream-cake",
+      "b": "og-kush",
+      "clicks": 0,
+      "impressions": 26,
+      "position": 16.8
+    },
+    {
+      "a": "biscotti",
+      "b": "grape-pie",
+      "clicks": 0,
+      "impressions": 26,
+      "position": 19.3
+    },
+    {
+      "a": "candy-fumez",
+      "b": "cherry-popperz",
+      "clicks": 0,
+      "impressions": 26,
+      "position": 22.2
+    },
+    {
+      "a": "candy-rain",
+      "b": "gelato-41",
+      "clicks": 0,
+      "impressions": 26,
+      "position": 15.4
+    },
+    {
+      "a": "haze",
+      "b": "purple-haze",
+      "clicks": 0,
+      "impressions": 26,
+      "position": 15.7
+    },
+    {
+      "a": "ak-47",
+      "b": "lemon-haze",
+      "clicks": 0,
+      "impressions": 26,
+      "position": 10.2
+    },
+    {
+      "a": "cbd-mango-haze",
+      "b": "lemon-haze",
+      "clicks": 0,
+      "impressions": 26,
+      "position": 7.4
+    },
+    {
+      "a": "alien-og",
+      "b": "purple-kush",
+      "clicks": 0,
+      "impressions": 26,
+      "position": 41.2
+    },
+    {
+      "a": "biscotti",
+      "b": "white-cherries",
+      "clicks": 0,
+      "impressions": 26,
+      "position": 31.5
+    },
+    {
+      "a": "animal-cookies",
+      "b": "biscotti",
+      "clicks": 0,
+      "impressions": 25,
+      "position": 4.2
+    },
+    {
+      "a": "animal-cookies",
+      "b": "mango-fruz",
+      "clicks": 0,
+      "impressions": 25,
+      "position": 34.4
+    },
+    {
+      "a": "banana-kush",
+      "b": "cherry-limeade",
+      "clicks": 0,
+      "impressions": 25,
+      "position": 14.3
+    },
+    {
+      "a": "banana-kush",
+      "b": "plum-gelato",
+      "clicks": 0,
+      "impressions": 25,
+      "position": 39.3
+    },
+    {
+      "a": "biscotti",
+      "b": "runtz-auto",
+      "clicks": 0,
+      "impressions": 25,
+      "position": 42
+    },
+    {
+      "a": "bubba-kush",
+      "b": "remedy",
+      "clicks": 0,
+      "impressions": 25,
+      "position": 19
+    },
+    {
+      "a": "banana-cream-cake",
+      "b": "cake-mix",
+      "clicks": 0,
+      "impressions": 25,
+      "position": 34.2
+    },
+    {
+      "a": "cherry-gelato",
+      "b": "pink-lemonade",
+      "clicks": 0,
+      "impressions": 25,
+      "position": 21.4
+    },
+    {
+      "a": "mango-kush",
+      "b": "white-widow",
+      "clicks": 0,
+      "impressions": 25,
+      "position": 17.8
+    },
+    {
+      "a": "biscotti",
+      "b": "super-runtz",
+      "clicks": 0,
+      "impressions": 25,
+      "position": 33.7
+    },
+    {
+      "a": "cake-mix",
+      "b": "cbd-shark",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 30.7
+    },
+    {
+      "a": "cherry-popperz",
+      "b": "zkittlez-auto",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 29.8
+    },
+    {
+      "a": "grape-pie",
+      "b": "og-kush",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 6.4
+    },
+    {
+      "a": "haze",
+      "b": "tangie",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 7.1
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "kali-mist",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 7.1
+    },
+    {
+      "a": "northern-lights",
+      "b": "purple-kush",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 9.2
+    },
+    {
+      "a": "colombian-gold",
+      "b": "panama-red",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 8.7
+    },
+    {
+      "a": "afghan-kush",
+      "b": "pineapple-kush",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 17.2
+    },
+    {
+      "a": "cake-mix",
+      "b": "platinum-og",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 35.3
+    },
+    {
+      "a": "sour-diesel",
+      "b": "super-silver-haze",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 12
+    },
+    {
+      "a": "acdc",
+      "b": "strawberry-shortcake",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 13.9
+    },
+    {
+      "a": "afghani",
+      "b": "thai",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 10.4
+    },
+    {
+      "a": "cadillac-rainbow",
+      "b": "zkittlez-auto",
+      "clicks": 0,
+      "impressions": 24,
+      "position": 17.2
+    },
+    {
+      "a": "biscotti",
+      "b": "rs11",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 4
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "blueberry-auto",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 12.7
+    },
+    {
+      "a": "chemdawg",
+      "b": "og-kush",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 10.8
+    },
+    {
+      "a": "banana-kush",
+      "b": "grape-gas",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 16.6
+    },
+    {
+      "a": "grapefruit",
+      "b": "haze",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 16.3
+    },
+    {
+      "a": "green-crack",
+      "b": "jack-herer",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 7
+    },
+    {
+      "a": "green-crack",
+      "b": "sour-diesel",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 8
+    },
+    {
+      "a": "biscotti",
+      "b": "lemon-gushers",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 43.7
+    },
+    {
+      "a": "afghan-kush",
+      "b": "pineapple-express",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 17.7
+    },
+    {
+      "a": "banana-kush",
+      "b": "purple-kush",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 26.7
+    },
+    {
+      "a": "banana-cream-cake",
+      "b": "runtz",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 11.9
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "zkittlez",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 16.3
+    },
+    {
+      "a": "animal-face",
+      "b": "zkittlez",
+      "clicks": 0,
+      "impressions": 23,
+      "position": 41
+    },
+    {
+      "a": "afghan-kush",
+      "b": "bubba-kush",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 8.2
+    },
+    {
+      "a": "animal-cookies",
+      "b": "pineapple-kush",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 49.2
+    },
+    {
+      "a": "black-maple",
+      "b": "carbon-candy",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 37.1
+    },
+    {
+      "a": "blue-dream",
+      "b": "gelato-auto",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 12.5
+    },
+    {
+      "a": "blue-dream",
+      "b": "pineapple-kush",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 7.2
+    },
+    {
+      "a": "girl-scout-cookies",
+      "b": "white-widow",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 5.5
+    },
+    {
+      "a": "animal-mints",
+      "b": "gorilla-glue",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 10
+    },
+    {
+      "a": "haze",
+      "b": "pink-lemonade",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 12.5
+    },
+    {
+      "a": "jack-herer",
+      "b": "pink-lemonade",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 8.1
+    },
+    {
+      "a": "jack-herer",
+      "b": "strawberry-cough",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 7.2
+    },
+    {
+      "a": "green-crack",
+      "b": "lemon-haze",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 7.2
+    },
+    {
+      "a": "banana-kush",
+      "b": "platinum-og",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 11.6
+    },
+    {
+      "a": "carbon-candy",
+      "b": "strawberry-og",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 21.9
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "sundae-float",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 10
+    },
+    {
+      "a": "banana-kush",
+      "b": "white-cherry-gelato",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 15.5
+    },
+    {
+      "a": "blue-cheese",
+      "b": "white-truffle",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 41.1
+    },
+    {
+      "a": "cadillac-rainbow",
+      "b": "white-truffle",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 12.9
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "zparkiez",
+      "clicks": 0,
+      "impressions": 22,
+      "position": 12.3
+    },
+    {
+      "a": "alien-og",
+      "b": "apple-fritter",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 28.8
+    },
+    {
+      "a": "banana-kush",
+      "b": "og-kush",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 11.9
+    },
+    {
+      "a": "biscotti",
+      "b": "wedding-pie",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 21.4
+    },
+    {
+      "a": "blue-dream-auto",
+      "b": "pink-runtz",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 6.1
+    },
+    {
+      "a": "blue-dream",
+      "b": "blueberry-muffins",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 5
+    },
+    {
+      "a": "blue-dream",
+      "b": "og-kush",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 8.7
+    },
+    {
+      "a": "blueberry-muffins",
+      "b": "gorilla-glue",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 4.7
+    },
+    {
+      "a": "bubba-kush",
+      "b": "candy-fumez",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 16.8
+    },
+    {
+      "a": "blue-nerds",
+      "b": "cherry-pie",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 7.1
+    },
+    {
+      "a": "gelato",
+      "b": "sundae-driver",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 23.3
+    },
+    {
+      "a": "girl-scout-cookies",
+      "b": "og-kush",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 7.8
+    },
+    {
+      "a": "biscotti",
+      "b": "glitter-bomb",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 4.5
+    },
+    {
+      "a": "gorilla-glue",
+      "b": "pineapple-express",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 7.4
+    },
+    {
+      "a": "biscotti",
+      "b": "mochi",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 5.9
+    },
+    {
+      "a": "gorilla-glue",
+      "b": "sunset-sherbet",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 6.7
+    },
+    {
+      "a": "black-maple",
+      "b": "tropicana-cookies",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 6.2
+    },
+    {
+      "a": "blueberry",
+      "b": "white-truffle",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 13.2
+    },
+    {
+      "a": "animal-cocktail",
+      "b": "z-cube",
+      "clicks": 0,
+      "impressions": 21,
+      "position": 21.7
+    },
+    {
+      "a": "amnesia-haze",
+      "b": "banana-kush",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 7.1
+    },
+    {
+      "a": "banana-kush",
+      "b": "blueberry-auto",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 17.2
+    },
+    {
+      "a": "biscotti",
+      "b": "oreoz",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 6.1
+    },
+    {
+      "a": "blue-dream",
+      "b": "gorilla-glue-auto",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 12.7
+    },
+    {
+      "a": "blue-dream-auto",
+      "b": "cherry-pie",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 11.8
+    },
+    {
+      "a": "do-si-dos",
+      "b": "gelato",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 18.7
+    },
+    {
+      "a": "do-si-dos",
+      "b": "wedding-cake",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 9.6
+    },
+    {
+      "a": "blue-dream",
+      "b": "glitter-bomb",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 3.3
+    },
+    {
+      "a": "candy-rain",
+      "b": "grease-monkey",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 11.7
+    },
+    {
+      "a": "aceh",
+      "b": "lemon-gushers",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 15.1
+    },
+    {
+      "a": "cherry-gelato",
+      "b": "lemon-haze",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 7.4
+    },
+    {
+      "a": "birthday-cake",
+      "b": "pineapple-express",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 12.5
+    },
+    {
+      "a": "animal-cocktail",
+      "b": "sunset-sherbet",
+      "clicks": 0,
+      "impressions": 20,
+      "position": 8.5
+    }
+  ]
+}

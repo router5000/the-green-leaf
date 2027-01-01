@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next'
 import { getSortedPostsData } from '@/lib/posts'
-import { getStrainCatalogSafe, isThinStrain } from '@/lib/strainCatalog'
+import { getStrainCatalogSafe, isIndexableStrain } from '@/lib/strainCatalog'
 import { topicClusters, matchesCluster } from '@/app/topics/topicClusters'
 import { getAllComparisonPairs } from '@/lib/strainComparisons'
 import { contentDate, latestDate, strainContentUpdatedAt } from '@/lib/contentDates'
@@ -70,11 +70,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.8,
   }))
 
-  // Strain pages — thin profiles (noindex,follow) are excluded so the sitemap
+  // Strain pages — thin or unsourced profiles (noindex,follow) are excluded so the sitemap
   // only lists URLs we actually want indexed. Same timestamp as the visible
   // "Updated" label and JSON-LD dateModified; seed-only rows get no lastmod.
   const strainPages: MetadataRoute.Sitemap = catalog
-    .filter((s) => !isThinStrain(s))
+    .filter(isIndexableStrain)
     .map((s) => ({
       url: `${baseUrl}/strains/${s.slug}`,
       lastModified: contentAtBySlug.get(s.slug) ?? undefined,
@@ -82,13 +82,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.7,
     }))
 
-  // Comparison pages: only the curated, indexable set (hub pairs + pairs with
-  // real search demand; see getAllComparisonPairs). Pairs with a thin strain are
-  // noindex, so they stay out of the sitemap too. lastmod = newer of the two
-  // strains' content dates.
-  const thinSlugs = new Set(catalog.filter(isThinStrain).map((s) => s.slug))
+  // Comparison pages: only the capped indexable set (~50: hub pairs, then pairs
+  // with real search demand; both strains indexable — see getAllComparisonPairs).
+  // lastmod = newer of the two strains' content dates.
+  const indexableSlugs = new Set(catalog.filter(isIndexableStrain).map((s) => s.slug))
   const comparisonPages: MetadataRoute.Sitemap = getAllComparisonPairs(catalog)
-    .filter((p) => !thinSlugs.has(p.a) && !thinSlugs.has(p.b))
+    .filter((p) => catalog.length === 0 || (indexableSlugs.has(p.a) && indexableSlugs.has(p.b)))
     .map((p) => ({
       url: `${baseUrl}/strains/compare/${p.slug}`,
       lastModified: latestDate(contentAtBySlug.get(p.a), contentAtBySlug.get(p.b)),

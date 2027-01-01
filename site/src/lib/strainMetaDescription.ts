@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { getSupabase } from '@/lib/supabase'
-import { getStrainCatalogSafe, isThinStrain } from '@/lib/strainCatalog'
+import { getStrainCatalogSafe, isNoindexStrain } from '@/lib/strainCatalog'
+import { hasMedicalClaim, neutralizeStrainCopy } from '@/lib/medicalClaims'
 import { buildStrainDescription, buildStrainTitle, DESC_MIN, DESC_MAX } from '@/lib/strainSeoText'
 import { getStrainAliases, titleAliasFor } from '@/lib/strainAliases'
 import { hideUnsourced, SOURCES_EMBED } from '@/lib/sourcedFields'
@@ -39,7 +40,8 @@ export function strainSeoRow(data: Pick<StrainMetaRow, 'strain_seo'>): StrainSeo
  */
 export function resolveStrainDescription(data: StrainMetaRow, slug = ''): string {
   const seo = strainSeoRow(data)?.meta_description?.trim()
-  if (seo && seo.length >= DESC_MIN && seo.length <= DESC_MAX && /[.!?]$/.test(seo)) return seo
+  // A DB meta description with uncited medical-use wording is never used.
+  if (seo && seo.length >= DESC_MIN && seo.length <= DESC_MAX && /[.!?]$/.test(seo) && !hasMedicalClaim(seo)) return seo
   return buildStrainMetaDescription(data, slug)
 }
 
@@ -57,7 +59,7 @@ export async function generateMetadata({
       .eq('slug', slug)
       .single()
     const row = (result as unknown as { data: StrainMetaRow | null }).data
-    data = row ? hideUnsourced(row) : null
+    data = row ? neutralizeStrainCopy(hideUnsourced(row)) : null
   } catch {
     // env vars unavailable during static build
   }
@@ -69,10 +71,11 @@ export async function generateMetadata({
   const title = buildStrainTitle(data.name, titleAliasFor(slug))
   const description = resolveStrainDescription(data, slug)
 
-  // Thin-page gate: below THIN_STRAIN_WORD_THRESHOLD visible words the
-  // profile stays live and linked but is kept out of the index.
+  // Index gate: a thin profile (below THIN_STRAIN_WORD_THRESHOLD visible words)
+  // or one with no Sources block stays live but is kept out of the index.
+  // Same predicate as sitemap.xml and the X-Robots-Tag in proxy.ts.
   const catalogRow = (await getStrainCatalogSafe()).find((c) => c.slug === slug)
-  const thin = catalogRow ? isThinStrain(catalogRow) : false
+  const thin = catalogRow ? isNoindexStrain(catalogRow) : false
 
   return {
     title,

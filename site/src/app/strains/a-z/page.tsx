@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { getStrainCatalogSafe, isThinStrain } from '@/lib/strainCatalog'
+import { getStrainCatalogSafe, isNoindexStrain } from '@/lib/strainCatalog'
 
 export const revalidate = 86400
 
@@ -25,10 +25,10 @@ function letterOf(name: string): string {
 
 export default async function StrainsAZPage() {
   const catalog = await getStrainCatalogSafe()
-  // Same thin-page gate as sitemap.xml and strain robots: noindex strains are
-  // omitted so they are not linked. Once a profile crosses the word threshold,
-  // isThinStrain flips and it appears here automatically (daily revalidate).
-  const listed = catalog.filter((s) => !isThinStrain(s))
+  // Same index gate as sitemap.xml and strain robots: noindex strains (thin or
+  // unsourced) are omitted so they are not linked. Once a profile crosses the
+  // word threshold and cites a source, isNoindexStrain flips and it appears here automatically (daily revalidate).
+  const listed = catalog.filter((s) => !isNoindexStrain(s))
   const groups = new Map<string, { name: string; slug: string; strain_type: string }[]>()
   for (const s of [...listed].sort((a, b) => a.name.localeCompare(b.name))) {
     const l = letterOf(s.name)

@@ -1,6 +1,7 @@
-import { COMPARISON_PAIRS, SEARCH_TRAFFIC_PAIRS, MANUAL_SEARCH_PAIRS } from '@/data/strainComparisonPairs'
-import { isThinStrain, type CatalogStrain } from '@/lib/strainCatalog'
-import { canonicalCompareSlug } from '@/lib/compareSlug'
+import { COMPARISON_PAIRS } from '@/data/strainComparisonPairs'
+import compareDemand from '@/data/compareDemand.json'
+import { isIndexableStrain, isNoindexStrain, type CatalogStrain } from '@/lib/strainCatalog'
+import { selectCappedComparePairs, type DemandPair } from '@/lib/compareCap'
 
 /**
  * Single source of truth for which /strains/compare/<a>-vs-<b> URLs we link
@@ -46,49 +47,36 @@ export function getPopularStrains(catalog: CatalogStrain[], limit = POPULAR_STRA
 
 const memo = new WeakMap<CatalogStrain[], ComparisonPair[]>()
 
+const DEMAND_PAIRS: DemandPair[] = (compareDemand as { pairs: DemandPair[] }).pairs
+
 /**
- * The curated compare set — the ONLY /strains/compare/<a>-vs-<b> URLs we link,
- * list in sitemap.xml, and allow to be indexed:
- *   1. COMPARISON_PAIRS: the 15 hand-picked pairs shown on the /strains/compare hub.
- *   2. SEARCH_TRAFFIC_PAIRS: pairs that earned real Google Search Console demand
- *      (>= 1 click, or >= 30 impressions at position <= 10; see
- *      scripts/build_compare_allowlist.py), while both strains are non-thin.
- *   3. MANUAL_SEARCH_PAIRS: the hand-reviewed search-demand pairs, same thin gate.
- *
- * The old "auto pairs" pass (every profile paired with up to 2 popular strains)
- * was removed in the Dec 2026 core-update cleanup: it produced hundreds of
- * templated pages with no search demand behind them. Any other pair still
- * renders for visitors (picker / ?a=&b=) but is noindex,follow and unlinked.
- * Deterministic; one URL per unordered pair. Empty catalog => curated only.
+ * The capped compare set — the ONLY /strains/compare/<a>-vs-<b> URLs we link,
+ * list in sitemap.xml, and allow to be indexed (about 50; see compareCap.ts):
+ *   1. COMPARISON_PAIRS: the 15 hand-picked pairs on the /strains/compare hub.
+ *   2. Pairs with real Google Search Console demand (data/compareDemand.json,
+ *      Sep 1–Dec 12 2026, reverse-order URLs merged), by clicks then impressions.
+ * Both strains must be indexable (not thin AND sourced — isIndexableStrain), so
+ * a pair drops out automatically while either profile is noindex and can come
+ * back once both are sourced. Every other pair still renders for visitors
+ * (picker / ?a=&b=) but is noindex,follow, unlinked and not in the sitemap;
+ * reverse-order URLs keep 301ing to the alphabetical slug (proxy.ts).
+ * Empty catalog (Supabase unavailable) => hub + top demand pairs, unfiltered.
  */
 export function getAllComparisonPairs(catalog: CatalogStrain[]): ComparisonPair[] {
   const cached = memo.get(catalog)
   if (cached) return cached
-  const seen = new Set<string>()
-  const out: ComparisonPair[] = []
-  const add = (a: string, b: string, curated: boolean) => {
-    if (a === b) return false
-    const k = pairKey(a, b)
-    if (seen.has(k)) return false
-    seen.add(k)
-    out.push({ a, b, slug: canonicalCompareSlug(a, b), curated })
-    return true
-  }
   const bySlug = new Map(catalog.map((s) => [s.slug, s]))
-  const known = (slug: string) => catalog.length === 0 || bySlug.has(slug)
-  for (const [a, b] of COMPARISON_PAIRS) if (known(a) && known(b)) add(a, b, true)
-  // Search-earned pairs are kept only while both strains have enough content;
-  // a pair with a thin strain stays out of the sitemap and strain-page links
-  // and re-enters automatically once the strain is fleshed out.
-  const thinSlugs = new Set(catalog.filter(isThinStrain).map((s) => s.slug))
-  for (const [a, b] of SEARCH_TRAFFIC_PAIRS) {
-    if (known(a) && known(b) && !thinSlugs.has(a) && !thinSlugs.has(b)) add(a, b, true)
+  const isEligible = (slug: string) => {
+    if (catalog.length === 0) return true
+    const s = bySlug.get(slug)
+    return !!s && isIndexableStrain(s)
   }
-
-  // Hand-added search-demand pairs.
-  for (const [a, b] of MANUAL_SEARCH_PAIRS) {
-    if (known(a) && known(b) && !thinSlugs.has(a) && !thinSlugs.has(b)) add(a, b, true)
-  }
+  const out: ComparisonPair[] = selectCappedComparePairs({
+    hub: COMPARISON_PAIRS,
+    demand: DEMAND_PAIRS,
+    isEligible,
+    isVariantPair,
+  }).map((p) => ({ a: p.a, b: p.b, slug: p.slug, curated: true }))
   memo.set(catalog, out)
   return out
 }
@@ -105,7 +93,7 @@ export function getComparisonPairsForStrain(slug: string, catalog: CatalogStrain
 
 /**
  * Compare links for an article page: same ordering as getComparisonPairsForStrain,
- * but never a pair with a thin (noindex) strain, even for the curated list.
+ * but never a pair with a noindex (thin or unsourced) strain, even for the curated list.
  * Every returned pair is on the allowlist, so it is in the sitemap and indexable.
  */
 export function getIndexableComparisonPairsForStrain(
@@ -113,7 +101,7 @@ export function getIndexableComparisonPairsForStrain(
   catalog: CatalogStrain[],
   limit = 4,
 ): ComparisonPair[] {
-  const thin = new Set(catalog.filter(isThinStrain).map((s) => s.slug))
+  const thin = new Set(catalog.filter(isNoindexStrain).map((s) => s.slug))
   return getComparisonPairsForStrain(slug, catalog)
     .filter((p) => !thin.has(p.a) && !thin.has(p.b))
     .slice(0, limit)
@@ -121,7 +109,7 @@ export function getIndexableComparisonPairsForStrain(
 
 /**
  * Indexable compare pairs where BOTH strains are in the given set (e.g. the
- * strains a list article already links to). Thin strains are excluded.
+ * strains a list article already links to). Noindex (thin or unsourced) strains are excluded.
  */
 export function getIndexableComparisonPairsAmong(
   slugs: Iterable<string>,
@@ -129,7 +117,7 @@ export function getIndexableComparisonPairsAmong(
   limit = 4,
 ): ComparisonPair[] {
   const wanted = new Set(slugs)
-  const thin = new Set(catalog.filter(isThinStrain).map((s) => s.slug))
+  const thin = new Set(catalog.filter(isNoindexStrain).map((s) => s.slug))
   return getAllComparisonPairs(catalog)
     .filter((p) => wanted.has(p.a) && wanted.has(p.b) && !thin.has(p.a) && !thin.has(p.b))
     .slice(0, limit)
