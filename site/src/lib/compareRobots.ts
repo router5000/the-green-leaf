@@ -1,15 +1,16 @@
-import { getStrainCatalogSafe, isThinStrain, type CatalogStrain } from '@/lib/strainCatalog'
+import { getStrainCatalogSafe, isNoindexStrain, type CatalogStrain } from '@/lib/strainCatalog'
 import { getAllComparisonPairs } from '@/lib/strainComparisons'
 import { shouldIndexCompareSlug } from '@/lib/compareIndex'
 
 /**
  * Single index decision for /strains/compare/<a>-vs-<b>, used by the page's
  * <meta robots> (generateMetadata) and by proxy.ts for the X-Robots-Tag header
- * so the two always agree. True only for canonical, allowlisted, non-thin pairs.
+ * so the two always agree. True only for canonical pairs in the capped set whose
+ * strains are both indexable (not thin, and sourced).
  */
 export function isIndexableCompareSlug(slug: string, catalog: CatalogStrain[]): boolean {
   const allowed = getAllComparisonPairs(catalog).map((p) => p.slug)
-  const thin = catalog.filter(isThinStrain).map((s) => s.slug)
+  const thin = catalog.filter(isNoindexStrain).map((s) => s.slug)
   return shouldIndexCompareSlug(slug, allowed, thin)
 }
 

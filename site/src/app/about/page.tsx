@@ -123,8 +123,10 @@ export default function AboutPage() {
               </li>
               <li>
                 <strong>Strain profiles</strong> are built from published strain references, breeder and seed-bank
-                pages, and lab or press coverage. Each fact is stored with the page that supports it, and profiles
-                list those pages in a Sources section. Our <Link href="/methodology" className="text-leaf-600 hover:text-leaf-800">data
+                pages, and lab or press coverage. Where a profile shows a Sources section, its facts are stored with
+                the pages that support them and those pages are listed there. Some older profiles don&apos;t have a
+                Sources section yet; we are re-researching them and adding sources, and until then their figures
+                should be treated as unverified. Our <Link href="/methodology" className="text-leaf-600 hover:text-leaf-800">data
                 methodology</Link> explains where THC ranges, reported effects and terpene data come from.
               </li>
               <li>

@@ -8,6 +8,8 @@
 export type ContentDateGroup =
   | 'states' | 'terpenes' | 'about' | 'methodology' | 'contact' | 'privacy' | 'terms'
   | 'affiliate' | 'topics' | 'compareHub'
+  /** First commit of the state data (publish date), not a last-changed date. */
+  | 'statesPublished'
 
 type Raw = Partial<Record<ContentDateGroup, string>>
 

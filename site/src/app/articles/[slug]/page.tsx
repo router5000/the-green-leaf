@@ -21,6 +21,7 @@ import {
 } from '@/components/ArticleContent'
 import ShareButtons from '@/components/ShareButtons'
 import MedicalDisclaimer from '@/components/MedicalDisclaimer'
+import NewsletterInline from '@/components/NewsletterInline'
 import Link from 'next/link'
 import ReadingProgress from '@/components/ReadingProgress'
 import RelatedStrainCard from '@/components/RelatedStrainCard'
@@ -457,6 +458,17 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             <RelatedComparisons
               items={comparisonItems}
               title={strainLink ? 'Compare ' + strainLink.strainName + ' with other strains' : 'Compare strains mentioned here'}
+            />
+
+            {/* Inline newsletter + one next step (the closest related guide, else how we source data) */}
+            <NewsletterInline
+              source="article_inline"
+              className="my-8 not-prose"
+              nextStep={
+                relatedPosts[0]
+                  ? { href: `/articles/${relatedPosts[0].slug}`, label: relatedPosts[0].title, lead: 'Read next:' }
+                  : { href: '/methodology', label: 'How we compile strain data', lead: 'Next:' }
+              }
             />
           </div>
 

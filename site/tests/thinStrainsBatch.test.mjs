@@ -13,10 +13,10 @@ const catalogSrc = readFileSync(new URL('../src/lib/strainCatalog.ts', import.me
   .replace(/export function getStrainCatalog\b[\s\S]*?\n}\n\n\/\*\* Catalog, or \[\]/, '/** Catalog, or []')
   .replace(/export async function getStrainCatalogSafe[\s\S]*?\n}\n/, '')
 const js = ts.transpileModule(
-  'const hideUnsourced = (x) => x; const SOURCES_EMBED = "";\n' + catalogSrc,
+  'const hideUnsourced = (x) => x; const SOURCES_EMBED = ""; const SOURCES_DETAIL_EMBED = ""; const neutralizeStrainCopy = (x) => x; const hasStrainCitations = (rows) => (rows ?? []).some((r) => /^https?:\\/\\//.test(r.source_url ?? ""));\n' + catalogSrc,
   { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2020 } },
 ).outputText
-const { visibleWordCount, isThinStrain, THIN_STRAIN_WORD_THRESHOLD } = await import('data:text/javascript,' + encodeURIComponent(js))
+const { visibleWordCount, isThinStrain, isIndexableStrain, isNoindexStrain, THIN_STRAIN_WORD_THRESHOLD } = await import('data:text/javascript,' + encodeURIComponent(js))
 
 const drafts = JSON.parse(readFileSync(new URL('../../data/strain_drafts/2026-12-14-thin-eight.json', import.meta.url), 'utf8')).drafts
 const NAMES = {
@@ -79,12 +79,30 @@ test('moroccan-peaches: one consistent sourced THC range', () => {
   assert.doesNotMatch(e.draft.description, /16\s*-\s*22/)
 })
 
-test('thin gate still drives noindex and sitemap exclusion', () => {
+test('index gate (thin OR unsourced) drives noindex and sitemap exclusion', () => {
   const meta = readFileSync(new URL('../src/lib/strainMetaDescription.ts', import.meta.url), 'utf8')
-  assert.match(meta, /isThinStrain\(catalogRow\)/)
+  assert.match(meta, /isNoindexStrain\(catalogRow\)/)
   assert.match(meta, /robots: \{ index: false, follow: true \}/)
   const sitemap = readFileSync(new URL('../src/app/sitemap.ts', import.meta.url), 'utf8')
-  assert.match(sitemap, /\.filter\(\(s\) => !isThinStrain\(s\)\)/)
+  assert.match(sitemap, /\.filter\(isIndexableStrain\)/)
   const az = readFileSync(new URL('../src/app/strains/a-z/page.tsx', import.meta.url), 'utf8')
-  assert.match(az, /!isThinStrain\(s\)/)
+  assert.match(az, /!isNoindexStrain\(s\)/)
+})
+
+test('noindex-if-unsourced: a profile needs content AND at least one cited source to be indexable', () => {
+  const words = Array.from({ length: THIN_STRAIN_WORD_THRESHOLD + 20 }, (_, i) => 'word' + i).join(' ')
+  const full = { name: 'Test Strain', slug: 'test-strain', description: words }
+  const cited = [{ field: 'thc', source_url: 'https://www.leafly.com/strains/test-strain' }]
+  assert.equal(isThinStrain(full), false)
+  // zero citations -> noindex
+  assert.equal(isIndexableStrain({ ...full, strain_sources: [] }), false)
+  assert.equal(isIndexableStrain({ ...full, strain_sources: null }), false)
+  assert.equal(isIndexableStrain({ ...full }), false)
+  // a row without a usable URL is not a citation
+  assert.equal(isIndexableStrain({ ...full, strain_sources: [{ field: 'thc', source_url: '' }] }), false)
+  // becomes indexable as soon as a citation exists (no other change)
+  assert.equal(isIndexableStrain({ ...full, strain_sources: cited }), true)
+  assert.equal(isNoindexStrain({ ...full, strain_sources: cited }), false)
+  // thin stays noindex even when sourced
+  assert.equal(isIndexableStrain({ name: 'Tiny', slug: 'tiny', description: 'short', strain_sources: cited }), false)
 })

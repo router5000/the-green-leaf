@@ -1,5 +1,6 @@
 import { getSupabase } from '@/lib/supabase'
-import { hideUnsourced, SOURCES_EMBED } from '@/lib/sourcedFields'
+import { hideUnsourced, hasStrainCitations, SOURCES_DETAIL_EMBED, type StrainSourceRow } from '@/lib/sourcedFields'
+import { neutralizeStrainCopy } from '@/lib/medicalClaims'
 
 /**
  * Site-wide strain catalog used for internal linking (related strains, linked
@@ -40,13 +41,14 @@ export type CatalogStrain = {
   effects: { effect_name: string; effect_type: string }[] | null
   terpenes: { terpene_name: string; percentage: number | null }[] | null
   genetics: { parent_strain_name: string; parent_type: string }[] | null
+  strain_sources?: StrainSourceRow[] | null
 }
 
 const SELECT = `id, name, slug, aka, strain_type, description, short_description,
   flavors, aromas, colors, origin_country, difficulty, yield_indoor, yield_outdoor,
   height_indoor, height_outdoor, created_at, updated_at,
   effects(effect_name, effect_type), terpenes(terpene_name, percentage),
-  genetics(parent_strain_name, parent_type), ${SOURCES_EMBED}`
+  genetics(parent_strain_name, parent_type), ${SOURCES_DETAIL_EMBED}`
 
 const TTL_MS = 10 * 60 * 1000
 let memo: { at: number; p: Promise<CatalogStrain[]> } | null = null
@@ -60,7 +62,7 @@ export function getStrainCatalog(): Promise<CatalogStrain[]> {
       .eq('published', true)
       .order('name', { ascending: true })
     if (error) throw error
-    return ((data as unknown as CatalogStrain[]) ?? []).map(hideUnsourced)
+    return ((data as unknown as CatalogStrain[]) ?? []).map((s) => neutralizeStrainCopy(hideUnsourced(s)))
   })()
   memo = { at: Date.now(), p }
   p.catch(() => { memo = null })
@@ -101,6 +103,29 @@ export function visibleWordCount(s: CatalogStrain): number {
 
 export function isThinStrain(s: CatalogStrain): boolean {
   return visibleWordCount(s) < THIN_STRAIN_WORD_THRESHOLD
+}
+
+// ── Index gate (thin OR unsourced) ─────────────────────────────────────────
+
+/** True when the profile shows a Sources block (>= 1 strain_sources row with a valid URL). */
+export function isSourcedStrain(s: Pick<CatalogStrain, 'strain_sources'>): boolean {
+  return hasStrainCitations(s.strain_sources)
+}
+
+/**
+ * Single index decision for a strain profile. A profile is indexable only when
+ * it has enough visible content (not thin) AND cites at least one source.
+ * Everything else stays live and crawlable but gets `noindex, follow` (meta
+ * robots + X-Robots-Tag), is left out of sitemap.xml, related-strain links and
+ * compare pairs. Automatic: adding a strain_sources row (or content) flips it
+ * back on the next revalidation, with no code change.
+ */
+export function isIndexableStrain(s: CatalogStrain): boolean {
+  return !isThinStrain(s) && isSourcedStrain(s)
+}
+
+export function isNoindexStrain(s: CatalogStrain): boolean {
+  return !isIndexableStrain(s)
 }
 
 // ── Name → slug resolution (parent genetics links) ─────────────────────────
@@ -159,8 +184,10 @@ function rankRelated(target: CatalogStrain, catalog: CatalogStrain[], index: Map
   )
   const targetKey = normalizeStrainName(target.name)
 
+  // Only indexable profiles are linked as related strains (a noindex profile
+  // still gets its own related links out to indexable ones).
   const scored = catalog
-    .filter((c) => c.slug !== target.slug)
+    .filter((c) => c.slug !== target.slug && isIndexableStrain(c))
     .map((c) => {
       let score = 0
       if (parentSlugs.has(c.slug)) score += 50

@@ -141,3 +141,13 @@ export function groupStrainCitations(rows: StrainSourceRow[] | null | undefined)
     }))
     .sort((x, y) => y.claims.length - x.claims.length || x.name.localeCompare(y.name) || x.url.localeCompare(y.url))
 }
+
+/**
+ * True when a strain has at least one usable citation: the same test as the
+ * visible Sources block (a strain_sources row with a valid http(s) URL). A
+ * profile without one is noindex,follow (see isNoindexStrain in strainCatalog.ts)
+ * and becomes indexable again as soon as a sourced row is added.
+ */
+export function hasStrainCitations(rows: StrainSourceRow[] | null | undefined): boolean {
+  return groupStrainCitations(rows).length > 0
+}

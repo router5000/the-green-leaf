@@ -19,6 +19,22 @@ function gitDate(paths) {
     return null
   }
 }
+/** First commit that added the file (publish date), or null. */
+function gitFirstDate(file) {
+  try {
+    const out = execSync(`git log --diff-filter=A --format=%cI -- "${file}"`, {
+      cwd: __dirname,
+      stdio: ['ignore', 'pipe', 'ignore'],
+    }).toString().trim().split('\n').filter(Boolean)
+    return out.length ? new Date(out[out.length - 1]).toISOString() : null
+  } catch {
+    return null
+  }
+}
+// Publish dates (first commit of the content file), used for JSON-LD datePublished.
+const CONTENT_FIRST_DATES = {
+  statesPublished: gitFirstDate('src/data/statesData.ts'),
+}
 const CONTENT_DATE_GROUPS = {
   states: ['src/data/statesData.ts', 'src/data/statesContent.ts', 'src/data/statesCompare.ts'],
   terpenes: ['src/lib/terpenes.ts'],
@@ -35,6 +51,7 @@ const CONTENT_DATES = JSON.stringify(
   Object.fromEntries(
     Object.entries(CONTENT_DATE_GROUPS)
       .map(([k, paths]) => [k, gitDate(paths)])
+      .concat(Object.entries(CONTENT_FIRST_DATES))
       .filter(([, v]) => v),
   ),
 )

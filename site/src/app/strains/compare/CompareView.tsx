@@ -9,6 +9,8 @@ import { getStrainCatalogSafe } from '@/lib/strainCatalog'
 import { getComparisonPairsForStrain } from '@/lib/strainComparisons'
 import { keyDifferences, parentNames, higher } from '@/lib/compareSummary'
 import { findArticlesForStrain } from '@/lib/strainArticleLinks'
+import MedicalDisclaimer from '@/components/MedicalDisclaimer'
+import { neutralizeStrainCopy } from '@/lib/medicalClaims'
 
 /**
  * Shared side-by-side comparison view. Rendered by both
@@ -95,7 +97,7 @@ export const fetchComparePair = cache(async (slugA: string, slugB: string): Prom
       .in('slug', [slugA, slugB])
       .eq('published', true)
     if (!data || data.length !== 2) return null
-    const items = (data as unknown as Strain[]).map(hideUnsourced)
+    const items = (data as unknown as Strain[]).map((s) => neutralizeStrainCopy(hideUnsourced(s)))
     const a = items.find((s) => s.slug === slugA)
     const b = items.find((s) => s.slug === slugB)
     if (!a || !b) return null
@@ -139,8 +141,7 @@ export async function CompareView({ a, b }: { a: Strain; b: Strain }) {
 
   return (
     <div className="min-h-screen bg-[#f0f0f0]">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildStrainSchema(a)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildStrainSchema(b)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildComparePageSchema(a, b, pageSlug)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
 
       <div className="px-4 sm:px-6 md:px-[160px] pt-10 pb-16">
@@ -195,10 +196,14 @@ export async function CompareView({ a, b }: { a: Strain; b: Strain }) {
           </div>
           <CompareTable a={a} b={b} />
           <p className="px-6 pb-5 text-xs text-gray-500">
-            Values come from each strain&apos;s profile, where the sources are listed.{' '}
+            Values come from each strain&apos;s profile. Facts are cited where a profile shows a Sources
+            section; profiles without one are being re-researched and upgraded.{' '}
             <Link href="/methodology" className="text-leaf-700 hover:text-leaf-800">How we compile strain data</Link>
           </p>
         </section>
+
+        {/* Compare pages discuss reported effects: same shared disclaimer as profiles and articles */}
+        {((a.effects?.length ?? 0) > 0 || (b.effects?.length ?? 0) > 0) && <MedicalDisclaimer className="mb-6" />}
 
         {/* Related comparisons (only pairs from the shared list, so every link is in the sitemap) */}
         {(relatedA.length > 0 || relatedB.length > 0) && (
@@ -398,20 +403,22 @@ function range(min: number | null, max: number | null, suffix: string): string |
   return null
 }
 
-function buildStrainSchema(s: Strain) {
-  const props: Record<string, string>[] = []
-  if (s.thc_min != null && s.thc_max != null) props.push({ name: 'THC', value: formatPctRange(s.thc_min, s.thc_max, { sep: '-' })! })
-  if (s.cbd_min != null && s.cbd_max != null) props.push({ name: 'CBD', value: formatPctRange(s.cbd_min, s.cbd_max, { sep: '-' })! })
-  if (s.flowering_time_days)                  props.push({ name: 'Flowering Time', value: `${s.flowering_time_days} days` })
-  if (s.difficulty)                           props.push({ name: 'Difficulty', value: s.difficulty })
-
+/** One WebPage for the comparison; each strain is a Thing it is about, linked to its profile. */
+function buildComparePageSchema(a: Strain, b: Strain, pageSlug: string) {
+  const strain = (s: Strain) => ({
+    '@type': 'Thing',
+    name: s.name,
+    description: s.short_description ?? s.description ?? `${s.name} cannabis strain`,
+    url: `${baseUrl}/strains/${s.slug}`,
+  })
   return {
     '@context': 'https://schema.org',
-    '@type': 'Thing',
-    additionalType: 'CannabisStrainProfile',
-    name: s.name,
-    description: s.short_description ?? s.description ?? `${s.name} cannabis strain profile`,
-    url: `${baseUrl}/strains/${s.slug}`,
-    additionalProperty: props.map((p) => ({ '@type': 'PropertyValue', ...p })),
+    '@type': 'WebPage',
+    '@id': `${baseUrl}/strains/compare/${pageSlug}`,
+    url: `${baseUrl}/strains/compare/${pageSlug}`,
+    name: `${a.name} vs ${b.name}`,
+    inLanguage: 'en',
+    isPartOf: { '@type': 'WebSite', name: 'The Strain Report', url: baseUrl },
+    about: [strain(a), strain(b)],
   }
 }

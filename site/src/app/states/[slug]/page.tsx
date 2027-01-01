@@ -10,8 +10,9 @@ import { getStateFaqs } from '@/data/statesCompare'
 import { buildStateMetaDescription, buildStateTitle } from '@/lib/stateSeoText'
 import BlinkingSquares from '@/components/ui/BlinkingSquares'
 import PopularStrainsBlock from '@/components/PopularStrainsBlock'
-import { getStrainCatalogSafe, isThinStrain } from '@/lib/strainCatalog'
+import { getStrainCatalogSafe, isNoindexStrain } from '@/lib/strainCatalog'
 import { getPopularStrains } from '@/lib/strainComparisons'
+import { contentDate } from '@/lib/contentDates'
 import type { Metadata } from 'next'
 import type React from 'react'
 
@@ -115,9 +116,38 @@ export default async function StateDetailPage({
     mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   }
 
-  // Popular, indexable (non-thin) strains for the "Explore strains" block below.
+  // WebPage + BreadcrumbList with real dates: datePublished = first commit of the
+  // state data, dateModified = last commit that changed state content.
+  const pageUrl = `https://strainreport.com/states/${slug}`
+  const statesPublished = contentDate('statesPublished')
+  const statesModified = contentDate('states')
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    '@id': `${pageUrl}#breadcrumb`,
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://strainreport.com' },
+      { '@type': 'ListItem', position: 2, name: 'States', item: 'https://strainreport.com/states' },
+      { '@type': 'ListItem', position: 3, name: state.name },
+    ],
+  }
+  const pageSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': pageUrl,
+    url: pageUrl,
+    name: `${state.name} cannabis laws`,
+    inLanguage: 'en',
+    isPartOf: { '@type': 'WebSite', name: 'The Strain Report', url: 'https://strainreport.com' },
+    about: { '@type': 'AdministrativeArea', name: state.name },
+    ...(statesPublished ? { datePublished: statesPublished.toISOString() } : {}),
+    ...(statesModified ? { dateModified: statesModified.toISOString() } : {}),
+    breadcrumb: { '@id': `${pageUrl}#breadcrumb` },
+  }
+
+  // Popular, indexable (not thin, sourced) strains for the "Explore strains" block below.
   const popularStrains = getPopularStrains(await getStrainCatalogSafe())
-    .filter((s) => !isThinStrain(s))
+    .filter((s) => !isNoindexStrain(s))
     .slice(0, 6)
 
   const heroPath = path.join(process.cwd(), 'public', 'images', 'states', `${slug}-hero.jpg`)
@@ -133,6 +163,8 @@ export default async function StateDetailPage({
 
   return (
     <div className="bg-[#f0f0f0]">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       {/* ── Separator — below nav ─────────────────────────────────────────── */}
       <svg width="100%" height="1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">

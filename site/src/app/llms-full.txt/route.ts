@@ -1,5 +1,5 @@
 import { getSortedPostsData } from '@/lib/posts'
-import { getStrainCatalogSafe, isThinStrain } from '@/lib/strainCatalog'
+import { getStrainCatalogSafe, isNoindexStrain } from '@/lib/strainCatalog'
 import { statesData } from '@/data/statesData'
 
 export const revalidate = 86400
@@ -7,7 +7,7 @@ const BASE = 'https://strainreport.com'
 
 export async function GET() {
   const posts = getSortedPostsData()
-  const strains = (await getStrainCatalogSafe()).filter(s => !isThinStrain(s))
+  const strains = (await getStrainCatalogSafe()).filter(s => !isNoindexStrain(s))
   const lines: string[] = [
     '# The Strain Report — full content index',
     '',
