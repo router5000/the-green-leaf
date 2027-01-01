@@ -9,6 +9,8 @@ import { strainContentUpdatedAt, formatContentDate } from '@/lib/contentDates'
 import { hideUnsourced, SOURCES_DETAIL_EMBED, groupStrainCitations, type StrainSourceRow } from '@/lib/sourcedFields'
 import StrainSources from '@/components/StrainSources'
 import MedicalDisclaimer from '@/components/MedicalDisclaimer'
+import NewsletterInline from '@/components/NewsletterInline'
+import { neutralizeStrainCopy } from '@/lib/medicalClaims'
 export { generateMetadata } from '@/lib/strainMetaDescription'
 
 import { StrainCompareButton } from '@/components/CompareNav'
@@ -47,7 +49,8 @@ const TYPE_BADGE: Record<string, string> = {
 
 const EFFECT_TYPE_LABEL: Record<string, string> = {
   positive: 'Positive Effects',
-  medical:  'Medical Benefits',
+  // Not "Medical Benefits": these are consumer reports, not cited medical findings.
+  medical:  'Wellness uses consumers report (not medical advice)',
   negative: 'Side Effects',
 }
 
@@ -132,7 +135,8 @@ export default async function StrainDetailPage({
 
   if (!strain) notFound()
 
-  const s = hideUnsourced(strain as unknown as Strain)
+  // Uncited medical-use sentences are dropped from the copy (see medicalClaims.ts).
+  const s = neutralizeStrainCopy(hideUnsourced(strain as unknown as Strain))
   const contentUpdatedAt = strainContentUpdatedAt(s)
   const citations = groupStrainCitations(s.strain_sources)
   const relatedArticles = findArticlesForStrain(s.slug)
@@ -170,17 +174,40 @@ export default async function StrainDetailPage({
   const aliases = getStrainAliases({ slug: s.slug, name: s.name, aka: s.aka })
   const alternateNames = getStrainAlternateNames({ slug: s.slug, name: s.name, aka: s.aka })
 
+  // The page is an ItemPage about one strain, described as a schema.org Thing
+  // (a strain is not a Product for sale, and Thing has no additionalProperty, so
+  // the reported THC/CBD/grow values shown on the page go in
+  // disambiguatingDescription). citation lists the Sources block URLs.
+  const pageUrl = `${baseUrl}/strains/${s.slug}`
+  const strainDescription = s.short_description ?? s.description ?? `${s.name} cannabis strain profile`
+  // dateModified: real content-change time, else the publish date (a page that
+  // has not changed since it was published was last modified when published).
+  const dateModified = contentUpdatedAt ?? s.created_at ?? null
   const strainSchema = {
     '@context': 'https://schema.org',
-    '@type': 'Thing',
-    additionalType: 'CannabisStrainProfile',
-    name: s.name,
-    ...(alternateNames.length ? { alternateName: alternateNames } : {}),
-    description: s.short_description ?? s.description ?? `${s.name} cannabis strain profile`,
-    url: `${baseUrl}/strains/${s.slug}`,
-    additionalProperty: productProps.map((p) => ({ '@type': 'PropertyValue', ...p })),
+    '@type': 'ItemPage',
+    '@id': pageUrl,
+    url: pageUrl,
+    name: `${s.name} strain profile`,
+    description: strainDescription,
+    inLanguage: 'en',
+    isPartOf: { '@type': 'WebSite', name: 'The Strain Report', url: baseUrl },
+    publisher: { '@type': 'Organization', name: 'The Strain Report', url: baseUrl },
     ...(s.created_at ? { datePublished: s.created_at } : {}),
-    ...(contentUpdatedAt ? { dateModified: contentUpdatedAt } : {}),
+    ...(dateModified ? { dateModified } : {}),
+    about: {
+      '@type': 'Thing',
+      name: s.name,
+      ...(alternateNames.length ? { alternateName: alternateNames } : {}),
+      description: strainDescription,
+      ...(productProps.length
+        ? { disambiguatingDescription: productProps.map((p) => `${p.name}: ${p.value}`).join('; ') }
+        : {}),
+    },
+    ...(citations.length
+      ? { citation: citations.map((c) => ({ '@type': 'CreativeWork', name: c.name, url: c.url })) }
+      : {}),
+    breadcrumb: { '@id': `${pageUrl}#breadcrumb` },
   }
 
   // No FAQPage JSON-LD: the old Q&As were templated and not shown on the page,
@@ -190,6 +217,7 @@ export default async function StrainDetailPage({
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
+    '@id': `${pageUrl}#breadcrumb`,
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home',                  item: baseUrl },
       { '@type': 'ListItem', position: 2, name: 'Strains',               item: `${baseUrl}/strains` },
@@ -384,6 +412,16 @@ export default async function StrainDetailPage({
             <StrainSources strainName={s.name} citations={citations} />
 
             <MedicalDisclaimer />
+
+            {/* Inline newsletter + one next step (a guide that covers this strain, else how the data is compiled) */}
+            <NewsletterInline
+              source="strain_inline"
+              nextStep={
+                relatedArticles[0]
+                  ? { href: `/articles/${relatedArticles[0].slug}`, label: relatedArticles[0].title, lead: 'Read next:' }
+                  : { href: '/methodology', label: 'How we compile strain data', lead: 'Next:' }
+              }
+            />
 
             {/* Related strains (internal links between profiles) */}
             {relatedStrains.length > 0 && (
